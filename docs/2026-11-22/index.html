@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-11-22</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年11月22日(日)</p>
+<p class="meta">更新 2026-11-22 07:11 · 取得ソース 22/23 · 選定 20件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">1</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener noreferrer">Thinking Machinesが軽量推論AIのInkling 2 Miniを発表</a></h3>
+<p class="orig">原題: Introducing Inkling 2 Mini</p>
+<p class="src">出典: <a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>中間層を反復実行するループ構造で推論精度を高めた小型AIモデルです。</li><li>総パラメータ数26.4B、メモリ約20GBでPC上でも動作します。</li><li>100B未満のオープン重みモデルとして各種評価で首位を獲得しました。</li></ul><p class="impact"><b>影響</b>ローカルPCやTinker上で軽量モデルの推論や調整を試すことができます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MoE</dt><dd>複数の小規模な専門ネットワークを適宜切り替えて処理する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://note.com/katobungen/n/n9c2bb939b9c7" target="_blank" rel="noopener noreferrer">AIによるリーマン予想の証明コードに対し第三者検証が進展</a></h3>
+<p class="orig">原題: &quot;リーマン予想の証明&quot;の検証は現在どこまで進んでいるか｜加藤文元</p>
+<p class="src">出典: <a href="https://note.com/katobungen/n/n9c2bb939b9c7" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>Anthropicの数学者らがClaudeと共同で証明したコードを公開しました。</li><li>複数の独立した検証プログラムが約1737万行の証明を受理しました。</li><li>標準的な公理のみを用い、意図した命題と一致することも確認されました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>リーマン予想</dt><dd>素数の分布に関係するゼータ関数の零点の位置についての未解決問題。</dd><dt>証明支援系</dt><dd>数学の命題や証明を形式化し、論理的な正しさを検査するソフト。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://www.asahi.com/articles/ASVCP10Z2VCPUHBI00GM.html" target="_blank" rel="noopener noreferrer">Anthropicの数学者がAIのClaudeとリーマン予想を証明と発表</a></h3>
+<p class="orig">原題: 超難問「リーマン予想」AIと証明か 米アンソロピックの数学者発表：朝日新聞</p>
+<p class="src">出典: <a href="https://www.asahi.com/articles/ASVCP10Z2VCPUHBI00GM.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>数学者が方針を立て、Claudeが具体的な操作回数を提案しました。</li><li>証明支援ソフトLeanのコードとして公開され、論理的に検証されました。</li><li>数学者による証明内容の理解や論文化には時間がかかる見通しです。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Lean</dt><dd>数学の定義や証明をプログラムのように記述して検証できるソフトウェア。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener noreferrer">Thinking Machinesが軽量推論AIのInkling 2 Miniを発表</a></h3>
+<p class="orig">原題: Introducing Inkling 2 Mini</p>
+<p class="src">出典: <a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>中間層を反復実行するループ構造で推論精度を高めた小型AIモデルです。</li><li>総パラメータ数26.4B、メモリ約20GBでPC上でも動作します。</li><li>100B未満のオープン重みモデルとして各種評価で首位を獲得しました。</li></ul><p class="impact"><b>影響</b>ローカルPCやTinker上で軽量モデルの推論や調整を試すことができます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MoE</dt><dd>複数の小規模な専門ネットワークを適宜切り替えて処理する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://note.com/katobungen/n/n9c2bb939b9c7" target="_blank" rel="noopener noreferrer">AIによるリーマン予想の証明コードに対し第三者検証が進展</a></h3>
+<p class="orig">原題: &quot;リーマン予想の証明&quot;の検証は現在どこまで進んでいるか｜加藤文元</p>
+<p class="src">出典: <a href="https://note.com/katobungen/n/n9c2bb939b9c7" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>Anthropicの数学者らがClaudeと共同で証明したコードを公開しました。</li><li>複数の独立した検証プログラムが約1737万行の証明を受理しました。</li><li>標準的な公理のみを用い、意図した命題と一致することも確認されました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>リーマン予想</dt><dd>素数の分布に関係するゼータ関数の零点の位置についての未解決問題。</dd><dt>証明支援系</dt><dd>数学の命題や証明を形式化し、論理的な正しさを検査するソフト。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.asahi.com/articles/ASVCP10Z2VCPUHBI00GM.html" target="_blank" rel="noopener noreferrer">Anthropicの数学者がAIのClaudeとリーマン予想を証明と発表</a></h3>
+<p class="orig">原題: 超難問「リーマン予想」AIと証明か 米アンソロピックの数学者発表：朝日新聞</p>
+<p class="src">出典: <a href="https://www.asahi.com/articles/ASVCP10Z2VCPUHBI00GM.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>数学者が方針を立て、Claudeが具体的な操作回数を提案しました。</li><li>証明支援ソフトLeanのコードとして公開され、論理的に検証されました。</li><li>数学者による証明内容の理解や論文化には時間がかかる見通しです。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Lean</dt><dd>数学の定義や証明をプログラムのように記述して検証できるソフトウェア。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/" target="_blank" rel="noopener noreferrer">AWS Quickに対話型フロー作成や複数エージェント連携が追加</a></h3>
+<p class="orig">原題: New in AWS Quick: More capable flows, an updated web experience, and agents that work together</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-11-21</p>
+<ul class="points"><li>チャットでの指示から業務自動化フローを構築・改善できるようになりました。</li><li>複数のエージェントが連携し、単一の指示から同時に作業を実行します。</li><li>Web版の機能強化やMeta広告等の外部連携、日本語に対応しました。</li></ul><p class="impact"><b>影響</b>業務自動化を進める利用者は、対話形式でのフロー構築を試すことができます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>マルチエージェント</dt><dd>それぞれ異なる役割を持つ複数のAIが連携して作業を進める仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/kiro-for-vs-code/" target="_blank" rel="noopener noreferrer">KiroのVS Code向け拡張機能が一般提供を開始</a></h3>
+<p class="orig">原題: Kiro for VS Code のご紹介</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/kiro-for-vs-code/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-11-21</p>
+<ul class="points"><li>VS Codeを離れずにKiroのエージェント機能を利用できるネイティブ拡張が一般提供されました。</li><li>Kiro IDEと同じ設定ファイルを読み込み、スペックやワークフローを相互に引き継げます。</li><li>macOS、Windows、LinuxのVS Code 1.147以降で動作し、全プランで利用可能です。</li></ul><p class="impact"><b>影響</b>VS Code環境でKiroを使いたい利用者は、Marketplace等から拡張機能をインストールして使えます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>CodeLens</dt><dd>エディタのコード行の上に操作ボタンや情報を直接表示するVS Codeの機能。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.330" target="_blank" rel="noopener noreferrer">Claude Codeの最新版v2.1.330が公開</a></h3>
+<p class="orig">原題: v2.1.330</p>
+<p class="src">出典: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.330" target="_blank" rel="noopener noreferrer">Claude Code</a> · 2026-11-21</p>
+<ul class="points"><li>AnthropicのEnterprise Admin Console管理組織へのサインインに対応しました。</li><li>チャートを描画するeaselモッドの追加や、会話圧縮後のフリーズなどの不具合が修正されました。</li></ul><p class="impact"><b>影響</b>組織管理機能や新モッドの利用、各種フリーズの不具合を解消したい利用者は最新版に更新します。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIモデルと外部のツールやデータソースを安全に接続するための標準仕様。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/matsushima_a/articles/day-053-cao-trust-dialog-wall" target="_blank" rel="noopener noreferrer">CAOでClaude Code実行時にフォルダ確認で停止する問題を検証</a></h3>
+<p class="orig">原題: AWS公式のマルチエージェントCLI「CAO」でClaude Codeに仕事を委任させたら、フォルダ信頼確認で60秒止まった</p>
+<p class="src">出典: <a href="https://zenn.dev/matsushima_a/articles/day-053-cao-trust-dialog-wall" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-21</p>
+<ul class="points"><li>AWS LabsのCLIオーケストレーターCAOでClaude Codeを動かす検証が行われました。</li><li>WSLのWindows側パス指定でmkfifoエラーが発生し、Linux側に変更して解決しました。</li><li>Claude Codeのフォルダ信頼確認により、セッションが60秒でタイムアウトしました。</li></ul><p class="impact"><b>影響</b>WSL環境でCAOとClaude Codeを連携させる利用者は、設定フォルダの配置や起動プロンプトに注意が必要です。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>FIFO</dt><dd>先に入力したデータを先に出力する、名前付きパイプと呼ばれる通信の仕組み。</dd><dt>tmux</dt><dd>1つの端末画面内で複数の仮想端末セッションを作成・管理できるツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/Skillselion/items/baccede17cf8683ade4c" target="_blank" rel="noopener noreferrer">既存のClaude Code用スキルを検索・活用する方法が紹介</a></h3>
+<p class="orig">原題: Claude Code のスキルを自作する前に、既存の 59,700 件以上を検索する方法</p>
+<p class="src">出典: <a href="https://qiita.com/Skillselion/items/baccede17cf8683ade4c" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>自作前にSkillselion等のカタログで既存スキルをタスク名から探す方法が紹介されました。</li><li>59,700件以上から検索し、内容確認や必要な調整を行って利用することが推奨されています。</li><li>専用のMCPサーバーにより、エージェント自身が必要なスキルを直接読み込むことも可能です。</li></ul><p class="impact"><b>影響</b>Claude Codeの機能を拡張したい利用者は、コミュニティ製スキルのスクリプトを確認した上で導入を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>スキル</dt><dd>AIエージェントに特定の作業手順や実行ツールを指示する設定ファイル群。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/yohei_kuno/articles/a1047222376276" target="_blank" rel="noopener noreferrer">検索カルテ開発者がAI向けMCP返り値の設計ノウハウを公開</a></h3>
+<p class="orig">原題: AIエージェントに渡すMCPの返り値で気をつけていること（Search ConsoleのMCPを作って）</p>
+<p class="src">出典: <a href="https://zenn.dev/yohei_kuno/articles/a1047222376276" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-21</p>
+<ul class="points"><li>AIエージェントが誤認しないようMCP返り値に施す工夫を整理しました。</li><li>集計期間を日付で明記し、次にやる行動や上限回数などを返します。</li><li>外部文字列のデータ明示や権限に応じたツール一覧の変更も行います。</li></ul><p class="impact"><b>影響</b>AIエージェント向けMCPサーバーを開発する開発者が返り値設計を見直す際に役立ちます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>MCP</dt><dd>AIと外部ツールやデータを安全に接続するための標準仕様。</dd><dt>プロンプトインジェクション</dt><dd>悪意ある入力によりAIに想定外の動作をさせる攻撃手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/mitaku/andon" target="_blank" rel="noopener noreferrer">AIが実装からマージまで担う開発環境「Andon」が公開</a></h3>
+<p class="orig">原題: GitHub - mitaku/andon: A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make.</p>
+<p class="src">出典: <a href="https://github.com/mitaku/andon" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>1人で使うソフトウェア工場として自律的に開発を進める仕組みです。</li><li>人間は設計や不可逆なリスクなど5種類の重要な判断のみに介入します。</li><li>LinuxやWSL環境上のDockerコンテナ内で動作します。</li></ul><p class="impact"><b>影響</b>複数のコーディングAIを運用し開発を自動化したい開発者が利用を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>git worktree</dt><dd>同じGitリポジトリから複数の作業ツリーを同時に展開する機能。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/shimashimap/articles/3be54bfa332afc" target="_blank" rel="noopener noreferrer">PythonとGeminiで株式情報の収集を自動化する設計論が公開</a></h3>
+<p class="orig">原題: AIに丸投げしない設計論：「Pythonの定量フィルタ × Gemini API 1回リクエスト」で株式の情報収集を自動化した話</p>
+<p class="src">出典: <a href="https://zenn.dev/shimashimap/articles/3be54bfa332afc" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-21</p>
+<ul class="points"><li>数値の足切りをPythonで行い、文章の整理をGeminiに任せています。</li><li>候補データを構造化しAPIを1回にまとめることでコストや制限を抑えます。</li><li>AIに売買判断を委ねず、人間が30秒で判断できる客観情報を出力します。</li></ul><p class="impact"><b>影響</b>株式の情報収集や業務自動化でAIの活用精度とコストを両立させたい開発者が参考にできます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>レート制限</dt><dd>APIなどのサービスで単位時間あたりのリクエスト数を制限する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/inemuri/articles/llm-broken-json-repair-validator" target="_blank" rel="noopener noreferrer">LLMが出力した不正なJSONをPython標準機能で直す手法が公開</a></h3>
+<p class="orig">原題: LLM出力の壊れたJSONをPython標準ライブラリで決定的に修復・型検証する実装パターン</p>
+<p class="src">出典: <a href="https://zenn.dev/inemuri/articles/llm-broken-json-repair-validator" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>LLMを再呼び出しせずPython標準ライブラリのみでJSONを修復します。</li><li>5段階の処理で末尾カンマや欠損した括弧を安全に補正します。</li><li>監査用ログの出力やtype関数を用いた厳密な型検証も行います。</li></ul><p class="impact"><b>影響</b>LLM出力を扱う開発者が、費用や遅延を抑えてJSONパース処理を安定化させる際に役立ちます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ast.literal_eval</dt><dd>Pythonの文字列を安全に評価して基本データ型に変換する標準関数。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/fkubota/understand-mode" target="_blank" rel="noopener noreferrer">Claude Codeの出力を付箋ボードで理解する機能が公開</a></h3>
+<p class="orig">原題: GitHub - fkubota/understand-mode: Claude Code の出力・PR・コードを、付箋のホワイトボードで寄り道しながら理解する /understand スキル</p>
+<p class="src">出典: <a href="https://github.com/fkubota/understand-mode" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>疑問のある文を選ぶと付箋が開き、文脈を継いだAIが解説する</li><li>Mermaidの図やVega-Liteのグラフ、SQL実行結果の表示に対応する</li><li>調査終了時に要点を本筋へ反映でき、メインの会話履歴を汚さない</li></ul><p class="impact"><b>影響</b>Claude Codeでの調査やPRレビューを視覚的に深掘りしたい開発者が導入できる</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Claude Code</dt><dd>ターミナル上で対話しながら開発作業を進められるAI支援ツール</dd><dt>Mermaid</dt><dd>テキスト記法を用いてフローチャートなどの図を生成できるツール</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released" target="_blank" rel="noopener noreferrer">Spring Cloud 2025.1.5が一般提供を開始</a></h3>
+<p class="orig">原題: Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released</p>
+<p class="src">出典: <a href="https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released" target="_blank" rel="noopener noreferrer">Spring Blog</a> · 2026-11-20</p>
+<ul class="points"><li>Spring Boot 4.0.xおよび4.1.xとの互換性を持つ</li><li>複数のCVE脆弱性や不具合が各コンポーネントで修正された</li><li>更新されたモジュールはMaven Centralから入手できる</li></ul><p class="impact"><b>影響</b>Spring Cloudを利用中の開発者は、該当する脆弱性の影響を確認し更新を検討する必要がある</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Spring Cloud</dt><dd>分散システムやマイクロサービスの構築を支援するライブラリ群</dd><dt>CVE</dt><dd>公開された情報セキュリティ脆弱性に割り当てられる世界共通の識別番号</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://inside.java/2026/11/21/inside-java-newsletter/" target="_blank" rel="noopener noreferrer">Inside JavaがJDK 28の機能やJavaOneを紹介</a></h3>
+<p class="orig">原題: JavaOne 2027 &amp; Java 28 Value Objects - Inside Java Newsletter</p>
+<p class="src">出典: <a href="https://inside.java/2026/11/21/inside-java-newsletter/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-11-21</p>
+<ul class="points"><li>最新号でJDK 28のValue Objectsに関する情報を公開した</li><li>技術者同士が対面で交流できるJavaOne 2027について言及した</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Value Objects</dt><dd>同一性ではなく保持する値そのものによって等価性が判断されるオブジェクト</dd><dt>JavaOne</dt><dd>Java技術者に向けて最新動向や知見を共有する国際的な技術カンファレンス</dd></dl></details>
+</article>
+<article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/kipcop/articles/f35-vue-35x1-js-ts-knock" target="_blank" rel="noopener noreferrer">JSとTSの基礎を学ぶ全50問の演習ノックが公開</a></h3>
+<p class="orig">原題: 【演習ノック編】JavaScript/TypeScript 50本ノック - 配列・非同期・型・zod</p>
+<p class="src">出典: <a href="https://zenn.dev/kipcop/articles/f35-vue-35x1-js-ts-knock" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2026-11-22</p>
+<ul class="points"><li>配列操作や非同期処理、型定義を演習形式で学ぶ学習記事です。</li><li>Node.js 20やTypeScript 7.0、zod 4.6などの環境で実測されています。</li><li>全6レベル50問で構成され、Vue学習に向けた基礎を固めます。</li></ul><p class="impact"><b>影響</b>本編を終えた学習者が、手元でコードを書いて実行し理解を深めるのに役立ちます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>テンプレートリテラル</dt><dd>文字列の中に変数や計算式を直接埋め込めるJavaScriptの記法。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/" target="_blank" rel="noopener noreferrer">LLMのコストを削減する分散KVキャッシュ設定機能が登場</a></h3>
+<p class="orig">原題: Cut self-hosted LLM cost and latency with the distributed KV caching agent skill</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-11-21</p>
+<ul class="points"><li>エージェント向けに分散KVキャッシュを評価・設定する機能です。</li><li>Amazon ElastiCacheを活用し、推論コストを最大40%削減します。</li><li>TTFTを最大80%短縮し、Claude CodeやCodex等に対応します。</li></ul><p class="impact"><b>影響</b>セルフホスト型LLMを運用する開発者が、推論の高速化や設定の自動化に利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>TTFT</dt><dd>LLMがリクエストを受け取ってから最初の1文字を出力するまでの時間。</dd><dt>KVキャッシュ</dt><dd>LLMの推論処理で計算した文脈の情報を一時保存し、再計算を省く仕組み。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/your-aws-security-identity-and-governance-guide-to-reinvent-2026/" target="_blank" rel="noopener noreferrer">re:Invent 2026のセキュリティ関連ガイドが公開</a></h3>
+<p class="orig">原題: re:Invent 2026 の AWS Security, Identity, and Governance ガイド: セキュリティセッションの見どころ</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/your-aws-security-identity-and-governance-guide-to-reinvent-2026/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-11-21</p>
+<ul class="points"><li>AWSが年次イベントにおけるセキュリティセッションの見どころを案内しました。</li><li>AIエージェントの保護などをテーマに120件近くのセッションが開かれます。</li><li>12月3日木曜日にはWynn会場で上級者向けセッションが集中的に開催されます。</li></ul><p class="impact"><b>影響</b>re:Inventに参加するセキュリティ担当者が、受講計画の策定やセッション選定に活用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ペネトレーションテスト</dt><dd>システムに侵入や攻撃を試みることで、セキュリティ上の脆弱性を探すテスト手法。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/" target="_blank" rel="noopener noreferrer">AWS STSが一時認証情報の権限を縮小する新APIを発表</a></h3>
+<p class="orig">原題: AWS STS announces GetScopedCredentials to scope down permissions at runtime - AWS</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-20</p>
+<ul class="points"><li>既存の一時認証情報から権限や有効期間をさらに絞り込めるAPIです。</li><li>元のIDを保持しつつ、権限が元の範囲を超えないよう制限されます。</li><li>全商用リージョンやGovCloud、中国リージョン等で提供されます。</li></ul><p class="impact"><b>影響</b>エージェント等を動かす開発者が、実行時の権限を最小限に絞り込む際に活用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>AWS STS</dt><dd>一時的で限定的なアクセス権限を持つ認証情報を発行するAWSのサービス。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/" target="_blank" rel="noopener noreferrer">METRがAI評価プロットを更新し判断力を伴うタスクの課題を指摘</a></h3>
+<p class="orig">原題: The most misunderstood graph in AI just got a major update</p>
+<p class="src">出典: <a href="https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> · 2026-11-21</p>
+<ul class="points"><li>METRの最新報告により、AIは成長を続ける一方で判断力を要するタスクはコーディングほど得意でないことが示されました。</li><li>AIが完了可能なタスク長は4か月ごとに倍増していますが、更新版ではより長大で成否が曖昧なタスクが追加されました。</li><li>AIによる評価設計や哲学的議論の評価といった高度な判断タスクでは、最先端モデルも人間の水準に届きませんでした。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>強化学習</dt><dd>システムが試行錯誤を通じて環境から報酬を得ることで、望ましい行動パターンを自律的に学ぶ機械学習の手法です。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-11-21/">← 2026-11-21</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（53）</summary><ul><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>

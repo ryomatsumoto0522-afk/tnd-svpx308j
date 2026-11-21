@@ -1,0 +1,504 @@
+{
+  "date": "2026-11-22",
+  "generatedAt": "2026-11-21T22:11:36.718Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "title": "Introducing Inkling 2 Mini",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-20T23:08:37.000Z",
+      "summary": "中間層を反復実行するループ構造で推論精度を高めた小型AIモデルです。総パラメータ数26.4B、メモリ約20GBでPC上でも動作します。100B未満のオープン重みモデルとして各種評価で首位を獲得しました。",
+      "headline": "Thinking Machinesが軽量推論AIのInkling 2 Miniを発表",
+      "points": [
+        "中間層を反復実行するループ構造で推論精度を高めた小型AIモデルです。",
+        "総パラメータ数26.4B、メモリ約20GBでPC上でも動作します。",
+        "100B未満のオープン重みモデルとして各種評価で首位を獲得しました。"
+      ],
+      "impact": "ローカルPCやTinker上で軽量モデルの推論や調整を試すことができます。",
+      "glossary": [
+        {
+          "term": "MoE",
+          "explanation": "複数の小規模な専門ネットワークを適宜切り替えて処理する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://note.com/katobungen/n/n9c2bb939b9c7",
+      "title": "\"リーマン予想の証明\"の検証は現在どこまで進んでいるか｜加藤文元",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T13:55:02.000Z",
+      "summary": "Anthropicの数学者らがClaudeと共同で証明したコードを公開しました。複数の独立した検証プログラムが約1737万行の証明を受理しました。標準的な公理のみを用い、意図した命題と一致することも確認されました。",
+      "headline": "AIによるリーマン予想の証明コードに対し第三者検証が進展",
+      "points": [
+        "Anthropicの数学者らがClaudeと共同で証明したコードを公開しました。",
+        "複数の独立した検証プログラムが約1737万行の証明を受理しました。",
+        "標準的な公理のみを用い、意図した命題と一致することも確認されました。"
+      ],
+      "glossary": [
+        {
+          "term": "リーマン予想",
+          "explanation": "素数の分布に関係するゼータ関数の零点の位置についての未解決問題。"
+        },
+        {
+          "term": "証明支援系",
+          "explanation": "数学の命題や証明を形式化し、論理的な正しさを検査するソフト。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.asahi.com/articles/ASVCP10Z2VCPUHBI00GM.html",
+      "title": "超難問「リーマン予想」AIと証明か 米アンソロピックの数学者発表：朝日新聞",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T04:12:48.000Z",
+      "summary": "数学者が方針を立て、Claudeが具体的な操作回数を提案しました。証明支援ソフトLeanのコードとして公開され、論理的に検証されました。数学者による証明内容の理解や論文化には時間がかかる見通しです。",
+      "headline": "Anthropicの数学者がAIのClaudeとリーマン予想を証明と発表",
+      "points": [
+        "数学者が方針を立て、Claudeが具体的な操作回数を提案しました。",
+        "証明支援ソフトLeanのコードとして公開され、論理的に検証されました。",
+        "数学者による証明内容の理解や論文化には時間がかかる見通しです。"
+      ],
+      "glossary": [
+        {
+          "term": "Lean",
+          "explanation": "数学の定義や証明をプログラムのように記述して検証できるソフトウェア。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T01:06:42.000Z",
+      "summary": "チャットでの指示から業務自動化フローを構築・改善できるようになりました。複数のエージェントが連携し、単一の指示から同時に作業を実行します。Web版の機能強化やMeta広告等の外部連携、日本語に対応しました。",
+      "headline": "AWS Quickに対話型フロー作成や複数エージェント連携が追加",
+      "points": [
+        "チャットでの指示から業務自動化フローを構築・改善できるようになりました。",
+        "複数のエージェントが連携し、単一の指示から同時に作業を実行します。",
+        "Web版の機能強化やMeta広告等の外部連携、日本語に対応しました。"
+      ],
+      "impact": "業務自動化を進める利用者は、対話形式でのフロー構築を試すことができます。",
+      "glossary": [
+        {
+          "term": "マルチエージェント",
+          "explanation": "それぞれ異なる役割を持つ複数のAIが連携して作業を進める仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://aws.amazon.com/jp/blogs/news/kiro-for-vs-code/",
+      "title": "Kiro for VS Code のご紹介",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T02:50:43.000Z",
+      "summary": "VS Codeを離れずにKiroのエージェント機能を利用できるネイティブ拡張が一般提供されました。Kiro IDEと同じ設定ファイルを読み込み、スペックやワークフローを相互に引き継げます。macOS、Windows、LinuxのVS Code 1.147以降で動作し、全プランで利用可能です。",
+      "headline": "KiroのVS Code向け拡張機能が一般提供を開始",
+      "points": [
+        "VS Codeを離れずにKiroのエージェント機能を利用できるネイティブ拡張が一般提供されました。",
+        "Kiro IDEと同じ設定ファイルを読み込み、スペックやワークフローを相互に引き継げます。",
+        "macOS、Windows、LinuxのVS Code 1.147以降で動作し、全プランで利用可能です。"
+      ],
+      "impact": "VS Code環境でKiroを使いたい利用者は、Marketplace等から拡張機能をインストールして使えます。",
+      "glossary": [
+        {
+          "term": "CodeLens",
+          "explanation": "エディタのコード行の上に操作ボタンや情報を直接表示するVS Codeの機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+      "title": "v2.1.330",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-11-20T22:32:56.000Z",
+      "summary": "AnthropicのEnterprise Admin Console管理組織へのサインインに対応しました。チャートを描画するeaselモッドの追加や、会話圧縮後のフリーズなどの不具合が修正されました。",
+      "headline": "Claude Codeの最新版v2.1.330が公開",
+      "points": [
+        "AnthropicのEnterprise Admin Console管理組織へのサインインに対応しました。",
+        "チャートを描画するeaselモッドの追加や、会話圧縮後のフリーズなどの不具合が修正されました。"
+      ],
+      "impact": "組織管理機能や新モッドの利用、各種フリーズの不具合を解消したい利用者は最新版に更新します。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを安全に接続するための標準仕様。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/matsushima_a/articles/day-053-cao-trust-dialog-wall",
+      "title": "AWS公式のマルチエージェントCLI「CAO」でClaude Codeに仕事を委任させたら、フォルダ信頼確認で60秒止まった",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T14:37:55.000Z",
+      "summary": "AWS LabsのCLIオーケストレーターCAOでClaude Codeを動かす検証が行われました。WSLのWindows側パス指定でmkfifoエラーが発生し、Linux側に変更して解決しました。Claude Codeのフォルダ信頼確認により、セッションが60秒でタイムアウトしました。",
+      "headline": "CAOでClaude Code実行時にフォルダ確認で停止する問題を検証",
+      "points": [
+        "AWS LabsのCLIオーケストレーターCAOでClaude Codeを動かす検証が行われました。",
+        "WSLのWindows側パス指定でmkfifoエラーが発生し、Linux側に変更して解決しました。",
+        "Claude Codeのフォルダ信頼確認により、セッションが60秒でタイムアウトしました。"
+      ],
+      "impact": "WSL環境でCAOとClaude Codeを連携させる利用者は、設定フォルダの配置や起動プロンプトに注意が必要です。",
+      "glossary": [
+        {
+          "term": "FIFO",
+          "explanation": "先に入力したデータを先に出力する、名前付きパイプと呼ばれる通信の仕組み。"
+        },
+        {
+          "term": "tmux",
+          "explanation": "1つの端末画面内で複数の仮想端末セッションを作成・管理できるツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://qiita.com/Skillselion/items/baccede17cf8683ade4c",
+      "title": "Claude Code のスキルを自作する前に、既存の 59,700 件以上を検索する方法",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T22:08:31.000Z",
+      "summary": "自作前にSkillselion等のカタログで既存スキルをタスク名から探す方法が紹介されました。59,700件以上から検索し、内容確認や必要な調整を行って利用することが推奨されています。専用のMCPサーバーにより、エージェント自身が必要なスキルを直接読み込むことも可能です。",
+      "headline": "既存のClaude Code用スキルを検索・活用する方法が紹介",
+      "points": [
+        "自作前にSkillselion等のカタログで既存スキルをタスク名から探す方法が紹介されました。",
+        "59,700件以上から検索し、内容確認や必要な調整を行って利用することが推奨されています。",
+        "専用のMCPサーバーにより、エージェント自身が必要なスキルを直接読み込むことも可能です。"
+      ],
+      "impact": "Claude Codeの機能を拡張したい利用者は、コミュニティ製スキルのスクリプトを確認した上で導入を検討できます。",
+      "glossary": [
+        {
+          "term": "スキル",
+          "explanation": "AIエージェントに特定の作業手順や実行ツールを指示する設定ファイル群。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/yohei_kuno/articles/a1047222376276",
+      "title": "AIエージェントに渡すMCPの返り値で気をつけていること（Search ConsoleのMCPを作って）",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T14:45:34.000Z",
+      "summary": "AIエージェントが誤認しないようMCP返り値に施す工夫を整理しました。集計期間を日付で明記し、次にやる行動や上限回数などを返します。外部文字列のデータ明示や権限に応じたツール一覧の変更も行います。",
+      "headline": "検索カルテ開発者がAI向けMCP返り値の設計ノウハウを公開",
+      "points": [
+        "AIエージェントが誤認しないようMCP返り値に施す工夫を整理しました。",
+        "集計期間を日付で明記し、次にやる行動や上限回数などを返します。",
+        "外部文字列のデータ明示や権限に応じたツール一覧の変更も行います。"
+      ],
+      "impact": "AIエージェント向けMCPサーバーを開発する開発者が返り値設計を見直す際に役立ちます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIと外部ツールやデータを安全に接続するための標準仕様。"
+        },
+        {
+          "term": "プロンプトインジェクション",
+          "explanation": "悪意ある入力によりAIに想定外の動作をさせる攻撃手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://github.com/mitaku/andon",
+      "title": "GitHub - mitaku/andon: A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make.",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T10:52:10.000Z",
+      "summary": "1人で使うソフトウェア工場として自律的に開発を進める仕組みです。人間は設計や不可逆なリスクなど5種類の重要な判断のみに介入します。LinuxやWSL環境上のDockerコンテナ内で動作します。",
+      "headline": "AIが実装からマージまで担う開発環境「Andon」が公開",
+      "points": [
+        "1人で使うソフトウェア工場として自律的に開発を進める仕組みです。",
+        "人間は設計や不可逆なリスクなど5種類の重要な判断のみに介入します。",
+        "LinuxやWSL環境上のDockerコンテナ内で動作します。"
+      ],
+      "impact": "複数のコーディングAIを運用し開発を自動化したい開発者が利用を検討できます。",
+      "glossary": [
+        {
+          "term": "git worktree",
+          "explanation": "同じGitリポジトリから複数の作業ツリーを同時に展開する機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/shimashimap/articles/3be54bfa332afc",
+      "title": "AIに丸投げしない設計論：「Pythonの定量フィルタ × Gemini API 1回リクエスト」で株式の情報収集を自動化した話",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T14:22:43.000Z",
+      "summary": "数値の足切りをPythonで行い、文章の整理をGeminiに任せています。候補データを構造化しAPIを1回にまとめることでコストや制限を抑えます。AIに売買判断を委ねず、人間が30秒で判断できる客観情報を出力します。",
+      "headline": "PythonとGeminiで株式情報の収集を自動化する設計論が公開",
+      "points": [
+        "数値の足切りをPythonで行い、文章の整理をGeminiに任せています。",
+        "候補データを構造化しAPIを1回にまとめることでコストや制限を抑えます。",
+        "AIに売買判断を委ねず、人間が30秒で判断できる客観情報を出力します。"
+      ],
+      "impact": "株式の情報収集や業務自動化でAIの活用精度とコストを両立させたい開発者が参考にできます。",
+      "glossary": [
+        {
+          "term": "レート制限",
+          "explanation": "APIなどのサービスで単位時間あたりのリクエスト数を制限する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/inemuri/articles/llm-broken-json-repair-validator",
+      "title": "LLM出力の壊れたJSONをPython標準ライブラリで決定的に修復・型検証する実装パターン",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T18:07:38.000Z",
+      "summary": "LLMを再呼び出しせずPython標準ライブラリのみでJSONを修復します。5段階の処理で末尾カンマや欠損した括弧を安全に補正します。監査用ログの出力やtype関数を用いた厳密な型検証も行います。",
+      "headline": "LLMが出力した不正なJSONをPython標準機能で直す手法が公開",
+      "points": [
+        "LLMを再呼び出しせずPython標準ライブラリのみでJSONを修復します。",
+        "5段階の処理で末尾カンマや欠損した括弧を安全に補正します。",
+        "監査用ログの出力やtype関数を用いた厳密な型検証も行います。"
+      ],
+      "impact": "LLM出力を扱う開発者が、費用や遅延を抑えてJSONパース処理を安定化させる際に役立ちます。",
+      "glossary": [
+        {
+          "term": "ast.literal_eval",
+          "explanation": "Pythonの文字列を安全に評価して基本データ型に変換する標準関数。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://github.com/fkubota/understand-mode",
+      "title": "GitHub - fkubota/understand-mode: Claude Code の出力・PR・コードを、付箋のホワイトボードで寄り道しながら理解する /understand スキル",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-21T09:00:34.000Z",
+      "summary": "疑問のある文を選ぶと付箋が開き、文脈を継いだAIが解説するMermaidの図やVega-Liteのグラフ、SQL実行結果の表示に対応する調査終了時に要点を本筋へ反映でき、メインの会話履歴を汚さない",
+      "headline": "Claude Codeの出力を付箋ボードで理解する機能が公開",
+      "points": [
+        "疑問のある文を選ぶと付箋が開き、文脈を継いだAIが解説する",
+        "Mermaidの図やVega-Liteのグラフ、SQL実行結果の表示に対応する",
+        "調査終了時に要点を本筋へ反映でき、メインの会話履歴を汚さない"
+      ],
+      "impact": "Claude Codeでの調査やPRレビューを視覚的に深掘りしたい開発者が導入できる",
+      "glossary": [
+        {
+          "term": "Claude Code",
+          "explanation": "ターミナル上で対話しながら開発作業を進められるAI支援ツール"
+        },
+        {
+          "term": "Mermaid",
+          "explanation": "テキスト記法を用いてフローチャートなどの図を生成できるツール"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
+      "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "summary": "Spring Boot 4.0.xおよび4.1.xとの互換性を持つ複数のCVE脆弱性や不具合が各コンポーネントで修正された更新されたモジュールはMaven Centralから入手できる",
+      "headline": "Spring Cloud 2025.1.5が一般提供を開始",
+      "points": [
+        "Spring Boot 4.0.xおよび4.1.xとの互換性を持つ",
+        "複数のCVE脆弱性や不具合が各コンポーネントで修正された",
+        "更新されたモジュールはMaven Centralから入手できる"
+      ],
+      "impact": "Spring Cloudを利用中の開発者は、該当する脆弱性の影響を確認し更新を検討する必要がある",
+      "glossary": [
+        {
+          "term": "Spring Cloud",
+          "explanation": "分散システムやマイクロサービスの構築を支援するライブラリ群"
+        },
+        {
+          "term": "CVE",
+          "explanation": "公開された情報セキュリティ脆弱性に割り当てられる世界共通の識別番号"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://inside.java/2026/11/21/inside-java-newsletter/",
+      "title": "JavaOne 2027 & Java 28 Value Objects - Inside Java Newsletter",
+      "source": "Inside Java",
+      "genre": "frontend",
+      "publishedAt": "2026-11-21T00:00:00.000Z",
+      "summary": "最新号でJDK 28のValue Objectsに関する情報を公開した技術者同士が対面で交流できるJavaOne 2027について言及した",
+      "headline": "Inside JavaがJDK 28の機能やJavaOneを紹介",
+      "points": [
+        "最新号でJDK 28のValue Objectsに関する情報を公開した",
+        "技術者同士が対面で交流できるJavaOne 2027について言及した"
+      ],
+      "glossary": [
+        {
+          "term": "Value Objects",
+          "explanation": "同一性ではなく保持する値そのものによって等価性が判断されるオブジェクト"
+        },
+        {
+          "term": "JavaOne",
+          "explanation": "Java技術者に向けて最新動向や知見を共有する国際的な技術カンファレンス"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://zenn.dev/kipcop/articles/f35-vue-35x1-js-ts-knock",
+      "title": "【演習ノック編】JavaScript/TypeScript 50本ノック - 配列・非同期・型・zod",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-21T16:20:32.000Z",
+      "summary": "配列操作や非同期処理、型定義を演習形式で学ぶ学習記事です。Node.js 20やTypeScript 7.0、zod 4.6などの環境で実測されています。全6レベル50問で構成され、Vue学習に向けた基礎を固めます。",
+      "headline": "JSとTSの基礎を学ぶ全50問の演習ノックが公開",
+      "points": [
+        "配列操作や非同期処理、型定義を演習形式で学ぶ学習記事です。",
+        "Node.js 20やTypeScript 7.0、zod 4.6などの環境で実測されています。",
+        "全6レベル50問で構成され、Vue学習に向けた基礎を固めます。"
+      ],
+      "impact": "本編を終えた学習者が、手元でコードを書いて実行し理解を深めるのに役立ちます。",
+      "glossary": [
+        {
+          "term": "テンプレートリテラル",
+          "explanation": "文字列の中に変数や計算式を直接埋め込めるJavaScriptの記法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
+      "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
+      "source": "AWS 機械学習ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-11-21T00:14:26.000Z",
+      "summary": "エージェント向けに分散KVキャッシュを評価・設定する機能です。Amazon ElastiCacheを活用し、推論コストを最大40%削減します。TTFTを最大80%短縮し、Claude CodeやCodex等に対応します。",
+      "headline": "LLMのコストを削減する分散KVキャッシュ設定機能が登場",
+      "points": [
+        "エージェント向けに分散KVキャッシュを評価・設定する機能です。",
+        "Amazon ElastiCacheを活用し、推論コストを最大40%削減します。",
+        "TTFTを最大80%短縮し、Claude CodeやCodex等に対応します。"
+      ],
+      "impact": "セルフホスト型LLMを運用する開発者が、推論の高速化や設定の自動化に利用できます。",
+      "glossary": [
+        {
+          "term": "TTFT",
+          "explanation": "LLMがリクエストを受け取ってから最初の1文字を出力するまでの時間。"
+        },
+        {
+          "term": "KVキャッシュ",
+          "explanation": "LLMの推論処理で計算した文脈の情報を一時保存し、再計算を省く仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 24,
+      "url": "https://aws.amazon.com/jp/blogs/news/your-aws-security-identity-and-governance-guide-to-reinvent-2026/",
+      "title": "re:Invent 2026 の AWS Security, Identity, and Governance ガイド: セキュリティセッションの見どころ",
+      "source": "AWS 日本語ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-11-21T01:12:36.000Z",
+      "summary": "AWSが年次イベントにおけるセキュリティセッションの見どころを案内しました。AIエージェントの保護などをテーマに120件近くのセッションが開かれます。12月3日木曜日にはWynn会場で上級者向けセッションが集中的に開催されます。",
+      "headline": "re:Invent 2026のセキュリティ関連ガイドが公開",
+      "points": [
+        "AWSが年次イベントにおけるセキュリティセッションの見どころを案内しました。",
+        "AIエージェントの保護などをテーマに120件近くのセッションが開かれます。",
+        "12月3日木曜日にはWynn会場で上級者向けセッションが集中的に開催されます。"
+      ],
+      "impact": "re:Inventに参加するセキュリティ担当者が、受講計画の策定やセッション選定に活用できます。",
+      "glossary": [
+        {
+          "term": "ペネトレーションテスト",
+          "explanation": "システムに侵入や攻撃を試みることで、セキュリティ上の脆弱性を探すテスト手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 25,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/",
+      "title": "AWS STS announces GetScopedCredentials to scope down permissions at runtime - AWS",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-20T09:32:05.000Z",
+      "summary": "既存の一時認証情報から権限や有効期間をさらに絞り込めるAPIです。元のIDを保持しつつ、権限が元の範囲を超えないよう制限されます。全商用リージョンやGovCloud、中国リージョン等で提供されます。",
+      "headline": "AWS STSが一時認証情報の権限を縮小する新APIを発表",
+      "points": [
+        "既存の一時認証情報から権限や有効期間をさらに絞り込めるAPIです。",
+        "元のIDを保持しつつ、権限が元の範囲を超えないよう制限されます。",
+        "全商用リージョンやGovCloud、中国リージョン等で提供されます。"
+      ],
+      "impact": "エージェント等を動かす開発者が、実行時の権限を最小限に絞り込む際に活用できます。",
+      "glossary": [
+        {
+          "term": "AWS STS",
+          "explanation": "一時的で限定的なアクセス権限を持つ認証情報を発行するAWSのサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 26,
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+      "title": "The most misunderstood graph in AI just got a major update",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-11-20T18:15:15.000Z",
+      "summary": "METRの最新報告により、AIは成長を続ける一方で判断力を要するタスクはコーディングほど得意でないことが示されました。AIが完了可能なタスク長は4か月ごとに倍増していますが、更新版ではより長大で成否が曖昧なタスクが追加されました。AIによる評価設計や哲学的議論の評価といった高度な判断タスクでは、最先端モデルも人間の水準に届きませんでした。",
+      "headline": "METRがAI評価プロットを更新し判断力を伴うタスクの課題を指摘",
+      "points": [
+        "METRの最新報告により、AIは成長を続ける一方で判断力を要するタスクはコーディングほど得意でないことが示されました。",
+        "AIが完了可能なタスク長は4か月ごとに倍増していますが、更新版ではより長大で成否が曖昧なタスクが追加されました。",
+        "AIによる評価設計や哲学的議論の評価といった高度な判断タスクでは、最先端モデルも人間の水準に届きませんでした。"
+      ],
+      "glossary": [
+        {
+          "term": "強化学習",
+          "explanation": "システムが試行錯誤を通じて環境から報酬を得ることで、望ましい行動パターンを自律的に学ぶ機械学習の手法です。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 125,
+    "shortlisted": 80,
+    "bodyFailures": 2,
+    "summaryFailures": 1
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 33459,
+    "outputTokens": 15024
+  },
+  "offline": false
+}
