@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-11-23</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年11月23日(月)</p>
+<p class="meta">更新 2026-11-23 07:29 · 取得ソース 23/23 · 選定 20件（候補 71件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">12</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">3</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://www.itmedia.co.jp/news/article/2611/22/2000003388/" target="_blank" rel="noopener noreferrer">Anthropicの数学者がClaudeと共にリーマン予想を証明したと主張</a></h3>
+<p class="orig">原題: Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張 Leanコミュニティが「正しい」と認定</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2611/22/2000003388/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-11-22</p>
+<ul class="points"><li>米Anthropicの研究者がAIのClaudeを活用し、数学の未解決問題であるリーマン予想の形式証明を公開しました。</li><li>形式証明は証明支援系「Lean」で記述され、コード量は1700万行に及びコミュニティが正しさを認定しました。</li><li>数学者が読める形式の論文は未公開で、著者は今後コードの内容を整理して正式な論文を執筆する方針です。</li></ul><p class="impact"><b>影響</b>数学者は公開された証明コードを元に、新たな考え方を理解し解説していく作業を進める必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>リーマン予想</dt><dd>素数の分布に関する深い規則性を示す、数学における未解決問題の一つ。</dd><dt>Lean</dt><dd>数学的証明の各ステップが論理的に正しいかをコンピュータで自動検証するツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.itmedia.co.jp/mobile/articles/2611/22/news005.html" target="_blank" rel="noopener noreferrer">Metaがクラウド環境で作業を自動実行するAI「Muse」を日本で提供開始</a></h3>
+<p class="orig">原題: MetaのAIエージェント「Muse」は何ができる？ ChatGPTやGeminiとの違い、注意点を解説</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/mobile/articles/2611/22/news005.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-22</p>
+<ul class="points"><li>Metaは自律的に作業を進めるパーソナルAIエージェント「Muse」の日本での提供を無料で開始しました。</li><li>クラウド上にユーザーごとの仮想環境を持ち、指示した作業やファイルをアプリを閉じた後も保持・進行できます。</li><li>情報の収集やWebページ作成、定期的なメール要約などの自動実行といった機能を備えています。</li></ul><p class="impact"><b>影響</b>AIエージェントの利用を検討する人は、Webやモバイルアプリからアカウントを作成して体験できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>AIエージェント</dt><dd>人間の指示や目標に応じて、自律的に状況を判断しながらタスクを実行するAIシステム。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://k-tai.watch.impress.co.jp/docs/news/2157164.html" target="_blank" rel="noopener noreferrer">GoogleがGemini Notebookの資料を対話型Webサイトに変換する機能を追加</a></h3>
+<p class="orig">原題: グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に</p>
+<p class="src">出典: <a href="https://k-tai.watch.impress.co.jp/docs/news/2157164.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>米Googleは資料やメモを操作可能なWebサイトへ自動変換する機能をGemini Notebookに追加しました。</li><li>チャット欄に指示を入力するだけで周期表や売上分析画面、タスク管理ツールなどを構築できます。</li><li>18歳以上のユーザーを対象にWeb版で順次提供し、作成したサイトは他者への共有も可能です。</li></ul><p class="impact"><b>影響</b>資料を視覚的にまとめたい18歳以上のユーザーは、Web版のチャット欄に指示を入力して試すことができます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Gemini Notebook</dt><dd>アップロードした各種資料の要約や分析、質問への回答などを行えるGoogleのAIツール。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2611/22/2000003388/" target="_blank" rel="noopener noreferrer">Anthropicの数学者がClaudeと共にリーマン予想を証明したと主張</a></h3>
+<p class="orig">原題: Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張 Leanコミュニティが「正しい」と認定</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2611/22/2000003388/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-11-22</p>
+<ul class="points"><li>米Anthropicの研究者がAIのClaudeを活用し、数学の未解決問題であるリーマン予想の形式証明を公開しました。</li><li>形式証明は証明支援系「Lean」で記述され、コード量は1700万行に及びコミュニティが正しさを認定しました。</li><li>数学者が読める形式の論文は未公開で、著者は今後コードの内容を整理して正式な論文を執筆する方針です。</li></ul><p class="impact"><b>影響</b>数学者は公開された証明コードを元に、新たな考え方を理解し解説していく作業を進める必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>リーマン予想</dt><dd>素数の分布に関する深い規則性を示す、数学における未解決問題の一つ。</dd><dt>Lean</dt><dd>数学的証明の各ステップが論理的に正しいかをコンピュータで自動検証するツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/mobile/articles/2611/22/news005.html" target="_blank" rel="noopener noreferrer">Metaがクラウド環境で作業を自動実行するAI「Muse」を日本で提供開始</a></h3>
+<p class="orig">原題: MetaのAIエージェント「Muse」は何ができる？ ChatGPTやGeminiとの違い、注意点を解説</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/mobile/articles/2611/22/news005.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-22</p>
+<ul class="points"><li>Metaは自律的に作業を進めるパーソナルAIエージェント「Muse」の日本での提供を無料で開始しました。</li><li>クラウド上にユーザーごとの仮想環境を持ち、指示した作業やファイルをアプリを閉じた後も保持・進行できます。</li><li>情報の収集やWebページ作成、定期的なメール要約などの自動実行といった機能を備えています。</li></ul><p class="impact"><b>影響</b>AIエージェントの利用を検討する人は、Webやモバイルアプリからアカウントを作成して体験できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>AIエージェント</dt><dd>人間の指示や目標に応じて、自律的に状況を判断しながらタスクを実行するAIシステム。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://k-tai.watch.impress.co.jp/docs/news/2157164.html" target="_blank" rel="noopener noreferrer">GoogleがGemini Notebookの資料を対話型Webサイトに変換する機能を追加</a></h3>
+<p class="orig">原題: グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に</p>
+<p class="src">出典: <a href="https://k-tai.watch.impress.co.jp/docs/news/2157164.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-21</p>
+<ul class="points"><li>米Googleは資料やメモを操作可能なWebサイトへ自動変換する機能をGemini Notebookに追加しました。</li><li>チャット欄に指示を入力するだけで周期表や売上分析画面、タスク管理ツールなどを構築できます。</li><li>18歳以上のユーザーを対象にWeb版で順次提供し、作成したサイトは他者への共有も可能です。</li></ul><p class="impact"><b>影響</b>資料を視覚的にまとめたい18歳以上のユーザーは、Web版のチャット欄に指示を入力して試すことができます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Gemini Notebook</dt><dd>アップロードした各種資料の要約や分析、質問への回答などを行えるGoogleのAIツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://openai.com/index/perplexity-and-intelligence" target="_blank" rel="noopener noreferrer">OpenAIがAIの性能評価指標としてパープレキシティの活用と測定データを公開</a></h3>
+<p class="orig">原題: Perplexity and Intelligence</p>
+<p class="src">出典: <a href="https://openai.com/index/perplexity-and-intelligence" target="_blank" rel="noopener noreferrer">OpenAI News</a> · 2026-11-22</p>
+<ul class="points"><li>OpenAIはAIの知能向上を評価する標準指標としてパープレキシティの導入を提唱し自社データを公開しました。</li><li>予測精度の向上を示すパープレキシティの低下に伴い、文章生成や推論能力などの高度な機能が発現すると説明しています。</li><li>開発者間での安全基準や科学的根拠の共有を促進するため、競合への開示リスクを越えて自社測定値を提示しました。</li></ul><p class="impact"><b>影響</b>モデル開発者は提案されたパープレキシティを標準指標とし、モデルの安全基準や能力比較の基盤として活用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>パープレキシティ</dt><dd>言語モデルが次の単語をどれだけ正確に予測できるかを表す指標で、数値が低いほど高精度とされる。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/lhjjjk4/items/0cb8eeb29ff950bbd686" target="_blank" rel="noopener noreferrer">Amazonが攻撃者AIによる11分でのゼロデイ発見事例を公開</a></h3>
+<p class="orig">原題: AI日報 2026年11月23日：AIエージェントが11分でゼロデイ発見、METRがタイムホライズン更新、現代がボストン・ダイナミクスを完全取得</p>
+<p class="src">出典: <a href="https://qiita.com/lhjjjk4/items/0cb8eeb29ff950bbd686" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-11-23</p>
+<ul class="points"><li>Amazonの脅威インテリジェンスが自律AIエージェントによる脆弱性の即時発見と悪用の実例を公開した。</li><li>エージェントはMONAI Labelサーバーに対しAPI接続から約11分で任意ファイル書き込みに到達した。</li><li>一方でRedisやGPUサーバーへの攻撃には失敗しており、経済性や対戦速度の変化が浮き彫りとなった。</li></ul><p class="impact"><b>影響</b>手動で防御調査を行うセキュリティ担当者は、攻撃側の処理速度向上に合わせて対応手順や時間の測定方法を見直す必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ゼロデイ</dt><dd>修正パッチが提供される前に攻撃者に悪用されるセキュリティ上の欠陥。</dd><dt>リバースシェル</dt><dd>攻撃対象から攻撃側の端末へ接続を確立させて遠隔操作する手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/sora_biz/articles/hermes-vps-19-auto-sync-curator" target="_blank" rel="noopener noreferrer">Hermes Agentで作業履歴の自動同期とスキル整理を構築</a></h3>
+<p class="orig">原題: 【第19回】スキルを増やしっぱなしにするな。Hermes Agentはcronで作業履歴を毎朝自動同期し、使わないスキルも片付ける。</p>
+<p class="src">出典: <a href="https://zenn.dev/sora_biz/articles/hermes-vps-19-auto-sync-curator" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>タスクスケジューラとcronを組み合わせ、作業履歴を毎朝自動で同期する仕組みを構築した。</li><li>パソコン側で毎朝06:10に履歴をpushし、VPS側が30分ごとにpullして自動取り込みを行う。</li><li>Curator機能により、使わなくなったスキルを14日でstale化し30日でアーカイブへ自動移動できる。</li></ul><p class="impact"><b>影響</b>Hermes Agentの運用者は、タスクスケジューラとcronを設定して作業履歴の更新や不要スキルの整理を自動化できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>cron</dt><dd>UNIX系OSで指定した日時にプログラムを自動実行させる常駐処理の仕組み。</dd><dt>タスクスケジューラ</dt><dd>Windowsで特定の時刻や条件に合わせてプログラムを自動起動する機能。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/uzunaru/articles/f67ac6f4d8a540" target="_blank" rel="noopener noreferrer">AIのルール無視を防ぐ書き込み前検査フックを構築した記録</a></h3>
+<p class="orig">原題: AIがルールを読み飛ばすので、「検査」に変えた：書き込み時に拒否するフックを作った記録</p>
+<p class="src">出典: <a href="https://zenn.dev/uzunaru/articles/f67ac6f4d8a540" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>AIエージェントが指示文を読み飛ばす問題に対し、ファイル保存時に機械的チェックを行うガードレールを作成した。</li><li>Claude CodeのPreToolUseフックを使い、書き込み時の内容をPythonで検査して違反時に終了コード2で拒否する。</li><li>コミット時だけでなく編集時点にも検査を挟むことで、AIエージェントによるルール回避を防いでいる。</li></ul><p class="impact"><b>影響</b>Claude Code等のAIエージェントに指定の記述ルールを遵守させたい開発者は、PreToolUseフックによる検査機構を導入できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>フック</dt><dd>特定の処理が行われる直前や直後に独自のプログラムを割り込ませて実行する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/mhamadajp/items/524648b8ca71a010b046" target="_blank" rel="noopener noreferrer">自律型AIの暴走を防ぐキルスイッチと隔離設計を解説</a></h3>
+<p class="orig">原題: エージェントAI時代のセキュリティとシステム設計 —— 「レビュー通過後の暴走」を前提としたキルスイッチ・サンドボックス設計</p>
+<p class="src">出典: <a href="https://qiita.com/mhamadajp/items/524648b8ca71a010b046" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-11-23</p>
+<ul class="points"><li>テスト通過後のAIエージェントによる想定外の暴走を防ぐため、ゼロトラストに基づく実行基盤の設計要諦をまとめた。</li><li>隔離されたサンドボックスでの実行や最小権限の付与、リアルタイム監視と即座に停止できるキルスイッチの配備が必要とされる。</li><li>ガバナンス審査の遅れを防ぐため、リスク階層化とPolicy as Codeによる審査の自動化が推奨されている。</li></ul><p class="impact"><b>影響</b>AIエージェントを本番環境へ導入するエンジニアやアーキテクトは、サンドボックス環境や緊急停止用のキルスイッチを設計・配備する必要がある。</p>
+<details class="gloss"><summary>用語メモ（3）</summary><dl><dt>サンドボックス</dt><dd>外部に影響を与えないように隔離された安全なプログラム実行環境。</dd><dt>ゼロトラスト</dt><dd>すべてのアクセスを信用せず、常に検証と認証を行って安全性を確保する概念。</dd><dt>Policy as Code</dt><dd>セキュリティや運用の規約をコードとして記述し、自動で適用・検証する手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/beyond/articles/92657b461ebcb4" target="_blank" rel="noopener noreferrer">AIが実装とレビューを行ったコードの35%でバグが発見された</a></h3>
+<p class="orig">原題: AI が書いて AI がレビューしたコードでも、3 回に 1 回はバグが残っていた</p>
+<p class="src">出典: <a href="https://zenn.dev/beyond/articles/92657b461ebcb4" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>AIによるコード実装とレビューを完了したプロジェクトで、最終検査の効果に関する検証結果が公開された。</li><li>テストが意図的なバグの23%を見逃し、レビュー後でも実装の35%に本番影響のあるバグが残っていた。</li><li>バグ発見の主な要因は、変異の準備段階でAIがコードを精読して実際に動作検証を行ったプロセスにあった。</li></ul><p class="impact"><b>影響</b>AIによる自動開発を導入する開発者は、テスト通過後もバグが残る前提で追加の検証手順を検討する必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>mutationテスト</dt><dd>コードに意図的な変更を加え、テストプログラムがその異常を検知できるか測定するテスト手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/tottoko_hamu/articles/2026-11-21-202608" target="_blank" rel="noopener noreferrer">Claude Codeのタスク管理型分類とGitHub活用の手法が公開された</a></h3>
+<p class="orig">原題: Claude Codeのタスク管理は3つの型に分かれる——GitHub IssuesをGTDの台帳にするやり方は何が違うのか</p>
+<p class="src">出典: <a href="https://zenn.dev/tottoko_hamu/articles/2026-11-21-202608" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>AI支援ツールのタスク管理事例を3つの型に分類した上で、GitHub IssuesをGTD台帳にする独自の開発手法が発表された。</li><li>開発コードと同じプラットフォームで管理し、AIによる定期作業の自動化や決定ログの保存に活用している点が異なります。</li><li>運用実績として、起票されたタスクのうち完了した661件の52%が1日以内にクローズされています。</li></ul><p class="impact"><b>影響</b>Claude Codeでタスク管理を行いたい開発者は、自身のワークフローに合わせた台帳の保存先や手法の選択に活用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>GTD</dt><dd>頭の中のタスクを外部に書き出し、整理・レビューを行うことで生産性を高める個人タスク管理手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/kanae_chaika/articles/ai-requirements-docs-workflow" target="_blank" rel="noopener noreferrer">AIとの対話から要件定義書等の文書体系を構築する運用法が公開された</a></h3>
+<p class="orig">原題: AI 駆動開発の要件定義書は、AI が書いて AI が読む——「メモして」から始まった文書づくり</p>
+<p class="src">出典: <a href="https://zenn.dev/kanae_chaika/articles/ai-requirements-docs-workflow" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>AIとの会話で決定した事項を「メモして」と指示して書き留め、事業設計や要件定義などの文書一式を作成する手法が紹介された。</li><li>バージョン混乱を防ぐためフォルダ直下に現行版のみを置き、AIの提案重複を防ぐため却下案と理由も記載しています。</li><li>文書の主な読み手をAIと位置づけ、AIが誤解せず正しく読み取れる状態を維持することが重要であると主張されています。</li></ul><p class="impact"><b>影響</b>AIを活用して要件定義書や設計書を作成する開発者は、バージョン管理や却下履歴の記録方法を自運用に導入できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>コンテキスト</dt><dd>AIとの対話において、モデルが一度に処理・参照できる文脈や履歴情報のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/da39nbv3/articles/43d36d338629a0" target="_blank" rel="noopener noreferrer">大規模言語モデルが単語予測から高度な推論を行う仕組みが解説された</a></h3>
+<p class="orig">原題: AIはなぜ「確率の計算」だけで会話や創造、深い推論までできるのか？—基礎から紐解くLLMの仕組みと進化</p>
+<p class="src">出典: <a href="https://zenn.dev/da39nbv3/articles/43d36d338629a0" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-22</p>
+<ul class="points"><li>確率的な次単語予測を行うAIが、高度な会話や推論を実現するメカニズムについて技術的進化の歴史を踏まえて解説された。</li><li>単語を意味のベクトルとして扱う分散表現から、RNNやAttentionを経て、文脈全体を一括処理するTransformerへと進化した。</li><li>巨大な学習データによるスケーリング法則や、指示学習および人間からのフィードバック学習が対話能力を最適化しています。</li></ul><p class="impact"><b>影響</b>AIの基本原理を学びたい学習者やエンジニアは、LLMが自然な文章生成や推論を行う技術的背景を把握できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Transformer</dt><dd>Self-Attention機構を用いて文章内の全単語の関係性を並列計算し、高い処理能力を実現した深層学習モデル。</dd><dt>RLHF</dt><dd>人間による評価結果をフィードバックとして受け取り、モデルの出力が人間の意図に沿うよう調整する強化学習手法。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now" target="_blank" rel="noopener noreferrer">Spring Boot 4.1.3がリリースされました</a></h3>
+<p class="orig">原題: Spring Boot 4.1.3 available now</p>
+<p class="src">出典: <a href="https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now" target="_blank" rel="noopener noreferrer">Spring Blog</a> · 2026-11-20</p>
+<ul class="points"><li>Spring Bootのバージョン4.1.3が新たに利用可能となりました。</li><li>本文には著作権および商標に関する権利表記のみが記載されています。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Spring Boot</dt><dd>JavaでWebアプリケーションを容易に開発するためのフレームワーク。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://speakerdeck.com/timakin/definitive-and-pluggable-software-factory" target="_blank" rel="noopener noreferrer">TypeScriptで宣言的かつ拡張可能な開発基盤を構築</a></h3>
+<p class="orig">原題: プラガブルで宣言的なソフトウェアファクトリーを支えるTypeScript</p>
+<p class="src">出典: <a href="https://speakerdeck.com/timakin/definitive-and-pluggable-software-factory" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-22</p>
+<ul class="points"><li>ソフトウェアファクトリーの段階やプラグインを宣言的に定義する構成が示されています。</li><li>Zodによるスキーマ検証やTypeScriptを活用して柔軟な拡張性を実現しています。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Zod</dt><dd>TypeScript環境でデータ構造や型検証を行うスキーマライブラリ。</dd></dl></details>
+</article>
+<article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://speakerdeck.com/bengo4com/20261122-jsconfjp2026-coverage-100" target="_blank" rel="noopener noreferrer">AI活用でフロントエンドのテスト網羅率100%強制を推奨</a></h3>
+<p class="orig">原題: フロントエンドのテストカバレッジは 100%強制がいい</p>
+<p class="src">出典: <a href="https://speakerdeck.com/bengo4com/20261122-jsconfjp2026-coverage-100" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-22</p>
+<ul class="points"><li>AIによるコード修正コストの低下を背景にテスト網羅率100%の強制を提案しています。</li><li>型の調整や判定の切り出しにより不要なテスト除外コメントを削減する手法を説明しています。</li></ul><p class="impact"><b>影響</b>フロントエンド開発者はコードの型調整や処理分離を通じてテストの網羅率改善を図ることができます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>テストカバレッジ</dt><dd>プログラムのコードのうちテストによって実行された割合を示す指標。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/" target="_blank" rel="noopener noreferrer">AWS Emulatorを用いたTerraformの事前検証手法を解説</a></h3>
+<p class="orig">原題: Testing Terraform with AWS Emulator</p>
+<p class="src">出典: <a href="https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-11-22</p>
+<ul class="points"><li>Terraform適用時のエラーを防ぐためAWS Emulatorで事前にテストを行う手法が紹介されました。</li><li>AWS EmulatorはDockerやバイナリ形式でローカルやCI環境にて動作します。</li></ul><p class="impact"><b>影響</b>AWSインフラをTerraformで構築する開発者はローカルやCIへのエミュレータ導入を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Terraform</dt><dd>クラウド等のインフラ構成をコードで定義して自動構築するツール。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://pwn.ai/upload2shell" target="_blank" rel="noopener noreferrer">Ghostscriptの脆弱性により画像等を介した遠隔コマンド実行が可能に</a></h3>
+<p class="orig">原題: Upload2Shell</p>
+<p class="src">出典: <a href="https://pwn.ai/upload2shell" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-22</p>
+<ul class="points"><li>GhostscriptのType 1フォントローダーにサンドボックスを回避できる脆弱性が発見されました。</li><li>画像変換や文書閲覧機能を通じ、WordPressやDebianなど多くの製品で影響が確認されています。</li></ul><p class="impact"><b>影響</b>Ghostscriptや連携するソフトウェアの管理者は、修正プログラムの適用や更新の確認が必要です。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Ghostscript</dt><dd>PostScriptやPDFなどの文書・画像を処理・変換するためのオープンソース基盤ソフトです。</dd><dt>サンドボックス</dt><dd>許可されていない処理やアクセスを制限し、プログラムを安全に実行する隔離環境です。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/" target="_blank" rel="noopener noreferrer">トヨタ等3社が製造コスト削減に向け自動車部品の標準化で合意</a></h3>
+<p class="orig">原題: Toyota, Nissan, and Honda to standardize parts to lower costs</p>
+<p class="src">出典: <a href="https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-11-22</p>
+<ul class="points"><li>トヨタ、日産、ホンダの3社が製造コストの削減を目指し、部品仕様の標準化を開始します。</li><li>初期の対象は鋼材の品質基準、樹脂の規格、ワイヤーハーネスの配色の3分野で、来年から実施予定です。</li></ul><p class="impact"><b>影響</b>国内外の自動車部品サプライヤーは、統一される品質基準や仕様に合わせた対応が必要です。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ワイヤーハーネス</dt><dd>自動車などに張り巡らされ、電力を供給したり信号を伝達したりする電線の束のことです。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/" target="_blank" rel="noopener noreferrer">オーストラリアの研究チームがヒトの肝臓を体外で7週間生存させた</a></h3>
+<p class="orig">原題: A human liver has been kept alive outside the body for a record seven weeks</p>
+<p class="src">出典: <a href="https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> · 2026-11-19</p>
+<ul class="points"><li>自動化された灌流システムを用い、ヒトの肝臓を体外で7週間生存させる記録が達成されました。</li><li>装置が体温と同等の環境で栄養供給や老廃物除去を行い、従来の約2週間という記録を更新しました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>灌流（かんりゅう）</dt><dd>臓器や組織に液体を流し込み、酸素や栄養分を供給して生体機能を維持する手法です。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/" target="_blank" rel="noopener noreferrer">米Silaがパナソニックと10億ドル規模の新世代電池部材の供給契約を結んだ</a></h3>
+<p class="orig">原題: What a billion-dollar deal says about the US battery market</p>
+<p class="src">出典: <a href="https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> · 2026-11-19</p>
+<ul class="points"><li>Silaが開発したシリコン系負極材をパナソニックに供給する大規模契約が締結されました。</li><li>この素材は従来の黒鉛より軽量でエネルギー密度が高く、急速充電やEVの航続距離伸長に貢献します。</li><li>米国防総省から14億ドルの融資を受けており、中国への依存を減らす地政学的な意味合いを持ちます。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>負極材</dt><dd>バッテリーの充電時にリチウムイオンを蓄え、放電時に放出する電極の材料です。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-11-22/">← 2026-11-22</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（54）</summary><ul><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
