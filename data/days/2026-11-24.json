@@ -1,0 +1,388 @@
+{
+  "date": "2026-11-24",
+  "generatedAt": "2026-11-24T03:20:43.319Z",
+  "items": [
+    {
+      "rank": 2,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/",
+      "title": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails",
+      "source": "AWS What's New",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T18:47:00.000Z",
+      "summary": "AWS WAFにおいて、LLMやMCPなどのAIエンドポイントを自動で検出して保護する機能が一般提供されました。API PortalでシャドウAPIを含むAIエンドポイントを認識し、WAF AI Securityで不正メッセージ等をブロックします。コンテンツ検査にはAmazon Bedrockを使用し、東京を含む特定リージョンで利用可能ですが別途料金が発生します。",
+      "headline": "AWSがLLM等のAIエンドポイントを自動検出・保護する機能を一般提供開始",
+      "points": [
+        "AWS WAFにおいて、LLMやMCPなどのAIエンドポイントを自動で検出して保護する機能が一般提供されました。",
+        "API PortalでシャドウAPIを含むAIエンドポイントを認識し、WAF AI Securityで不正メッセージ等をブロックします。",
+        "コンテンツ検査にはAmazon Bedrockを使用し、東京を含む特定リージョンで利用可能ですが別途料金が発生します。"
+      ],
+      "impact": "AWSでAIエンドポイントを運用する利用者は、API Portalでエンドポイントを確認し、WAFによる保護を設定できます。",
+      "glossary": [
+        {
+          "term": "LLM",
+          "explanation": "大規模言語モデルの略で、膨大なテキストデータから人間のような自然な言語を生成・理解するAIモデル。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のデータソースやツールを安全に連携・接続するための共通プロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "source": "Simon Willison",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T23:40:49.000Z",
+      "summary": "Z.aiが重み共有レイヤーを反復実行するループトランスフォーマー構造を初採用したGLM-5.4を発表しました。重み共有レイヤーを反復処理することで、パラメータ数を増やさずに隠れ状態を洗練しモデルを深層化しています。GLM-5.4はオープンウェイトではなく、Z.aiのCoding Planサブスクリプション経由のAPIで利用可能です。",
+      "headline": "Z.aiがループトランスフォーマーを採用した新モデルGLM-5.4を公開",
+      "points": [
+        "Z.aiが重み共有レイヤーを反復実行するループトランスフォーマー構造を初採用したGLM-5.4を発表しました。",
+        "重み共有レイヤーを反復処理することで、パラメータ数を増やさずに隠れ状態を洗練しモデルを深層化しています。",
+        "GLM-5.4はオープンウェイトではなく、Z.aiのCoding Planサブスクリプション経由のAPIで利用可能です。"
+      ],
+      "impact": "GLM-5.4を試す開発者は、Z.aiのCoding Planサブスクリプションに登録してAPIキーを取得する必要があります。",
+      "glossary": [
+        {
+          "term": "ループトランスフォーマー",
+          "explanation": "モデル内の一部レイヤーを繰り返して実行し、パラメータ数を維持したまま計算精度を高める構造。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "source": "Google AI Blog",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "summary": "Google検索のAI ModeにGoogle WalletやDriveなどを接続し、個人に合わせた回答が得られるようになります。Google Walletの接続は本日から開始され、数週間以内にDriveやGeminiアプリにも対応する予定です。利用者は設定の「Connected Apps」から連携するアプリを選択し、いつでもオン・オフを切り替えられます。",
+      "headline": "Google検索のAI機能でWalletやDriveなどの連携が可能に",
+      "points": [
+        "Google検索のAI ModeにGoogle WalletやDriveなどを接続し、個人に合わせた回答が得られるようになります。",
+        "Google Walletの接続は本日から開始され、数週間以内にDriveやGeminiアプリにも対応する予定です。",
+        "利用者は設定の「Connected Apps」から連携するアプリを選択し、いつでもオン・オフを切り替えられます。"
+      ],
+      "impact": "パーソナライズ機能を利用したいユーザーは、検索設定から連携するアプリを個別に選択・設定する必要があります。",
+      "glossary": [
+        {
+          "term": "Gemini",
+          "explanation": "Googleが開発・提供している対話型AIサービスおよびAIモデルの名称です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+      "title": "v2.1.331",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T21:34:41.000Z",
+      "summary": "Amazon BedrockやGoogle Cloud等の環境で、ターミナルからのCode Modeサポートが追加されました。claude doctorへのAPI接続確認機能の追加や、音声入力が自動停止した際の通知機能が実装されました。MCPツールの呼び出しがフリーズする問題や会話サマリーの一部が消失する現象など、多くの不具合が修正されました。",
+      "headline": "Claude Code v2.1.331が公開され機能追加やバグ修正が実施された",
+      "points": [
+        "Amazon BedrockやGoogle Cloud等の環境で、ターミナルからのCode Modeサポートが追加されました。",
+        "claude doctorへのAPI接続確認機能の追加や、音声入力が自動停止した際の通知機能が実装されました。",
+        "MCPツールの呼び出しがフリーズする問題や会話サマリーの一部が消失する現象など、多くの不具合が修正されました。"
+      ],
+      "impact": "Amazon BedrockやGoogle Cloud等の環境でターミナル操作を行うユーザーは、Code Mode機能を利用できます。",
+      "glossary": [
+        {
+          "term": "JSONPath",
+          "explanation": "JSON形式のデータ構造の中から特定の部分や要素を指定・抽出するための記述言語。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータを安全かつ標準的に連携させるためのプロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/jp/blogs/news/nec-kiro-spec-driven-development/",
+      "title": "開発の市民化：Kiro で全社利用のシステム開発に挑む",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-11-24T01:34:20.000Z",
+      "summary": "NECがAWSのAIエージェント開発環境「Kiro」を活用し、コーディング経験が少ないメンバーで社内システムを開発しました。仕様駆動開発を採用し、Steeringへのルール設定やHooksによる履歴記録自動化で品質管理とセキュリティ対策を実施しました。10種類以上のAWSサービス構成をCDKでコード化し、開発着手から5週間で本番環境へのデプロイを達成しました。",
+      "headline": "NECがAI開発環境Kiroを導入し5週間で社内システムを本番公開",
+      "points": [
+        "NECがAWSのAIエージェント開発環境「Kiro」を活用し、コーディング経験が少ないメンバーで社内システムを開発しました。",
+        "仕様駆動開発を採用し、Steeringへのルール設定やHooksによる履歴記録自動化で品質管理とセキュリティ対策を実施しました。",
+        "10種類以上のAWSサービス構成をCDKでコード化し、開発着手から5週間で本番環境へのデプロイを達成しました。"
+      ],
+      "impact": "AIを活用した開発を行うチームは、生成されたコードの確認や最終判断を人が行う役割分担とレビュー体制を整える必要があります。",
+      "glossary": [
+        {
+          "term": "仕様駆動開発",
+          "explanation": "ソフトウェアの開発において、実装前に要件や設計などの仕様を明確に定義して進める開発手法。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "AIモデルが外部システムや標準化されたデータソースと連携するための通信プロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/kenny2017/articles/openwiki-sakura-ai-engine-generation",
+      "title": "さくらのAI Engine で OpenWiki を検証したら DeepSeek と GLM が完走した話",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T13:44:00.000Z",
+      "summary": "さくらのAI Engineに DeepSeek-V4.1-Flash-1017 と GLM-5.3-Flash が追加された。langchain-ai/openevals の全229ファイルを対象に OpenWiki 0.9.0 による生成を試した。",
+      "headline": "さくらのAI Engineの新モデルでOpenWikiの自動生成が検証された",
+      "points": [
+        "さくらのAI Engineに DeepSeek-V4.1-Flash-1017 と GLM-5.3-Flash が追加された。",
+        "langchain-ai/openevals の全229ファイルを対象に OpenWiki 0.9.0 による生成を試した。"
+      ],
+      "impact": "さくらのAI Engineでエージェント処理を試す開発者は環境変数を設定してOpenAI互換エンドポイントを利用できる。",
+      "glossary": [
+        {
+          "term": "OpenWiki",
+          "explanation": "AIエージェント向けにコードベースの構造解説文書を自動生成するツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://qiita.com/kanazawa_teppei/items/dc79f1974244a2f08232",
+      "title": "複数のAI(Claude/ChatGPT/Codex/Gemini)の「いまどこまで」を、Python標準ライブラリだけで1枚のNOW.mdにまとめる",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-24T02:59:33.000Z",
+      "summary": "複数のAIが作業状況を書き込んだJSONを集約しNOW.mdを生成する。Python 3.11以上の標準ライブラリのみで動作し外部依存やAI呼び出しを必要としない。ロックファイルや原子的な置き換えにより複数AIの同時書き込みに対応する。",
+      "headline": "複数AIの進捗を1枚の文書に集約するPythonスクリプトが公開された",
+      "points": [
+        "複数のAIが作業状況を書き込んだJSONを集約しNOW.mdを生成する。",
+        "Python 3.11以上の標準ライブラリのみで動作し外部依存やAI呼び出しを必要としない。",
+        "ロックファイルや原子的な置き換えにより複数AIの同時書き込みに対応する。"
+      ],
+      "impact": "複数AIを併用する開発者は設定ファイルに数行を追加して進捗共有を効率化できる。",
+      "glossary": [
+        {
+          "term": "標準ライブラリ",
+          "explanation": "プログラミング言語に最初から組み込まれており追加導入不要で使えるライブラリ群。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/matsunaopen/articles/ai-behavior-human-oversight",
+      "title": "AIエージェントの振る舞いに、人はどこで関わるべきか",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T22:40:40.000Z",
+      "summary": "人による全件確認は手動承認の常態化を招き危険操作の阻止率低下につながると判明した。静的ルール評価の後に分類器で審査し手動確認を例外のみに絞る設計が広まっている。迂回できない基盤層での隔離と最小権限の設定により被害の上限を抑える必要がある。",
+      "headline": "AIエージェントの安全な運用に向け確認を分類器等へ分散する設計が提唱された",
+      "points": [
+        "人による全件確認は手動承認の常態化を招き危険操作の阻止率低下につながると判明した。",
+        "静的ルール評価の後に分類器で審査し手動確認を例外のみに絞る設計が広まっている。",
+        "迂回できない基盤層での隔離と最小権限の設定により被害の上限を抑える必要がある。"
+      ],
+      "impact": "AIエージェントを導入する開発者は基盤側の隔離環境を整えつつ分類器付きモードの活用を検討する必要がある。",
+      "glossary": [
+        {
+          "term": "分類器",
+          "explanation": "入力されたデータがどのカテゴリに該当するかを自動で判別・評価するプログラム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/cvqprs/articles/1dadc378548c35",
+      "title": "Jiraのバグ起票を10分→18秒にするChrome拡張を作った（Claude・Gemini・GPT-4o・ローカルOllama対応)",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T14:24:45.000Z",
+      "summary": "直近15件の操作パンくずリスト記録と画像編集によりバグ報告の手間を削減する。個人情報を自動で除去・マスクするZero-PII設計でセキュリティに配慮している。ClaudeやGemini等のクラウドAIに加えローカルのOllamaによる完全オフライン動作に対応する。",
+      "headline": "Jiraへのバグ起票を最短18秒で自動化するChrome拡張機能が開発された",
+      "points": [
+        "直近15件の操作パンくずリスト記録と画像編集によりバグ報告の手間を削減する。",
+        "個人情報を自動で除去・マスクするZero-PII設計でセキュリティに配慮している。",
+        "ClaudeやGemini等のクラウドAIに加えローカルのOllamaによる完全オフライン動作に対応する。"
+      ],
+      "impact": "QA業務やWeb開発を行う担当者は本拡張機能を導入してバグ起票時間を短縮できる。",
+      "glossary": [
+        {
+          "term": "PII",
+          "explanation": "氏名やメールアドレスなど個人を特定・識別できるプライバシー情報のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/dvnold/articles/b86b4cc65d64ac",
+      "title": "Kaeso: Rust 製のオープンソース・セルフホスト型 AI ゲートウェイ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T19:56:09.000Z",
+      "summary": "OpenAIやAnthropic互換の単一APIで複数のAIプロバイダーへリクエストをルーティングできます。50のクラウドプロバイダーのほか、OllamaやvLLMなどのローカルモデルにも対応しています。利用額のハード上限設定や障害時の自動フォールバック機能、SSO、MCPポータルを備えています。",
+      "headline": "Rust製のセルフホスト型AIゲートウェイ「Kaeso」が公開",
+      "points": [
+        "OpenAIやAnthropic互換の単一APIで複数のAIプロバイダーへリクエストをルーティングできます。",
+        "50のクラウドプロバイダーのほか、OllamaやvLLMなどのローカルモデルにも対応しています。",
+        "利用額のハード上限設定や障害時の自動フォールバック機能、SSO、MCPポータルを備えています。"
+      ],
+      "impact": "複数のLLMプロバイダーやローカルモデルを自前インフラでまとめて管理したい開発者は導入を検討できます。",
+      "glossary": [
+        {
+          "term": "API",
+          "explanation": "アプリケーション同士がデータや機能を連携・呼び出しするための仕組み。"
+        },
+        {
+          "term": "ゲートウェイ",
+          "explanation": "異なる通信やシステムの間に入り、データの仲介や転送を行う仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "title": "Nvidia Reinstates Jensen Huang as CEO",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-11-23T14:00:18Z",
+      "summary": "スキャンダルで辞任したジェンセン・ファン氏がCEOに即時復帰することが取締役会で決定しました。米政府から安全保障上の問題がない旨の通知を受け、取締役会が満場一致で決定を下しました。ファン氏の辞任後に急落していたNvidiaの株価は、復帰の発表を受けて31％急騰しました。",
+      "headline": "Nvidiaが辞任していたジェンセン・ファン氏のCEO復帰を発表",
+      "points": [
+        "スキャンダルで辞任したジェンセン・ファン氏がCEOに即時復帰することが取締役会で決定しました。",
+        "米政府から安全保障上の問題がない旨の通知を受け、取締役会が満場一致で決定を下しました。",
+        "ファン氏の辞任後に急落していたNvidiaの株価は、復帰の発表を受けて31％急騰しました。"
+      ],
+      "glossary": [
+        {
+          "term": "CEO",
+          "explanation": "最高経営責任者のことで、企業の経営方針決定や業務執行を統括する役職。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://www.itmedia.co.jp/news/article/2611/24/2000003398/",
+      "title": "CrowdStrike、Zscalerを約439億ドルで買収へ 狙いはAIエージェントの安全確保",
+      "source": "ITmedia NEWS",
+      "genre": "tech",
+      "publishedAt": "2026-11-23T22:20:30.000Z",
+      "summary": "CrowdStrikeが全額株式交換によりZscalerを約439億ドルで買収することに最終合意しました。統合基盤の提供を通じて、企業内で普及が進むAIエージェントのセキュリティ保護と管理を強化します。Zscalerの製品群がFalcon基盤へ組み込まれ、Falcon Flexの1契約で利用可能になります。",
+      "headline": "CrowdStrikeがZscalerを約439億ドルで買収合意",
+      "points": [
+        "CrowdStrikeが全額株式交換によりZscalerを約439億ドルで買収することに最終合意しました。",
+        "統合基盤の提供を通じて、企業内で普及が進むAIエージェントのセキュリティ保護と管理を強化します。",
+        "Zscalerの製品群がFalcon基盤へ組み込まれ、Falcon Flexの1契約で利用可能になります。"
+      ],
+      "impact": "両社製品を利用中または検討中の企業は、統合によるライセンス体系「Falcon Flex」での利用開始時期を確認する必要があります。",
+      "glossary": [
+        {
+          "term": "エンドポイント",
+          "explanation": "ネットワークに接続されているPCやスマートフォン、サーバーなどの末端端末。"
+        },
+        {
+          "term": "ゼロトラスト",
+          "explanation": "すべてのアクセスを信用せず、常に認証と検証を行うセキュリティの考え方。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://ladybird.org/posts/alpha/",
+      "title": "Ladybird is now in alpha - Ladybird",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "frontend",
+      "publishedAt": "2026-11-23T23:13:29.000Z",
+      "summary": "ゼロから開発された完全独自のエンジンを搭載するWebブラウザがアルファ版に達しました。macOSとLinux向けにダウンロード可能で、自動更新チャネルを通じて定期的に更新されます。Web自動テストのWebDriverやFirefox DevToolsプロトコルにも対応しています。",
+      "headline": "独自エンジンのWebブラウザ「Ladybird」がアルファ版を公開",
+      "points": [
+        "ゼロから開発された完全独自のエンジンを搭載するWebブラウザがアルファ版に達しました。",
+        "macOSとLinux向けにダウンロード可能で、自動更新チャネルを通じて定期的に更新されます。",
+        "Web自動テストのWebDriverやFirefox DevToolsプロトコルにも対応しています。"
+      ],
+      "impact": "Web制作者はmacOSやLinux環境でWebサイトの動作を試し、不具合があれば報告することが推奨されています。",
+      "glossary": [
+        {
+          "term": "アルファ版",
+          "explanation": "開発の初期段階にあるソフトウェアで、テストやフィードバックを得るために公開される版。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://inside.java/2026/11/23/evolving-java-language/",
+      "title": "Evolving the Java Language: An Inside Perspective",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "summary": "Java言語アーキテクチャのBrian Goetz氏がJavaOne基調講演で言語の進化プロセスを解説しました。講演ではラムダや仮想スレッド等を例に問題の理解や既存コードの保護といった設計上の判断が説明されました。",
+      "headline": "Brian Goetz氏がJava言語の設計と進化のプロセスを解説",
+      "points": [
+        "Java言語アーキテクチャのBrian Goetz氏がJavaOne基調講演で言語の進化プロセスを解説しました。",
+        "講演ではラムダや仮想スレッド等を例に問題の理解や既存コードの保護といった設計上の判断が説明されました。"
+      ],
+      "impact": "Java開発者やアーキテクトはJavaOne 2026のプレイリストで基調講演を確認できます。",
+      "glossary": [
+        {
+          "term": "virtual threads",
+          "explanation": "軽量で大量に作成し実行できるJavaのスレッド実行機構。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://www.publickey1.jp/blog/26/postgresql_19repackio.html",
+      "title": "PostgreSQL 19正式リリース。ノンブロッキングなREPACKやI/Oワーカーのオートスケールなど新機能",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "backend",
+      "publishedAt": "2026-11-23T15:39:31.000Z",
+      "summary": "オープンソースRDBのPostgreSQL 19正式版が延期を経てリリースされました。Autovacuumの並列高速化やノンブロッキングなREPACKコマンドが導入されました。I/Oワーカーの自動スケールやバルクインサートの約2倍高速化などが実施されました。",
+      "headline": "PostgreSQL 19正式版がリリースされ新機能や高速化を実装",
+      "points": [
+        "オープンソースRDBのPostgreSQL 19正式版が延期を経てリリースされました。",
+        "Autovacuumの並列高速化やノンブロッキングなREPACKコマンドが導入されました。",
+        "I/Oワーカーの自動スケールやバルクインサートの約2倍高速化などが実施されました。"
+      ],
+      "impact": "PostgreSQLの利用者は新機能や詳細をPostgreSQL 19 Press Kitで確認できます。",
+      "glossary": [
+        {
+          "term": "Autovacuum",
+          "explanation": "不要になったデータ領域を自動で回収し再利用可能にする機能。"
+        },
+        {
+          "term": "クエリプランナー",
+          "explanation": "データベースへの問い合わせに対して最も効率的な実行計画を選択する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 140,
+    "shortlisted": 80,
+    "bodyFailures": 0,
+    "summaryFailures": 3
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 24715,
+    "outputTokens": 16302
+  },
+  "offline": false
+}
