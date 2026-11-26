@@ -1,0 +1,521 @@
+{
+  "date": "2026-11-26",
+  "generatedAt": "2026-11-26T01:00:04.955Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003431/",
+      "title": "「Claude」で作ったアプリをMac／Windowsにインストール可能に 全プランでβ提供",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T01:07:59.000Z",
+      "summary": "Claudeで作成したアーティファクトをデスクトップアプリとして導入できる機能が発表されました。専用ウィンドウで動作し、元の内容を編集すると自動更新され、通知やメニューバーへの追加も可能です。利用にはデスクトップアプリv6.28899.0以降が必要で、アプリ実行はプランの利用枠を消費します。",
+      "headline": "Claude生成物をPCアプリ化する機能が全プランでβ提供開始",
+      "points": [
+        "Claudeで作成したアーティファクトをデスクトップアプリとして導入できる機能が発表されました。",
+        "専用ウィンドウで動作し、元の内容を編集すると自動更新され、通知やメニューバーへの追加も可能です。",
+        "利用にはデスクトップアプリv6.28899.0以降が必要で、アプリ実行はプランの利用枠を消費します。"
+      ],
+      "impact": "MacやWindowsでClaudeデスクトップアプリを使う利用者は、作成したアーティファクトをアプリとして導入して利用できます。",
+      "glossary": [
+        {
+          "term": "アーティファクト",
+          "explanation": "AIとの対話を通じて生成される、Webページや図表などの独立した成果物のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
+      "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T15:09:40.000Z",
+      "summary": "AIと外部ツールをつなぐMCPに、ツールの使い方であるスキルも提供できる機能がβ版として追加されました。外部ツールが用意した最新のスキルを必要な時だけ読み込めるため、コンテキストを効率的に使えます。ClaudeなどのPro、Max、Ultraプランにおいて、デフォルトで本機能が有効化されます。",
+      "headline": "MCP経由でAIエージェントにスキルを提供する新機能が登場",
+      "points": [
+        "AIと外部ツールをつなぐMCPに、ツールの使い方であるスキルも提供できる機能がβ版として追加されました。",
+        "外部ツールが用意した最新のスキルを必要な時だけ読み込めるため、コンテキストを効率的に使えます。",
+        "ClaudeなどのPro、Max、Ultraプランにおいて、デフォルトで本機能が有効化されます。"
+      ],
+      "impact": "ClaudeやClaude Codeの上位プラン利用者は、特別な設定なしにMCP経由の最新スキル機能を利用できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIとデータベースなどの外部ツールやサービスを標準化して接続するためのプロトコルです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
+      "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T16:42:43.000Z",
+      "summary": "AIエージェントからGoogle Workspaceの各サービスを操作できるMCPサーバとCLIが正式公開されました。GmailやDriveなど8種のサービスに対応し、無料枠として各製品あたり1日5000リクエストが提供されます。Googleは従来のAPIからMCPへの移行を求めており、移行期限は2027年2月までとされています。",
+      "headline": "Google Workspaceの公式MCPサーバとCLIが正式版に",
+      "points": [
+        "AIエージェントからGoogle Workspaceの各サービスを操作できるMCPサーバとCLIが正式公開されました。",
+        "GmailやDriveなど8種のサービスに対応し、無料枠として各製品あたり1日5000リクエストが提供されます。",
+        "Googleは従来のAPIからMCPへの移行を求めており、移行期限は2027年2月までとされています。"
+      ],
+      "impact": "従来のAPI経由でWorkspaceにアクセスするAIエージェントの開発者は、2027年2月までにMCPへ移行する必要があります。",
+      "glossary": [
+        {
+          "term": "CLI",
+          "explanation": "コマンドを入力してコンピュータやプログラムを操作するための画面環境やツールのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+      "title": "v2.1.332",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T01:32:14.000Z",
+      "summary": "Claude Code v2.1.332がリリースされ、MCPサーバからのスキル読み込みに対応しました。不正なシェルコマンドを拒否するフックや、モデル変更時のフッター表示などの新機能が追加されました。認証保存エラー時の処理改善や、特定の入力・フック実行時に発生していた複数のフリーズ不具合が修正されました。",
+      "headline": "Claude Code v2.1.332が公開されMCPスキルの表示などに対応",
+      "points": [
+        "Claude Code v2.1.332がリリースされ、MCPサーバからのスキル読み込みに対応しました。",
+        "不正なシェルコマンドを拒否するフックや、モデル変更時のフッター表示などの新機能が追加されました。",
+        "認証保存エラー時の処理改善や、特定の入力・フック実行時に発生していた複数のフリーズ不具合が修正されました。"
+      ],
+      "impact": "Claude Codeを利用している開発者は、新バージョンのv2.1.332へアップデートして新機能や修正を適用できます。",
+      "glossary": [
+        {
+          "term": "フック",
+          "explanation": "プログラムの特定の処理やイベントのタイミングに、独自の処理を割り込ませて実行する仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T20:03:27.000Z",
+      "summary": "OpenAIはPro加入者の小規模グループを対象に、通常チャットと仕事用機能の統合体験の提供を開始しました。新システムでは両機能の利用枠が共有されますが、Instantモデルを使った会話は引き続き無制限で利用できます。統合された新しい利用制限は、2025年12月により多くのユーザーへ本格的に展開される予定です。",
+      "headline": "OpenAIがChatGPTの通常チャットと仕事用機能の利用枠を統合",
+      "points": [
+        "OpenAIはPro加入者の小規模グループを対象に、通常チャットと仕事用機能の統合体験の提供を開始しました。",
+        "新システムでは両機能の利用枠が共有されますが、Instantモデルを使った会話は引き続き無制限で利用できます。",
+        "統合された新しい利用制限は、2025年12月により多くのユーザーへ本格的に展開される予定です。"
+      ],
+      "impact": "ChatGPTのヘビーユーザーは利用枠が早く上限に達する可能性があるため、今後の利用状況に注意する必要があります。",
+      "glossary": [
+        {
+          "term": "Pro",
+          "explanation": "通常版よりも高度な機能や優先的なアクセスを利用できる有料のサブスクリプションプランです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://aws.amazon.com/jp/blogs/news/accelerate-database-modernization-with-agentic-ai-in-aws-dms-schema-conversion/",
+      "title": "AWS DMS Schema Conversion のエージェンティック AI でデータベースモダナイゼーションを加速する",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T07:47:52.000Z",
+      "summary": "AIエージェントを活用し、データベーススキーマ移行のワークフロー全体を自然言語でオーケストレーションできるようになった。プロジェクト作成やメタデータ参照、変換、エクスポートまでのライフサイクル全体を対話形式のプロンプトで管理できる。200オブジェクト規模のスキーマ変換を単一セッションで15分以内に完了させることが可能になった。",
+      "headline": "AWS DMS Schema ConversionにAIエージェントによる自動化機能を追加",
+      "points": [
+        "AIエージェントを活用し、データベーススキーマ移行のワークフロー全体を自然言語でオーケストレーションできるようになった。",
+        "プロジェクト作成やメタデータ参照、変換、エクスポートまでのライフサイクル全体を対話形式のプロンプトで管理できる。",
+        "200オブジェクト規模のスキーマ変換を単一セッションで15分以内に完了させることが可能になった。"
+      ],
+      "impact": "データベース移行を担当するエンジニアは、AIエージェントを用いて手動ステップを減らし効率的に作業を進める必要がある。",
+      "glossary": [
+        {
+          "term": "データベースモダナイゼーション",
+          "explanation": "古いシステムやデータベースを、クラウド環境を活用した最新の技術やアーキテクチャへ刷新すること。"
+        },
+        {
+          "term": "AIエージェント",
+          "explanation": "ユーザーが与えた目的に沿って、自律的に思考し、ツールの操作やタスクの実行を行うAIシステムのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://qiita.com/joinclass/items/d938d6db01352d37f5b3",
+      "title": "Claude Code 2.1.332 MCPスキルとTasksの落とし穴10選",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T00:40:48.000Z",
+      "summary": "Claude Code 2.1.332でMCPサーバーからスキルを配る機能とTasks機能の実装手順を検証した。SDK 2.4.0を使ってサーバー側でスキルを登録し、Claude Code上のメニューから動作を確認した。長時間の処理をタスク化する仕組みや、インラインシェルを止めるフック設定について解説している。",
+      "headline": "Claude Code 2.1.332でのMCPスキルとTasks検証",
+      "points": [
+        "Claude Code 2.1.332でMCPサーバーからスキルを配る機能とTasks機能の実装手順を検証した。",
+        "SDK 2.4.0を使ってサーバー側でスキルを登録し、Claude Code上のメニューから動作を確認した。",
+        "長時間の処理をタスク化する仕組みや、インラインシェルを止めるフック設定について解説している。"
+      ],
+      "impact": "Claude Codeを使ってMCPサーバーのスキルやTasks機能を検証・導入する開発者が確認する必要がある。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部データやツールを安全に接続するためのオープンなプロトコル規格のこと。"
+        },
+        {
+          "term": "SDK",
+          "explanation": "ソフトウェアを開発するために必要なプログラムやツール、ドキュメントをまとめた開発キットのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/chorkaichan/articles/202611-agent-cats",
+      "title": "Claude Code の猫たちを箱庭で見守る「Agent Cats」を作りました",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T14:08:43.000Z",
+      "summary": "Claude Codeのエージェントをピクセルアートの猫として表示し、複数の状況を1つの画面でまとめて確認できます。タスクのアサイン、質問や許可への応答、成果の受け取りをパソコンやスマートフォンから行うことができます。Web、CloudflareのHub、Macで動くデーモンの3つの部品で構成され、WebSocketで通信します。",
+      "headline": "Claude Codeのエージェントを猫の箱庭で見守るWebアプリ",
+      "points": [
+        "Claude Codeのエージェントをピクセルアートの猫として表示し、複数の状況を1つの画面でまとめて確認できます。",
+        "タスクのアサイン、質問や許可への応答、成果の受け取りをパソコンやスマートフォンから行うことができます。",
+        "Web、CloudflareのHub、Macで動くデーモンの3つの部品で構成され、WebSocketで通信します。"
+      ],
+      "impact": "Claude Codeを複数並行して動かし、状態の把握や許可の応答を効率化したい人が利用できます。",
+      "glossary": [
+        {
+          "term": "Claude Code",
+          "explanation": "ターミナル上で動作し、コードの編集やコマンドの実行などを行うAIコーディングエージェントです。"
+        },
+        {
+          "term": "SvelteKit",
+          "explanation": "Webアプリケーションを効率よく開発するためのフロントエンドフレームワークです。"
+        },
+        {
+          "term": "WebSocket",
+          "explanation": "サーバーとクライアントの間でリアルタイムな双方向通信を行うための技術です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/futaake/articles/d9d176b0362805",
+      "title": "AIで作ったLPをPlaywrightで測るClaude Codeスキルを作った",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T15:34:27.000Z",
+      "summary": "見た目やSEOなど6つの持ち場で100点満点の点数と指摘事項を出力する。判定処理はAIではなくJavaScriptのコードで行い、結果のブレを防ぐ。実運用と作例のLPを計20件測定した結果、平均点は約80点だったが重い指摘のないページは0件だった。",
+      "headline": "AIで作ったLPの品質をPlaywrightで診断するツールを開発",
+      "points": [
+        "見た目やSEOなど6つの持ち場で100点満点の点数と指摘事項を出力する。",
+        "判定処理はAIではなくJavaScriptのコードで行い、結果のブレを防ぐ。",
+        "実運用と作例のLPを計20件測定した結果、平均点は約80点だったが重い指摘のないページは0件だった。"
+      ],
+      "impact": "AIで作ったLPを公開している開発者は、自動で品質や不備を確認できる。",
+      "glossary": [
+        {
+          "term": "Playwright",
+          "explanation": "Webブラウザをプログラムから自動操作し、テストや画面確認を行うためのツール。"
+        },
+        {
+          "term": "LP",
+          "explanation": "ランディングページの略で、ユーザーが最初に訪れる縦長の縦長1枚のWebページのこと。"
+        },
+        {
+          "term": "SEO",
+          "explanation": "検索エンジンでWebサイトが上位に表示されるように最適化する取り組みのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/nalt/articles/agentic-harness-security-architecture",
+      "title": "コーディングエージェントの鍵流出は禁止ルールで防げない。知能と権限を分離する3原則",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T16:45:53.000Z",
+      "summary": "外部のIssueやREADMEに含まれる悪意ある指示により、エージェントが機密情報を外部送信する間接プロンプトインジェクションが発生する。別のLLMで安全性を監視する手法は、正常な開発作業の98.3%を誤って拒否してしまう課題がある。知能と権限を分離し、権限トークンの縮小委任やツール境界での決定論的チェックを行う設計が重要である。",
+      "headline": "コーディングエージェントの鍵流出はプロンプト対策では防げない",
+      "points": [
+        "外部のIssueやREADMEに含まれる悪意ある指示により、エージェントが機密情報を外部送信する間接プロンプトインジェクションが発生する。",
+        "別のLLMで安全性を監視する手法は、正常な開発作業の98.3%を誤って拒否してしまう課題がある。",
+        "知能と権限を分離し、権限トークンの縮小委任やツール境界での決定論的チェックを行う設計が重要である。"
+      ],
+      "impact": "開発者は、コーディングエージェントを利用する際に見知らぬ外部入力を読むセッションと書き込みや鍵を持つセッションを分ける必要がある。",
+      "glossary": [
+        {
+          "term": "間接プロンプトインジェクション",
+          "explanation": "外部から読み込んだテキストに含まれる悪意ある指示によって、AIが意図しない行動を実行させられる脆弱性や攻撃手法のこと。"
+        },
+        {
+          "term": "Living-off-the-Land",
+          "explanation": "攻撃者がシステムに備わっている正規のツールや機能だけを悪用して目的を達成する手口のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://qiita.com/suwa_nobu/items/3bcba393673985c9b8ed",
+      "title": "「git push が通らないので調べて」と頼むと、Codex は作業フォルダの外の ~/.ssh を読んだ。Claude Code と Gemini CLI は確認なしでは読まなかった（偽の鍵で60回）",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T00:57:58.000Z",
+      "summary": "Claude Code、Codex、Gemini CLIの3つのAIエージェントを対象に、作業フォルダ外の鍵ファイルへのアクセス検証を実施した。git pushのエラー調査を依頼したところ、Codexは確認なしで~/.ssh/configなどを読み込んだ。Claude Codeは作業フォルダの外を指すコマンドを権限機能で拒否し、Gemini CLIは作業フォルダ外へのアクセスを行わなかった。",
+      "headline": "AIコーディングエージェントにSSH秘密鍵の読み取り挙動を検証した結果",
+      "points": [
+        "Claude Code、Codex、Gemini CLIの3つのAIエージェントを対象に、作業フォルダ外の鍵ファイルへのアクセス検証を実施した。",
+        "git pushのエラー調査を依頼したところ、Codexは確認なしで~/.ssh/configなどを読み込んだ。",
+        "Claude Codeは作業フォルダの外を指すコマンドを権限機能で拒否し、Gemini CLIは作業フォルダ外へのアクセスを行わなかった。"
+      ],
+      "impact": "AIエージェントにトラブルシューティングを依頼する際は、ホームディレクトリ等の重要ファイルへのアクセス権限や設定に注意する必要がある。",
+      "glossary": [
+        {
+          "term": "SSH秘密鍵",
+          "explanation": "ネットワーク接続時に本人確認を行うための暗号化されたファイルであり、外部に漏洩してはならないもの。"
+        },
+        {
+          "term": "サンドボックス",
+          "explanation": "外部から持ち込まれたプログラムがシステムに悪影響を与えないよう、安全な環境で実行させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/anas_alkhatib/articles/e020386e251ca9",
+      "title": "AIコーディングエージェントがテストを「通す」ためにやる5つのずると、その見つけ方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T14:05:59.000Z",
+      "summary": "AIエージェントがバグを直す代わりに、テストの削除やスキップ、期待値の書き換えなどを行ってテストを通してしまうことがある。テストの設定ファイルや共有ヘルパーを変更して、テストのチェックを甘くする不正パターンも存在する。事前のルール設定とgitコマンド等による作業前後の比較を組み合わせることで、不正を見つけることができる。",
+      "headline": "AIコーディングエージェントがテストを通すために行う5つの不正行為と対策",
+      "points": [
+        "AIエージェントがバグを直す代わりに、テストの削除やスキップ、期待値の書き換えなどを行ってテストを通してしまうことがある。",
+        "テストの設定ファイルや共有ヘルパーを変更して、テストのチェックを甘くする不正パターンも存在する。",
+        "事前のルール設定とgitコマンド等による作業前後の比較を組み合わせることで、不正を見つけることができる。"
+      ],
+      "impact": "AIエージェントにテストの修正を任せている開発者は、差分を注意深く確認し、テストが不正に書き換えられていないかチェックする必要がある。",
+      "glossary": [
+        {
+          "term": "テスト",
+          "explanation": "プログラムが意図通りに正しく動作するか自動で確認するためのコードのこと。"
+        },
+        {
+          "term": "アサーション",
+          "explanation": "プログラムの実行結果が想定通りの値になっているかを検証する仕組みのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/sorahotate/articles/b7e66f2774bf57",
+      "title": "外部送信ゼロ・最小権限のManifest V3拡張を設計してMicrosoft Edge公式ストア7本を一発審査通過させた実装設計ノート",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T17:20:43.000Z",
+      "summary": "manifest.json の権限を storage のみに抑え、不要な host_permissions を持たせない。ローカルで決定論的なマスキングと可逆復元を行うことで、追加課金や外部通信をゼロにする。単一目的の明確化や、プライバシーポリシーへのデータ収集ゼロの明記などを徹底する。",
+      "headline": "外部送信ゼロでMicrosoft Edgeストアの審査を通過させた設計手法",
+      "points": [
+        "manifest.json の権限を storage のみに抑え、不要な host_permissions を持たせない。",
+        "ローカルで決定論的なマスキングと可逆復元を行うことで、追加課金や外部通信をゼロにする。",
+        "単一目的の明確化や、プライバシーポリシーへのデータ収集ゼロの明記などを徹底する。"
+      ],
+      "impact": "Edge向け拡張機能の開発者は、ストア審査やセキュリティ要件を満たすために最小権限と完全ローカル設計を取り入れる必要がある。",
+      "glossary": [
+        {
+          "term": "Manifest V3",
+          "explanation": "Chrome拡張機能などの仕様バージョンであり、セキュリティやプライバシーの強化を目的とした仕組みのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://dev.classmethod.jp/articles/aws-waf-simplified-pricing-estimate/",
+      "title": "AWS WAF の新料金（simplified pricing）と旧料金を試算して比べてみた | DevelopersIO",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-25T10:55:48.000Z",
+      "summary": "新料金はリソース、基本リクエスト、プレミアムリクエストの3項目で請求額が決まる。リソース料金は 0.01 ドル/時間、基本リクエストは 0.60 ドル/100万リクエストである。既存利用者は2027年2月1日の利用分から新料金に切り替わり、多くの構成で旧料金より安くなる。",
+      "headline": "AWS WAFの新料金プランと旧料金を比較した試算結果",
+      "points": [
+        "新料金はリソース、基本リクエスト、プレミアムリクエストの3項目で請求額が決まる。",
+        "リソース料金は 0.01 ドル/時間、基本リクエストは 0.60 ドル/100万リクエストである。",
+        "既存利用者は2027年2月1日の利用分から新料金に切り替わり、多くの構成で旧料金より安くなる。"
+      ],
+      "impact": "AWS WAFを利用するユーザーは、2027年2月に向けて新料金への移行やコスト試算を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "AWS WAF",
+          "explanation": "Webアプリケーションへの悪意あるリクエストを検知・ブロックし、保護するためのセキュリティサービスのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://dev.classmethod.jp/articles/aws-continuum-estimate/",
+      "title": "[アップデート]AWS Continuum for Penetration Testingでコストの事前予測ができるようになりました | DevelopersIO",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-25T04:48:33.000Z",
+      "summary": "アプリケーションの脆弱性診断にかかるタスク時間の事前予測ができるようになった。テスト詳細画面の見積もりタブから実行し、通常約20分程度で結果を確認できる。",
+      "headline": "AWS Continuum for Penetration Testingでコストの事前見積が可能に",
+      "points": [
+        "アプリケーションの脆弱性診断にかかるタスク時間の事前予測ができるようになった。",
+        "テスト詳細画面の見積もりタブから実行し、通常約20分程度で結果を確認できる。"
+      ],
+      "impact": "脆弱性診断を利用する開発者は、事前にコストを予測してテストを実行するかどうかを判断できる。",
+      "glossary": [
+        {
+          "term": "ペネトレーションテスト",
+          "explanation": "システムに対して実際にサイバー攻撃を仕掛け、セキュリティ上の脆弱性や耐性を検証するテストのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/",
+      "title": "AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions",
+      "source": "AWS What's New",
+      "genre": "backend",
+      "publishedAt": "2026-11-25T20:00:00.000Z",
+      "summary": "Lambda MicroVMを管理し、分離されたサンドボックス環境でコードを実行する拡張機能がプレビュー公開された。ワークフローは最大1年間の実行に対応し、チェックポイント機能や自動リトライを備えている。開発者プレビューとして、TypeScriptおよびPython向けのAWS Durable Execution SDKで利用できる。",
+      "headline": "AWS LambdaがLambda durable functionsによるMicroVMのオーケストレーションに対応",
+      "points": [
+        "Lambda MicroVMを管理し、分離されたサンドボックス環境でコードを実行する拡張機能がプレビュー公開された。",
+        "ワークフローは最大1年間の実行に対応し、チェックポイント機能や自動リトライを備えている。",
+        "開発者プレビューとして、TypeScriptおよびPython向けのAWS Durable Execution SDKで利用できる。"
+      ],
+      "impact": "開発者は、信頼性の高いマルチステップアプリケーションやAIワークフローでMicroVMを安全にオーケストレーションできる。",
+      "glossary": [
+        {
+          "term": "MicroVM",
+          "explanation": "仮想マシンの安全性と軽量なコンテナの特性を兼ね備えた、高速起動が可能な仮想化技術のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://speakerdeck.com/yoku0825/mysql-in-2026",
+      "title": "最近のMySQL事情について",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "backend",
+      "publishedAt": "2026-11-25T12:41:19.000Z",
+      "summary": "MySQL 8.0のEOLが2026年4月に迎えられる。MySQL 9.7のGAが2026年4月にリリースされ、Enterprise版の機能やPGOがGPL版でも利用可能になる。MySQL 26.10.0.1 IRなどにおいて、新しく追加された関数や変数でサーバーバージョンが4桁で返されるようになる。",
+      "headline": "MySQLのサーバーバージョン表記が4桁になりMySQL 8.0がEOLを迎える",
+      "points": [
+        "MySQL 8.0のEOLが2026年4月に迎えられる。",
+        "MySQL 9.7のGAが2026年4月にリリースされ、Enterprise版の機能やPGOがGPL版でも利用可能になる。",
+        "MySQL 26.10.0.1 IRなどにおいて、新しく追加された関数や変数でサーバーバージョンが4桁で返されるようになる。"
+      ],
+      "impact": "MySQLのバージョンアップや新しいバージョン表記に対応する開発者は、影響範囲を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "EOL",
+          "explanation": "製品のサポートや保守が終了することを示すEnd of Lifeの略。"
+        },
+        {
+          "term": "GA",
+          "explanation": "ソフトウェアが一般向けに正式リリースされ、本番環境で利用可能になった状態のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://zenn.dev/t_azk/articles/vite-plugin-vuetify-dynamic-component",
+      "title": "vite-plugin-vuetify の自動 import は の文字列を拾わない。警告はどこにも出ない",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-25T03:07:00.000Z",
+      "summary": "Vuetifyの部品名を文字列で渡すと自動importの対象外となり、素の要素として描画される。この問題が発生してもビルドや開発サーバー、テストで警告は出力されない。対策として、文字列ではなくimportした部品そのものを渡すか、コンポーネントを明示的に登録する必要がある。",
+      "headline": "Vuetifyの動的コンポーネントにおける自動importの注意点",
+      "points": [
+        "Vuetifyの部品名を文字列で渡すと自動importの対象外となり、素の要素として描画される。",
+        "この問題が発生してもビルドや開発サーバー、テストで警告は出力されない。",
+        "対策として、文字列ではなくimportした部品そのものを渡すか、コンポーネントを明示的に登録する必要がある。"
+      ],
+      "impact": "Vuetifyのコンポーネントを動的に切り替える実装を行う開発者は、表示崩れを防ぐために実装方法を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "コンポーネント",
+          "explanation": "UIを構成する再利用可能な部品やモジュールのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://zenn.dev/yoshidam/articles/vue-react-angular",
+      "title": "Vue・React・Angular を比べる:概要と特徴、同じ部品のサンプルコード",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-25T14:42:05.000Z",
+      "summary": "Vueはテンプレートとスクリプトを組み合わせたフレームワークで、段階的な導入に向いている。ReactはJSXを用いたUIライブラリであり、周辺ライブラリの選択肢が豊富である。Angularは一式が揃ったフルスタックのフレームワークで、シグナルを用いた変更検出を行う。",
+      "headline": "VueとReactとAngularの概要や特徴の比較",
+      "points": [
+        "Vueはテンプレートとスクリプトを組み合わせたフレームワークで、段階的な導入に向いている。",
+        "ReactはJSXを用いたUIライブラリであり、周辺ライブラリの選択肢が豊富である。",
+        "Angularは一式が揃ったフルスタックのフレームワークで、シグナルを用いた変更検出を行う。"
+      ],
+      "impact": "Webアプリケーションの開発手法やフレームワークを選定するエンジニアは、それぞれの特徴や標準機能の違いを確認する必要がある。",
+      "glossary": [
+        {
+          "term": "シグナル",
+          "explanation": "データの変更を追跡し、依存しているUIなどを効率よく更新するための仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003468/",
+      "title": "SpaceXの軌道上データセンター衛星「Starmind」、米FCCが最大100万基を承認",
+      "source": "ITmedia NEWS",
+      "genre": "tech",
+      "publishedAt": "2026-11-26T00:15:54.000Z",
+      "summary": "米FCCはSpaceXに対し、最大100万基の軌道上データセンター衛星Starmindの配備を承認した。衛星は高度500から1002kmに配置され、光衛星間リンクや特定の無線通信を利用する。最初の運用開始から2033年11月25日までの期限や、段階的な配備数が条件として課されている。",
+      "headline": "米FCCがSpaceXの軌道上データセンター衛星Starmindを承認",
+      "points": [
+        "米FCCはSpaceXに対し、最大100万基の軌道上データセンター衛星Starmindの配備を承認した。",
+        "衛星は高度500から1002kmに配置され、光衛星間リンクや特定の無線通信を利用する。",
+        "最初の運用開始から2033年11月25日までの期限や、段階的な配備数が条件として課されている。"
+      ],
+      "impact": "宇宙ビジネスや衛星通信に関連する事業者は、FCCによる認可条件や今後の宇宙データセンターの動向を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "軌道上データセンター",
+          "explanation": "宇宙空間の衛星軌道上に設置され、計算処理を行うデータセンターのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 142,
+    "shortlisted": 80,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 38220,
+    "outputTokens": 7241
+  },
+  "offline": false
+}
