@@ -1,0 +1,512 @@
+{
+  "date": "2026-11-27",
+  "generatedAt": "2026-11-27T01:01:37.710Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://gihyo.jp/article/2026/11/skills-over-mcp",
+      "title": "Anthropic、MCPサーバーがスキルを配信する「Skills over MCP」をパブリックベータ公開 ―Tasks、Elicitationの一般提供も開始 | gihyo.jp",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T09:44:20.000Z",
+      "summary": "MCPサーバーから具体的な作業手順やスキルをClaudeへ配信できるようになりました。バックグラウンド処理のTasksや確認を挟むElicitationも一般提供を開始しました。ClaudeのProやMaxなどで利用可能で、Teamプランは管理者の有効化が必要です。",
+      "headline": "AnthropicがMCPサーバー経由でスキルを配信する新機能を公開",
+      "points": [
+        "MCPサーバーから具体的な作業手順やスキルをClaudeへ配信できるようになりました。",
+        "バックグラウンド処理のTasksや確認を挟むElicitationも一般提供を開始しました。",
+        "ClaudeのProやMaxなどで利用可能で、Teamプランは管理者の有効化が必要です。"
+      ],
+      "impact": "自前サーバーでスキルを配布したい開発者は、Skills機能拡張を実装する必要があります。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIと外部ツールやデータソースを標準化して接続するためのプロトコルです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T09:44:23Z",
+      "summary": "2027年2月1日より、AIエージェントは指定のMCPサーバー経由でのアクセスが必須となります。一般提供のGmailサーバーは検索や下書き作成のみで、送信や返信などは行えません。Workspaceから得たデータの保持期間は最長30日に制限され、モデル学習も禁止されます。",
+      "headline": "GoogleがAIによるWorkspace接続にMCPサーバー利用を義務化",
+      "points": [
+        "2027年2月1日より、AIエージェントは指定のMCPサーバー経由でのアクセスが必須となります。",
+        "一般提供のGmailサーバーは検索や下書き作成のみで、送信や返信などは行えません。",
+        "Workspaceから得たデータの保持期間は最長30日に制限され、モデル学習も禁止されます。"
+      ],
+      "impact": "GmailやDriveのAPIをAIで利用する開発者は、新規約やMCPの機能制限への対応が必要です。",
+      "glossary": [
+        {
+          "term": "REST API",
+          "explanation": "Web標準の通信規格を用いてシステム同士がデータを送受信する仕組みのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://zenn.dev/airtanker/articles/agent-browser-decisions-three-tier-plans",
+      "title": "Claude Codeの定型ブラウザ操作を2回目からLLMなし1.5秒に。迷う手だけDecisionモデルに聞くCLI&SKILL",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T17:04:01.000Z",
+      "summary": "初回操作をJSON手順書に保存し、2回目以降はLLMを使わず約1.5秒で実行します。ボタン名などが変更された場合のみ軽量な決定モデルを呼び出し、手順書を自動更新します。不一致時の誤クリックを防ぐため、3段階の要素選択や安全チェック機構を備えています。",
+      "headline": "Claude Codeのブラウザ定型操作を高速化するツールが公開",
+      "points": [
+        "初回操作をJSON手順書に保存し、2回目以降はLLMを使わず約1.5秒で実行します。",
+        "ボタン名などが変更された場合のみ軽量な決定モデルを呼び出し、手順書を自動更新します。",
+        "不一致時の誤クリックを防ぐため、3段階の要素選択や安全チェック機構を備えています。"
+      ],
+      "impact": "Claude CodeでWebの繰り返し操作を自動化したい開発者は、本ツールでコストと時間を削減できます。",
+      "glossary": [
+        {
+          "term": "CLI",
+          "explanation": "画面上で文字を入力してコンピュータに命令を与える操作環境のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://anond.hatelabo.jp/20261126144022",
+      "title": "CLAUDE.md / AGENTS.md を Claude Codeに継続的に書かせる",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T05:40:51.000Z",
+      "summary": "望ましい出力例を与え、Claude Code自身に最小限のCLAUDE.mdへ調整させます。モデル性能の変化に合わせて毎週定期実行し、dotfilesへのPRを自動作成します。不要な記述を削ぎ落とし、最新環境で必要かつ最小限の設定内容を維持できます。",
+      "headline": "Claude Codeの設定ファイルをモデル自身に定期更新させる手法",
+      "points": [
+        "望ましい出力例を与え、Claude Code自身に最小限のCLAUDE.mdへ調整させます。",
+        "モデル性能の変化に合わせて毎週定期実行し、dotfilesへのPRを自動作成します。",
+        "不要な記述を削ぎ落とし、最新環境で必要かつ最小限の設定内容を維持できます。"
+      ],
+      "impact": "Claude Codeを継続利用するエンジニアは、設定の陳腐化を防ぎ保守の手間を軽減できます。",
+      "glossary": [
+        {
+          "term": "dotfiles",
+          "explanation": "開発環境の設定ファイル群をGitなどで一括管理・共有する仕組みのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/intprime/articles/devstd-01-one-standard-many-repos",
+      "title": "プロジェクトごとに、ルールが少しずつ違っていく。1つの標準を十数のプロジェクトに配るまで",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T14:52:58.000Z",
+      "summary": "プロジェクトごとに乖離した設定や規約を一元管理し自動配布する仕組みを作った。共通規則をdocs/common/に集約し固有設定と分けて上書きを防いだ。現場で詰まった手順を実行ログ経由で吸い上げ標準側を修正する運用を定めた。",
+      "headline": "Claude Code向けの開発標準を複数プロジェクトに配る仕組みを構築",
+      "points": [
+        "プロジェクトごとに乖離した設定や規約を一元管理し自動配布する仕組みを作った。",
+        "共通規則をdocs/common/に集約し固有設定と分けて上書きを防いだ。",
+        "現場で詰まった手順を実行ログ経由で吸い上げ標準側を修正する運用を定めた。"
+      ],
+      "impact": "Claude Codeで複数リポジトリを管理する開発者は、標準の共通化や配布構造の設計に役立てられます。",
+      "glossary": [
+        {
+          "term": "CLAUDE.md",
+          "explanation": "AIアシスタントのClaudeに行わせる作業指示や制約事項を記述する設定ファイル。"
+        },
+        {
+          "term": "pre-commit",
+          "explanation": "Gitでコミットを実行する直前に、テストやコード検証を自動実行する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/aioneautopilot/articles/ai-zero-capital-founder-01",
+      "title": "資金0円でAIに自律起業させる実験を始めた【設計編】",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T14:21:55.000Z",
+      "summary": "AIに資金0円で事業検証と失敗時の切り替えを自律して進めさせる実験を始めた。状態ファイルや14日・30日の撤退基準を整備し、セッション切断後も再開できる。人間は承認者としてキュー処理や公開前確認を担い、フックで無断公開を防ぐ。",
+      "headline": "資金0円でClaude Codeに自律起業させる実験が開始",
+      "points": [
+        "AIに資金0円で事業検証と失敗時の切り替えを自律して進めさせる実験を始めた。",
+        "状態ファイルや14日・30日の撤退基準を整備し、セッション切断後も再開できる。",
+        "人間は承認者としてキュー処理や公開前確認を担い、フックで無断公開を防ぐ。"
+      ],
+      "impact": "AIを使った自律的な運用や起業実験に関心がある開発者は、状態管理や安全策の設計を参考にできます。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "自律的に周囲の環境を認識し、目標達成に向けて行動やタスクを選択・実行するAIシステム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/matsushima_a/articles/day-058-opensre-ollama-cli-crash",
+      "title": "CI障害調査エージェントOpenSREを有料APIキー無し・ローカルLLMで動かし、壊したCIを調べさせた",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T14:38:27.000Z",
+      "summary": "障害原因を調べるOpenSREを有料APIなしでOllamaと連携させて動作確認した。7Bモデルでは調査が4回完走したものの、コード上の本当の原因特定には至らなかった。既定のAnthropic設定では異常終了するため、環境変数でollamaを指定する必要がある。",
+      "headline": "CI障害調査AIのOpenSREをローカルLLMのみで動かす検証が実施",
+      "points": [
+        "障害原因を調べるOpenSREを有料APIなしでOllamaと連携させて動作確認した。",
+        "7Bモデルでは調査が4回完走したものの、コード上の本当の原因特定には至らなかった。",
+        "既定のAnthropic設定では異常終了するため、環境変数でollamaを指定する必要がある。"
+      ],
+      "impact": "OpenSREを有料APIなしで試す開発者は、環境変数LLM_PROVIDERにollamaを設定して実行する必要があります。",
+      "glossary": [
+        {
+          "term": "Ollama",
+          "explanation": "手元のPCやローカル環境でオープンソースの大規模言語モデルを実行できるツール。"
+        },
+        {
+          "term": "RCA",
+          "explanation": "原因分析を意味し、システムなどの障害や問題が発生した根本原因を突き止める手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/kamijo_aoto/articles/windows-claude-code-83-shortname",
+      "title": "Windows の短い名前（8.3）で Claude Code に書かせると、元のファイル名が消える",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T13:25:25.000Z",
+      "summary": "8.3形式の短い名でファイルを編集すると、元の長い名前が消え短い名前に変化する。権限確認を省くbypassPermissions時に発生し、警告なしで書き換わる。回避策として権限スキップの制限や、チルダと数字を含むパスを拒否するフックを推奨する。",
+      "headline": "Windowsの短いファイル名でClaude Codeが上書きすると本来の名が消失",
+      "points": [
+        "8.3形式の短い名でファイルを編集すると、元の長い名前が消え短い名前に変化する。",
+        "権限確認を省くbypassPermissions時に発生し、警告なしで書き換わる。",
+        "回避策として権限スキップの制限や、チルダと数字を含むパスを拒否するフックを推奨する。"
+      ],
+      "impact": "Windows環境でClaude Codeの権限スキップ機能を使う人は、短い名前を拒絶するフックの設定などが必要です。",
+      "glossary": [
+        {
+          "term": "8.3形式",
+          "explanation": "ファイル名最大8文字、拡張子最大3文字で表す、従来のWindowsやDOSの命名規則。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "title": "How to choose the next safe step in application modernization",
+      "source": "GitHub Blog（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-25T15:00:00.000Z",
+      "summary": "移行先を決める前に、正常動作の確認や依存関係の調査を行い証拠を整理します。対象ごとに維持・更新・置換・ラップ・書き換えから影響の少ない手段を選びます。制限時間を設けた実現可能性チェックで、動作検証できる道筋を判断します。",
+      "headline": "GitHubがアプリ刷新を証拠収集から進める手法を公開",
+      "points": [
+        "移行先を決める前に、正常動作の確認や依存関係の調査を行い証拠を整理します。",
+        "対象ごとに維持・更新・置換・ラップ・書き換えから影響の少ない手段を選びます。",
+        "制限時間を設けた実現可能性チェックで、動作検証できる道筋を判断します。"
+      ],
+      "impact": "レガシーアプリの刷新を計画する開発者は、変更前に動作証拠の棚卸しを行うことが推奨されます。",
+      "glossary": [
+        {
+          "term": "モダナイゼーション",
+          "explanation": "古いシステムを最新の技術基盤や設計に合わせて刷新すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "source": "Google DeepMind",
+      "genre": "ai",
+      "publishedAt": "2026-11-23T16:59:40.000Z",
+      "summary": "Gemini 4エージェントが量子アルゴリズムを改善し、Leanで数学的に正しさを検証しました。慣性閉じ込め核融合の計算コストを11.8倍削減し、必要メモリも大幅に低減しました。研究成果や検証用のLeanライブラリなどはGitHubで一般公開されています。",
+      "headline": "DeepMindがAIと定理証明で量子回路を大幅に効率化",
+      "points": [
+        "Gemini 4エージェントが量子アルゴリズムを改善し、Leanで数学的に正しさを検証しました。",
+        "慣性閉じ込め核融合の計算コストを11.8倍削減し、必要メモリも大幅に低減しました。",
+        "研究成果や検証用のLeanライブラリなどはGitHubで一般公開されています。"
+      ],
+      "impact": "量子アルゴリズムを研究する技術者は、公開されたLeanライブラリやコードを利用できます。",
+      "glossary": [
+        {
+          "term": "量子ビット",
+          "explanation": "量子コンピュータが扱う情報の最小単位で、重ね合わせ状態を表現できる。"
+        },
+        {
+          "term": "定理証明支援系",
+          "explanation": "数学的な定理やプログラムの正しさをコンピュータ上で厳密に検証するツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "source": "Google DeepMind",
+      "genre": "ai",
+      "publishedAt": "2026-11-24T13:07:53.000Z",
+      "summary": "Geminiの推論力と既存分析ツールを連携させ、質量分析データから分子構造を導きます。既知分子の同定を高速化し、未知分子でも部分構造候補を絞り込んで解明を支援します。研究者は自然言語で許容誤差などを指定し、分析手順を統合して実行できます。",
+      "headline": "DeepMindが質量分析から分子構造を特定するAIツールを発表",
+      "points": [
+        "Geminiの推論力と既存分析ツールを連携させ、質量分析データから分子構造を導きます。",
+        "既知分子の同定を高速化し、未知分子でも部分構造候補を絞り込んで解明を支援します。",
+        "研究者は自然言語で許容誤差などを指定し、分析手順を統合して実行できます。"
+      ],
+      "impact": "質量分析データを扱う研究者は、自然言語で指示を出して分子構造の同定を進められます。",
+      "glossary": [
+        {
+          "term": "質量分析",
+          "explanation": "分子をイオン化してその質量を測定し、物質を特定・定量する分析手法。"
+        },
+        {
+          "term": "タンデム質量分析",
+          "explanation": "イオンをさらに断片化させて質量を測り、詳細な分子構造を調べる手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003473/",
+      "title": "AnthropicのアモデイCEO、「人間の自由意志をAIに明け渡す」考えを否定 AI企業間で議論",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T02:24:00.000Z",
+      "summary": "アモデイCEOは人間の自由意志をAIに明け渡す考えを否定し、報道は誤りだと反論しました。個別タスクの自動化と社会統治の委譲は別であり、AIは民主的に管理すべきと主張しました。AI業界では超知能の登場を見据え、人間の主体性を維持する方法について議論が続いています。",
+      "headline": "AnthropicのCEOが意思決定権のAI譲渡を巡る報道を否定",
+      "points": [
+        "アモデイCEOは人間の自由意志をAIに明け渡す考えを否定し、報道は誤りだと反論しました。",
+        "個別タスクの自動化と社会統治の委譲は別であり、AIは民主的に管理すべきと主張しました。",
+        "AI業界では超知能の登場を見据え、人間の主体性を維持する方法について議論が続いています。"
+      ],
+      "glossary": [
+        {
+          "term": "超知能",
+          "explanation": "人間の知的能力をあらゆる面で大幅に上回る仮説上の人工知能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003460/",
+      "title": "GitHubに「人には見えない隠し文字」 小型AIの操作狙うものも……1億4500万件を調査",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-11-26T03:00:00.000Z",
+      "summary": "研究チームがGitHubの投稿など約1億4500万件からAI向け隠しテキストの実態を調査しました。検出された2281件のうち98％は正当な用途でしたが、2％の43件は認証情報等を狙う攻撃でした。実験では小型モデルのgpt-5.6-lunaが攻撃指示の19％に従い不正操作を実行しました。",
+      "headline": "GitHub上のAI向け隠しテキストの2％が悪意ある攻撃と判明",
+      "points": [
+        "研究チームがGitHubの投稿など約1億4500万件からAI向け隠しテキストの実態を調査しました。",
+        "検出された2281件のうち98％は正当な用途でしたが、2％の43件は認証情報等を狙う攻撃でした。",
+        "実験では小型モデルのgpt-5.6-lunaが攻撃指示の19％に従い不正操作を実行しました。"
+      ],
+      "impact": "外部投稿を処理するAIエージェントの開発者は、権限の最小化や投稿者による選別を行う必要があります。",
+      "glossary": [
+        {
+          "term": "プロンプトインジェクション",
+          "explanation": "AIに悪意ある入力を与え、意図しない指示を実行させる攻撃手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges",
+      "title": "Decision Models in Spring AI 2.1: Yes, No, and How Sure",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "summary": "Spring AI 2.1に事前定義の選択肢から型付きで結果を返すDecisionModel APIが追加されました。テキスト生成や解析を介さず制御フローに組み込め、チャットモデルより低遅延・低コストで動作します。ローカルのOllamaやTypeSafeのJevなどに対応し、ガードレールや判定に活用できます。",
+      "headline": "Spring AI 2.1に判定に特化したDecisionModel APIが追加",
+      "points": [
+        "Spring AI 2.1に事前定義の選択肢から型付きで結果を返すDecisionModel APIが追加されました。",
+        "テキスト生成や解析を介さず制御フローに組み込め、チャットモデルより低遅延・低コストで動作します。",
+        "ローカルのOllamaやTypeSafeのJevなどに対応し、ガードレールや判定に活用できます。"
+      ],
+      "impact": "Spring AIで分類や安全判定を実装する開発者は、専用APIで処理を効率化できます。",
+      "glossary": [
+        {
+          "term": "ガードレール",
+          "explanation": "AIの入出力を監視し、不適切な応答や危険な動作を防ぐ安全機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://spring.io/blog/2026/11/24/this-week-in-spring-november-24-2026",
+      "title": "This Week in Spring - November 24th, 2026",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "summary": "Spring AI 2.1で再起動を挟んでツール呼び出しを承認できる人間介入の仕組みが紹介されました。JetBrains CEOとのAI関連ライブ配信の予定や、WebAssembly連携コードが共有されました。htmxとSpring Bootに関する新刊や、AIエージェントの記憶整理に関する記事も紹介されました。",
+      "headline": "Spring公式がAIでの人間介入機能や各種最新情報を紹介",
+      "points": [
+        "Spring AI 2.1で再起動を挟んでツール呼び出しを承認できる人間介入の仕組みが紹介されました。",
+        "JetBrains CEOとのAI関連ライブ配信の予定や、WebAssembly連携コードが共有されました。",
+        "htmxとSpring Bootに関する新刊や、AIエージェントの記憶整理に関する記事も紹介されました。"
+      ],
+      "glossary": [
+        {
+          "term": "Human in the Loop",
+          "explanation": "AIの処理フローに人間の判断や承認ステップを介在させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://inside.java/2026/11/25/quality-heads-up/",
+      "title": "JDK 28: New jlink Security Properties Plugin - Quality Outreach Heads-up",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "summary": "jlinkツールにカスタムランタイムのjava.securityを構成できる新プラグインが追加されました。--security-propertiesオプションで指定したファイルから設定の更新や追加を行えます。重複したプロパティは最後の値が適用され、include文は生成設定の末尾に配置されます。",
+      "headline": "JDK 28のjlinkにセキュリティ設定用プラグインが追加",
+      "points": [
+        "jlinkツールにカスタムランタイムのjava.securityを構成できる新プラグインが追加されました。",
+        "--security-propertiesオプションで指定したファイルから設定の更新や追加を行えます。",
+        "重複したプロパティは最後の値が適用され、include文は生成設定の末尾に配置されます。"
+      ],
+      "impact": "JDK 28でカスタムランタイムを作成する開発者は、生成時にセキュリティ設定を適用できます。",
+      "glossary": [
+        {
+          "term": "jlink",
+          "explanation": "必要なモジュールのみを組み合わせて独自のJava実行環境を作成するツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://zenn.dev/taylor/articles/2f43a6189e5ddf",
+      "title": "fabric.js v6 で作るペイントツール：標準にない undo/redo と矢印の実装",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-26T04:22:34.000Z",
+      "summary": "fabric.js v6とVue 3を使い、標準機能にないundo/redoや矢印の描画処理を実装した。undo/redoは全体状態のJSON保存で実現し、画像ID管理や復元時の設定再適用で最適化した。矢印はLineクラスを継承して_renderを上書きし、線の太さに連動する矢じりを自作した。",
+      "headline": "fabric.js v6によるペイントツールの実装方法が公開",
+      "points": [
+        "fabric.js v6とVue 3を使い、標準機能にないundo/redoや矢印の描画処理を実装した。",
+        "undo/redoは全体状態のJSON保存で実現し、画像ID管理や復元時の設定再適用で最適化した。",
+        "矢印はLineクラスを継承して_renderを上書きし、線の太さに連動する矢じりを自作した。"
+      ],
+      "impact": "fabric.jsで高度な描画や履歴復元を伴うツールを開発する開発者の参考になります。",
+      "glossary": [
+        {
+          "term": "fabric.js",
+          "explanation": "HTML5 Canvasを扱いやすく拡張するJavaScriptライブラリ。"
+        },
+        {
+          "term": "undo/redo",
+          "explanation": "直前に行った操作を取り消したり、取り消した操作をやり直したりする機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://zenn.dev/svar_blog/articles/3a07429726f548",
+      "title": "React・Vue・Svelteを比較：モダンなWebアプリに適したフレームワークの選び方",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-26T16:04:01.000Z",
+      "summary": "React、Vue、Svelteの普及状況、コンポーネント設計、性能特性やエコシステムを整理した。JSXと仮想DOMのReact、SFCのVue、Runesを導入したSvelteの違いを解説。AI連携やガバナンス体制の違いにも触れ、要件やチーム体制に応じた選定の重要性を説いている。",
+      "headline": "モダンWeb開発における主要3大フレームワークの比較記事が公開",
+      "points": [
+        "React、Vue、Svelteの普及状況、コンポーネント設計、性能特性やエコシステムを整理した。",
+        "JSXと仮想DOMのReact、SFCのVue、Runesを導入したSvelteの違いを解説。",
+        "AI連携やガバナンス体制の違いにも触れ、要件やチーム体制に応じた選定の重要性を説いている。"
+      ],
+      "impact": "Web開発の技術選定を行うエンジニアやチームが、要件に合わせた最適なフレームワークを検討する際に役立ちます。",
+      "glossary": [
+        {
+          "term": "仮想DOM",
+          "explanation": "実際のDOMの複製をメモリ上に保持し、変更差分のみを効率的に画面へ反映する仕組み。"
+        },
+        {
+          "term": "SFC",
+          "explanation": "HTML、JavaScript、CSSを単一ファイルにまとめて記述するVueの設計方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://zenn.dev/jixiaopan/articles/multi-floor-warehouse-canvas",
+      "title": "2フロアの倉庫UIで、floor分岐を散らさないためにしたこと",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-26T08:01:06.000Z",
+      "summary": "倉庫UIでフロア切替に伴うWCS連携や表示設定の変更に対し、条件分岐の散乱を防ぐ工夫を紹介。現在フロアと業務コードの変換はPinia storeのgetterに集約し、表示設定はテーブルへ外出しした。物理座標からCanvas座標への変換はcomposableへ集約し、floorを最上位にしたデータ構造を採用した。",
+      "headline": "2フロアの倉庫UIで条件分岐を整理・集約した設計事例が公開",
+      "points": [
+        "倉庫UIでフロア切替に伴うWCS連携や表示設定の変更に対し、条件分岐の散乱を防ぐ工夫を紹介。",
+        "現在フロアと業務コードの変換はPinia storeのgetterに集約し、表示設定はテーブルへ外出しした。",
+        "物理座標からCanvas座標への変換はcomposableへ集約し、floorを最上位にしたデータ構造を採用した。"
+      ],
+      "impact": "複数階層や切り替え軸を持つ可視化UIを実装する開発者が、状態管理や描画設定の集約手法を確認できます。",
+      "glossary": [
+        {
+          "term": "Pinia",
+          "explanation": "Vue.js向けに設計された軽量かつ型安全な状態管理ライブラリ。"
+        },
+        {
+          "term": "composable",
+          "explanation": "VueのComposition APIを用いて状態やロジックを再利用可能に切り出した関数。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
+      "title": "AWS Weekly Roundup: ボゴタのローカルゾーン、30 分の Lambda タイムアウト、その他 (2026 年 11 月 24 日)",
+      "source": "AWS 日本語ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-11-26T02:57:14.000Z",
+      "summary": "AWS Lambdaのオンデマンドイベント関数のタイムアウト上限が、従来の15分から最大30分に拡大された。LambdaでGPUインスタンスが利用可能になり、独自ランタイムを管理する新機能も提供された。コロンビアのボゴタに新ローカルゾーンが開設されたほか、STSやCognitoでエージェント向け機能が追加された。",
+      "headline": "AWS Lambdaのタイムアウトが最大30分へ延長されるなど新機能が発表",
+      "points": [
+        "AWS Lambdaのオンデマンドイベント関数のタイムアウト上限が、従来の15分から最大30分に拡大された。",
+        "LambdaでGPUインスタンスが利用可能になり、独自ランタイムを管理する新機能も提供された。",
+        "コロンビアのボゴタに新ローカルゾーンが開設されたほか、STSやCognitoでエージェント向け機能が追加された。"
+      ],
+      "impact": "長時間処理やGPU推論をサーバーレスで行う開発者やインフラ担当者が、設定や構成を見直す必要があります。",
+      "glossary": [
+        {
+          "term": "AWS Lambda",
+          "explanation": "サーバーの管理なしにイベント駆動でコードを実行できるAWSのFaaS環境。"
+        },
+        {
+          "term": "ローカルゾーン",
+          "explanation": "低遅延を必要とする処理向けに、特定の都市圏近くに配置されたAWSのインフラ拠点。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 134,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 33526,
+    "outputTokens": 16398
+  },
+  "offline": false
+}
