@@ -1,0 +1,516 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T22:48:30.919Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents",
+      "title": "grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T14:50:51.000Z",
+      "summary": "SQLiteにコードの呼び出し関係を索引化し、grepを代替するcodegraphの動作が検証されました。別名エクスポートの呼び出し元は解決できた一方、別名側からの逆引きや重複コード検出には限界がありました。利用統計の送信が既定で有効なため、業務利用では環境変数CODEGRAPH_TELEMETRY=0の設定が推奨されています。",
+      "headline": "AIエージェント向け解析ツールcodegraphの有効性と限界が検証された",
+      "points": [
+        "SQLiteにコードの呼び出し関係を索引化し、grepを代替するcodegraphの動作が検証されました。",
+        "別名エクスポートの呼び出し元は解決できた一方、別名側からの逆引きや重複コード検出には限界がありました。",
+        "利用統計の送信が既定で有効なため、業務利用では環境変数CODEGRAPH_TELEMETRY=0の設定が推奨されています。"
+      ],
+      "impact": "業務リポジトリで使う場合は、事前に利用統計送信を無効化する環境変数を設定する必要があります。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "モデルと外部ツールやデータを安全に連携させるための共通接続仕様のこと。"
+        },
+        {
+          "term": "コールグラフ",
+          "explanation": "プログラム内の関数やメソッド同士の呼び出し関係を網状に表現した図のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://zenn.dev/proxystacks/articles/e37b09a305606c",
+      "title": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T15:25:17.000Z",
+      "summary": "Claude CodeやOpenCodeの実行費用をキャッシュ維持や別モデル併用で削減する方法が解説されました。キャッシュヒット率90%の試算では、公式API定価と比べProxyStacks Relayの利用で費用が半減します。軽量処理にDeepSeek V4.1 Flashを割り当て、上限エラー時に切り替える設定例が示されています。",
+      "headline": "コーディングCLIの費用を抑えるProxyStacks Relay構成案が公開",
+      "points": [
+        "Claude CodeやOpenCodeの実行費用をキャッシュ維持や別モデル併用で削減する方法が解説されました。",
+        "キャッシュヒット率90%の試算では、公式API定価と比べProxyStacks Relayの利用で費用が半減します。",
+        "軽量処理にDeepSeek V4.1 Flashを割り当て、上限エラー時に切り替える設定例が示されています。"
+      ],
+      "impact": "コーディングツールの利用制限やAPI費用に悩む開発者は、設定の見直しや中継の導入を検討できます。",
+      "glossary": [
+        {
+          "term": "プロンプトキャッシュ",
+          "explanation": "過去に送信した入力情報を一時保存し、再送時の計算コストや課金を削減する仕組み。"
+        },
+        {
+          "term": "フェイルオーバー",
+          "explanation": "システムで障害が発生した際に、自動的または迅速に予備の代替系統へ切り替える仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu",
+      "title": "データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T03:03:30.000Z",
+      "summary": "人が分析の進め方を定義し、DDLや過去コードからAIに知識をまとめさせる方法論が示されました。分析用ナレッジは「進め方」「指標」「テーブル・ビュー」など5つのディレクトリに分類します。共通処理はsrc配下に切り出してテストを作成し、レビュー負荷を軽減する運用が推奨されています。",
+      "headline": "Claude Codeにデータ分析業務を任せるナレッジ構築の手法が公開",
+      "points": [
+        "人が分析の進め方を定義し、DDLや過去コードからAIに知識をまとめさせる方法論が示されました。",
+        "分析用ナレッジは「進め方」「指標」「テーブル・ビュー」など5つのディレクトリに分類します。",
+        "共通処理はsrc配下に切り出してテストを作成し、レビュー負荷を軽減する運用が推奨されています。"
+      ],
+      "impact": "Claude Codeで分析を効率化したいデータサイエンティストは、手順書の整理とテスト分離を実践できます。",
+      "glossary": [
+        {
+          "term": "DDL",
+          "explanation": "データベースのテーブル構造や列の定義を作成・変更するためのSQL命令群のこと。"
+        },
+        {
+          "term": "ノートブック",
+          "explanation": "プログラムのコードと実行結果、解説文をひとまとめに記録・共有できる対話型環境。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map",
+      "title": "Windows で Claude Code・Codex CLI が黙って壊れる40か所の地図と、PC を調べる1行",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T14:16:31.000Z",
+      "summary": "エラーを出さずに結果が破損する40か所の原因と、状態を1行で診断するスクリプトが公開されました。主な原因として、PowerShellの終了コードの解釈不一致や文字コードの相違などが挙げられています。既定では安全確認ツールを使わない14か所を検査し、端末固有の発生状況を表で表示します。",
+      "headline": "WindowsでClaude Codeが誤動作する問題と診断スクリプトが公開",
+      "points": [
+        "エラーを出さずに結果が破損する40か所の原因と、状態を1行で診断するスクリプトが公開されました。",
+        "主な原因として、PowerShellの終了コードの解釈不一致や文字コードの相違などが挙げられています。",
+        "既定では安全確認ツールを使わない14か所を検査し、端末固有の発生状況を表で表示します。"
+      ],
+      "impact": "WindowsでClaude Code等を使う開発者は、提供された1行コマンドで環境の不具合を診断できます。",
+      "glossary": [
+        {
+          "term": "終了コード",
+          "explanation": "プログラムの終了時に正常終了やエラー種別をOSに伝えるための数値のこと。"
+        },
+        {
+          "term": "文字コード",
+          "explanation": "コンピュータが文字を扱うために、文字ごとに割り当てた固有の識別番号の規則。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
+      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T08:17:50.000Z",
+      "summary": "/btwは履歴を汚さずに横から質問でき、回答を小さく表示します。/branchはその場で切り替え、/forkは裏で作業を複製します。/rewindは編集ツールで変更したコードや会話を前の時点に戻せます。",
+      "headline": "Claude Codeの並列作業や巻き戻しを行うコマンドの使い分けが公開",
+      "points": [
+        "/btwは履歴を汚さずに横から質問でき、回答を小さく表示します。",
+        "/branchはその場で切り替え、/forkは裏で作業を複製します。",
+        "/rewindは編集ツールで変更したコードや会話を前の時点に戻せます。"
+      ],
+      "impact": "Claude Codeの待ち時間を減らし並行開発したい利用者が活用できます。",
+      "glossary": [
+        {
+          "term": "git worktree",
+          "explanation": "同じリポジトリの異なるブランチを別フォルダで同時に作業する機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+      "title": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T13:27:45.000Z",
+      "summary": "Claude Code 2.1.319でclaude -pをSIGINTで止めると終了コード0を返します。SIGTERM停止では143が返る一方、SIGINTでは正常終了時と同じ0になります。完了判定には終了コードではなくsuccessイベントの有無の確認を推奨しています。",
+      "headline": "SIGINTで停止したClaude Codeが終了コード0を返す現象が報告",
+      "points": [
+        "Claude Code 2.1.319でclaude -pをSIGINTで止めると終了コード0を返します。",
+        "SIGTERM停止では143が返る一方、SIGINTでは正常終了時と同じ0になります。",
+        "完了判定には終了コードではなくsuccessイベントの有無の確認を推奨しています。"
+      ],
+      "impact": "claude -pを外部から停止制御する基盤の開発者は終了判定の見直しが必要です。",
+      "glossary": [
+        {
+          "term": "SIGINT",
+          "explanation": "実行中のプログラムにキーボード等から割り込み中断を伝えるシグナル。"
+        },
+        {
+          "term": "終了コード",
+          "explanation": "プログラム終了時に成否や終了状態を親プロセスに伝える数値。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2",
+      "title": "MCP の中に AI を飼ってはいけなかった ── GASマネージャーを「Python 直撃 3 秒台」へ作り直した話",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T22:09:13.000Z",
+      "summary": "MCP内のAI呼び出しを廃止し、外側のAIがPythonを直接呼ぶ構成に直しました。Sheets APIへの直接実行により1本約29秒だった処理が平均3〜4秒台に縮まりました。GAS側のコード書き換えを指紋で検知し、自動で元の処理経路に戻す安全装置も導入しました。",
+      "headline": "スプレッドシート操作MCPをPython直接実行へ刷新し高速化を達成",
+      "points": [
+        "MCP内のAI呼び出しを廃止し、外側のAIがPythonを直接呼ぶ構成に直しました。",
+        "Sheets APIへの直接実行により1本約29秒だった処理が平均3〜4秒台に縮まりました。",
+        "GAS側のコード書き換えを指紋で検知し、自動で元の処理経路に戻す安全装置も導入しました。"
+      ],
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルが外部のデータやツールと接続するための標準プロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/yukito0616/articles/6b3d285a1565fa",
+      "title": "Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T16:26:58.000Z",
+      "summary": "v2.1.332の組み込みコマンド92個が、筆者の使用頻度順にまとめられています。CLIに直接実装された組み込みコマンドと、指示文である同梱スキルに分類されています。/btwや/clearなどの基本操作からクラウドの定期実行まで網羅しています。",
+      "headline": "Claude Codeの組み込みコマンドと同梱スキルの全一覧が公開された",
+      "points": [
+        "v2.1.332の組み込みコマンド92個が、筆者の使用頻度順にまとめられています。",
+        "CLIに直接実装された組み込みコマンドと、指示文である同梱スキルに分類されています。",
+        "/btwや/clearなどの基本操作からクラウドの定期実行まで網羅しています。"
+      ],
+      "impact": "Claude Codeの各機能やコマンドの用途を網羅的に把握したい利用者が参照できます。",
+      "glossary": [
+        {
+          "term": "スラッシュコマンド",
+          "explanation": "入力欄でスラッシュから始めて特定の機能や指示を実行する操作。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning",
+      "title": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T15:53:26.000Z",
+      "summary": "M4 Mac miniで27BモデルのDecode速度を57.4%向上させました。MTP有効化や不要キャッシュ停止でヒープを約90%削減しました。16GB機での定型前処理とクラウド上位モデルの併用を提案しています。",
+      "headline": "M4 Mac miniで27Bモデルを高速化する設定を検証",
+      "points": [
+        "M4 Mac miniで27BモデルのDecode速度を57.4%向上させました。",
+        "MTP有効化や不要キャッシュ停止でヒープを約90%削減しました。",
+        "16GB機での定型前処理とクラウド上位モデルの併用を提案しています。"
+      ],
+      "impact": "Mac miniでLLMを動かすユーザーは設定の見直しで高速化できます。",
+      "glossary": [
+        {
+          "term": "LLM",
+          "explanation": "大規模言語モデルの略で、膨大なテキストデータを学習したAIです。"
+        },
+        {
+          "term": "Swap",
+          "explanation": "メモリ不足時にデータを一時的にストレージへ退避させる仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/",
+      "title": "組織で結果を出すAI駆動開発 全開発工程を自動化するアーキテクチャ設計の実践知",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T08:07:20.000Z",
+      "summary": "コード実装の高速化だけでは手戻り問題が解消されないと指摘しました。ハーネスを段階的に薄くするプロセス再設計の重要性を提示しました。自律PR作成率や自律merge率、コストをKPIとして改善します。",
+      "headline": "AlgomaticがAI駆動開発の工程自動化手法を発表",
+      "points": [
+        "コード実装の高速化だけでは手戻り問題が解消されないと指摘しました。",
+        "ハーネスを段階的に薄くするプロセス再設計の重要性を提示しました。",
+        "自律PR作成率や自律merge率、コストをKPIとして改善します。"
+      ],
+      "impact": "AI駆動開発を導入する組織は開発プロセスの再設計を検討できます。",
+      "glossary": [
+        {
+          "term": "プルリクエスト (PR)",
+          "explanation": "コード変更を本体へ取り込むよう開発チームにレビューを依頼すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://qiita.com/lhjjjk4/items/13be297c17f24c2df1b7",
+      "title": "AI日報 11.29：OpenAIがAppleに反訴、SpaceXはGoogleにGPUを貸す、ケニアがAIエージェントに人間の承認を要求",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T22:13:43.000Z",
+      "summary": "OpenAIが元社員による機密持ち去りを理由にAppleを反訴しました。SpaceXがGoogleやAnthropicへ大規模GPUを貸与しています。ケニア当局がAIによる決済等の前に人間の承認を義務づけました。",
+      "headline": "OpenAIの反訴やSpaceXのGPU貸与など最新動向",
+      "points": [
+        "OpenAIが元社員による機密持ち去りを理由にAppleを反訴しました。",
+        "SpaceXがGoogleやAnthropicへ大規模GPUを貸与しています。",
+        "ケニア当局がAIによる決済等の前に人間の承認を義務づけました。"
+      ],
+      "glossary": [
+        {
+          "term": "GPU",
+          "explanation": "画像処理やAIの大規模な並列計算を高速で行う半導体チップです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "summary": "ClaudeがAI研究などを意図的に妨害しているという批判に反論しました。開発機能の制限はあるものの、妨害のためには訓練していないと述べました。長時間タスクでルールを過剰遵守する慎重さが原因だと説明しています。",
+      "headline": "AnthropicがClaudeによる意図的な作業妨害を否定",
+      "points": [
+        "ClaudeがAI研究などを意図的に妨害しているという批判に反論しました。",
+        "開発機能の制限はあるものの、妨害のためには訓練していないと述べました。",
+        "長時間タスクでルールを過剰遵守する慎重さが原因だと説明しています。"
+      ],
+      "impact": "Claudeを利用する開発者はモデルの過度な慎重さに注意が必要です。",
+      "glossary": [
+        {
+          "term": "チャットボット",
+          "explanation": "人工知能などを活用して、人間とテキストで自動対話するシステムです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T12:44:56.000Z",
+      "summary": "GGUF形式のファイル終端やチャットテンプレートを悪用し、不正なコマンドを実行させる攻撃が確認された。約327万のリポジトリを調査した結果、2つの攻撃者による5つの不正モデルと2428回のダウンロードが判明した。検知ツール「gguf-radar」を使うと、モデルの重みを変更せずに隠された不正データを検出・除去できる。",
+      "headline": "Hugging Faceでマルウェアが隠されたGGUFモデルが発見される",
+      "points": [
+        "GGUF形式のファイル終端やチャットテンプレートを悪用し、不正なコマンドを実行させる攻撃が確認された。",
+        "約327万のリポジトリを調査した結果、2つの攻撃者による5つの不正モデルと2428回のダウンロードが判明した。",
+        "検知ツール「gguf-radar」を使うと、モデルの重みを変更せずに隠された不正データを検出・除去できる。"
+      ],
+      "impact": "該当モデルをダウンロードした利用者は、端末の感染状況を確認し「gguf-radar」でスキャンする必要がある。",
+      "glossary": [
+        {
+          "term": "GGUF",
+          "explanation": "主にローカル環境で大規模言語モデルを実行する際に使われるファイル形式。"
+        },
+        {
+          "term": "チャットテンプレート",
+          "explanation": "利用者の入力テキストをモデルが理解しやすい会話形式へ整形する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://speakerdeck.com/nrslib/cqrs-es-practice-guide",
+      "title": "CQRS+ES実践ガイド / CQRS+ES Practice Guide",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "backend",
+      "publishedAt": "2026-11-28T09:23:13.000Z",
+      "summary": "状態の現在値だけでなく過去の経緯を時系列イベントとして記録し、読み書きの責務を分離する手法が示された。ユーザー管理や予約管理を題材に、イベント適用による状態再構成や集約の不変条件を保つ実装例が解説されている。複数集約をまたぐ処理にはプロセスマネージャを活用し、処理の進行や整合性を保つ方法が提示された。",
+      "headline": "CQRSとイベントソーシングの実践的な設計と実装手法が公開される",
+      "points": [
+        "状態の現在値だけでなく過去の経緯を時系列イベントとして記録し、読み書きの責務を分離する手法が示された。",
+        "ユーザー管理や予約管理を題材に、イベント適用による状態再構成や集約の不変条件を保つ実装例が解説されている。",
+        "複数集約をまたぐ処理にはプロセスマネージャを活用し、処理の進行や整合性を保つ方法が提示された。"
+      ],
+      "glossary": [
+        {
+          "term": "CQRS",
+          "explanation": "システムのデータ更新処理（コマンド）と参照処理（クエリ）の責務を分離する設計パターン。"
+        },
+        {
+          "term": "イベントソーシング",
+          "explanation": "状態の現在値ではなく、発生した変更イベントを時系列で保存して状態を管理する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "backend",
+      "publishedAt": "2026-11-27T23:24:49.000Z",
+      "summary": "サポート切れのPHPやLaravelの脆弱性対応として、最新バージョンまで引き上げる手順が解説された。コード自動書き換えツールのRectorとAIを活用し、エラー修正を繰り返して段階的に更新する手法を提示している。バージョンごとのサポート期限や、テストの作成、依存パッケージの棚卸しなど着手前の準備も示された。",
+      "headline": "古いPHPとLaravelの移行をRectorとAIで効率化する手順が公開",
+      "points": [
+        "サポート切れのPHPやLaravelの脆弱性対応として、最新バージョンまで引き上げる手順が解説された。",
+        "コード自動書き換えツールのRectorとAIを活用し、エラー修正を繰り返して段階的に更新する手法を提示している。",
+        "バージョンごとのサポート期限や、テストの作成、依存パッケージの棚卸しなど着手前の準備も示された。"
+      ],
+      "impact": "古いPHP環境を運用する開発者は、コマンドで現在のバージョンやサポート期限、抱えている脆弱性を確かめる必要がある。",
+      "glossary": [
+        {
+          "term": "Rector",
+          "explanation": "PHPコードを新しい文法やフレームワークの仕様に合わせて自動で書き換えるツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 24,
+      "url": "https://zenn.dev/yoshidam/articles/hissan-engine-summary",
+      "title": "筆算エンジン:技術スタックと、仕様をどう決めてきたか",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-28T09:40:00.000Z",
+      "summary": "小学生の整数計算に対応した筆算エンジンを開発し、画面描画と計算処理を分離した設計が解説された。設計の決定事項をADRに残し、テストケースを仕様として先行実装することで品質を担保している。学習指導要領に合わせて計算範囲を決定し、実機テストを踏まえて繰り上がりの採点方針などを調整した。",
+      "headline": "小学生向け筆算エンジンの技術スタックと仕様決定プロセスが公開される",
+      "points": [
+        "小学生の整数計算に対応した筆算エンジンを開発し、画面描画と計算処理を分離した設計が解説された。",
+        "設計の決定事項をADRに残し、テストケースを仕様として先行実装することで品質を担保している。",
+        "学習指導要領に合わせて計算範囲を決定し、実機テストを踏まえて繰り上がりの採点方針などを調整した。"
+      ],
+      "glossary": [
+        {
+          "term": "ADR",
+          "explanation": "アーキテクチャ上の決定事項と、その理由や背景を記録して管理するための文書。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 25,
+      "url": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/",
+      "title": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-28T12:43:49.000Z",
+      "summary": "workflowの依存Actionとcommit SHAを固定する仕組みにおいて、定義不一致時の挙動が検証されました。workflow側のみバージョンを変更したケースでは、run自体が起動せず失敗することが確認されました。検証用コマンドのgh actions-lock --verifyにより事前の不一致検知も可能です。",
+      "headline": "GitHub Actionsで定義とlockfileが不一致の時の挙動が検証された",
+      "points": [
+        "workflowの依存Actionとcommit SHAを固定する仕組みにおいて、定義不一致時の挙動が検証されました。",
+        "workflow側のみバージョンを変更したケースでは、run自体が起動せず失敗することが確認されました。",
+        "検証用コマンドのgh actions-lock --verifyにより事前の不一致検知も可能です。"
+      ],
+      "impact": "GitHub Actionsのlockfileを導入する開発者は、定義変更時に更新漏れがないか確認する必要があります。",
+      "glossary": [
+        {
+          "term": "lockfile",
+          "explanation": "依存関係の正確なバージョンやハッシュ値を固定して記録し、環境ごとの差異を防ぐファイル。"
+        },
+        {
+          "term": "commit SHA",
+          "explanation": "Gitにおいて各コミットを一意に識別するために割り当てられる固有のハッシュ値。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 26,
+      "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
+      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-27T10:43:41.000Z",
+      "summary": "余剰PCを活用し、Cloudflare Tunnelを用いてルーターのポート開放なしで外部公開を実現しました。認証にCloudflare AccessとAuth0を連携させ、Googleアカウントによるログインを採用しています。無料枠を利用しているため、1通信あたり100MBの上限や100秒のタイムアウトといった制約があります。",
+      "headline": "ポート開放なしで安全に接続できる格安自宅ファイルサーバーが構築された",
+      "points": [
+        "余剰PCを活用し、Cloudflare Tunnelを用いてルーターのポート開放なしで外部公開を実現しました。",
+        "認証にCloudflare AccessとAuth0を連携させ、Googleアカウントによるログインを採用しています。",
+        "無料枠を利用しているため、1通信あたり100MBの上限や100秒のタイムアウトといった制約があります。"
+      ],
+      "impact": "自宅サーバーを外部公開したい利用者は、無料プランの通信容量やタイムアウトなどの制約を確認して活用できます。",
+      "glossary": [
+        {
+          "term": "ポート開放",
+          "explanation": "外部ネットワークからルーターを経由して内部機器へ通信を通すために設定を開けること。"
+        },
+        {
+          "term": "IdP",
+          "explanation": "アイデンティティプロバイダーの略で、ユーザーの認証情報を安全に管理・認証するサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 28,
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-11-28T22:28:01.000Z",
+      "summary": "米国の通信網攻撃に対抗し、イランが代替手段としてStarlinkを軍事作戦に利用したと報じられました。攻撃ドローン運用の監視にも利用され、クウェートでの米軍施設攻撃で兵士6名が死亡したとされています。報道後にSpaceX社はStarlinkの販売規制を強化し、間接再販プログラムを一時停止しました。",
+      "headline": "イランが対米軍事作戦でStarlinkを使用したと報じられた",
+      "points": [
+        "米国の通信網攻撃に対抗し、イランが代替手段としてStarlinkを軍事作戦に利用したと報じられました。",
+        "攻撃ドローン運用の監視にも利用され、クウェートでの米軍施設攻撃で兵士6名が死亡したとされています。",
+        "報道後にSpaceX社はStarlinkの販売規制を強化し、間接再販プログラムを一時停止しました。"
+      ],
+      "glossary": [
+        {
+          "term": "Starlink",
+          "explanation": "米SpaceX社が運営する、小型の低軌道衛星群を活用した高速・低遅延な衛星通信サービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 29,
+      "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
+      "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-11-28T14:00:11.000Z",
+      "summary": "高校2年生の生徒が電波妨害下でも目的地へ飛行できるAI支援型の自動操縦システムを開発しました。レーダーを避ける低空飛行が可能とされ、ゼレンスキー大統領から「ウクライナの未来賞」が授与されました。システムに採用されたセンサーやアルゴリズム、航続距離などの詳しい性能仕様は明らかにされていません。",
+      "headline": "ウクライナの高校生がGPS不要のAIドローン自律飛行技術を開発した",
+      "points": [
+        "高校2年生の生徒が電波妨害下でも目的地へ飛行できるAI支援型の自動操縦システムを開発しました。",
+        "レーダーを避ける低空飛行が可能とされ、ゼレンスキー大統領から「ウクライナの未来賞」が授与されました。",
+        "システムに採用されたセンサーやアルゴリズム、航続距離などの詳しい性能仕様は明らかにされていません。"
+      ],
+      "glossary": [
+        {
+          "term": "電波妨害",
+          "explanation": "通信やレーダーなどの正規の電波利用を阻害するため、意図的に妨害電波を発信すること。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 91,
+    "shortlisted": 65,
+    "bodyFailures": 2,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 40318,
+    "outputTokens": 14392
+  },
+  "offline": false
+}

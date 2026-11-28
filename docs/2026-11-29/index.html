@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-11-29</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年11月29日(日)</p>
+<p class="meta">更新 2026-11-29 07:48 · 取得ソース 23/23 · 選定 20件（候補 65件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">2</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents" target="_blank" rel="noopener noreferrer">AIエージェント向け解析ツールcodegraphの有効性と限界が検証された</a></h3>
+<p class="orig">原題: grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した</p>
+<p class="src">出典: <a href="https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-28</p>
+<ul class="points"><li>SQLiteにコードの呼び出し関係を索引化し、grepを代替するcodegraphの動作が検証されました。</li><li>別名エクスポートの呼び出し元は解決できた一方、別名側からの逆引きや重複コード検出には限界がありました。</li><li>利用統計の送信が既定で有効なため、業務利用では環境変数CODEGRAPH_TELEMETRY=0の設定が推奨されています。</li></ul><p class="impact"><b>影響</b>業務リポジトリで使う場合は、事前に利用統計送信を無効化する環境変数を設定する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>MCP</dt><dd>モデルと外部ツールやデータを安全に連携させるための共通接続仕様のこと。</dd><dt>コールグラフ</dt><dd>プログラム内の関数やメソッド同士の呼び出し関係を網状に表現した図のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://zenn.dev/proxystacks/articles/e37b09a305606c" target="_blank" rel="noopener noreferrer">コーディングCLIの費用を抑えるProxyStacks Relay構成案が公開</a></h3>
+<p class="orig">原題: Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）</p>
+<p class="src">出典: <a href="https://zenn.dev/proxystacks/articles/e37b09a305606c" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>Claude CodeやOpenCodeの実行費用をキャッシュ維持や別モデル併用で削減する方法が解説されました。</li><li>キャッシュヒット率90%の試算では、公式API定価と比べProxyStacks Relayの利用で費用が半減します。</li><li>軽量処理にDeepSeek V4.1 Flashを割り当て、上限エラー時に切り替える設定例が示されています。</li></ul><p class="impact"><b>影響</b>コーディングツールの利用制限やAPI費用に悩む開発者は、設定の見直しや中継の導入を検討できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>プロンプトキャッシュ</dt><dd>過去に送信した入力情報を一時保存し、再送時の計算コストや課金を削減する仕組み。</dd><dt>フェイルオーバー</dt><dd>システムで障害が発生した際に、自動的または迅速に予備の代替系統へ切り替える仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu" target="_blank" rel="noopener noreferrer">Claude Codeにデータ分析業務を任せるナレッジ構築の手法が公開</a></h3>
+<p class="orig">原題: データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論</p>
+<p class="src">出典: <a href="https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>人が分析の進め方を定義し、DDLや過去コードからAIに知識をまとめさせる方法論が示されました。</li><li>分析用ナレッジは「進め方」「指標」「テーブル・ビュー」など5つのディレクトリに分類します。</li><li>共通処理はsrc配下に切り出してテストを作成し、レビュー負荷を軽減する運用が推奨されています。</li></ul><p class="impact"><b>影響</b>Claude Codeで分析を効率化したいデータサイエンティストは、手順書の整理とテスト分離を実践できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>DDL</dt><dd>データベースのテーブル構造や列の定義を作成・変更するためのSQL命令群のこと。</dd><dt>ノートブック</dt><dd>プログラムのコードと実行結果、解説文をひとまとめに記録・共有できる対話型環境。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents" target="_blank" rel="noopener noreferrer">AIエージェント向け解析ツールcodegraphの有効性と限界が検証された</a></h3>
+<p class="orig">原題: grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した</p>
+<p class="src">出典: <a href="https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-28</p>
+<ul class="points"><li>SQLiteにコードの呼び出し関係を索引化し、grepを代替するcodegraphの動作が検証されました。</li><li>別名エクスポートの呼び出し元は解決できた一方、別名側からの逆引きや重複コード検出には限界がありました。</li><li>利用統計の送信が既定で有効なため、業務利用では環境変数CODEGRAPH_TELEMETRY=0の設定が推奨されています。</li></ul><p class="impact"><b>影響</b>業務リポジトリで使う場合は、事前に利用統計送信を無効化する環境変数を設定する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>MCP</dt><dd>モデルと外部ツールやデータを安全に連携させるための共通接続仕様のこと。</dd><dt>コールグラフ</dt><dd>プログラム内の関数やメソッド同士の呼び出し関係を網状に表現した図のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/proxystacks/articles/e37b09a305606c" target="_blank" rel="noopener noreferrer">コーディングCLIの費用を抑えるProxyStacks Relay構成案が公開</a></h3>
+<p class="orig">原題: Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）</p>
+<p class="src">出典: <a href="https://zenn.dev/proxystacks/articles/e37b09a305606c" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>Claude CodeやOpenCodeの実行費用をキャッシュ維持や別モデル併用で削減する方法が解説されました。</li><li>キャッシュヒット率90%の試算では、公式API定価と比べProxyStacks Relayの利用で費用が半減します。</li><li>軽量処理にDeepSeek V4.1 Flashを割り当て、上限エラー時に切り替える設定例が示されています。</li></ul><p class="impact"><b>影響</b>コーディングツールの利用制限やAPI費用に悩む開発者は、設定の見直しや中継の導入を検討できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>プロンプトキャッシュ</dt><dd>過去に送信した入力情報を一時保存し、再送時の計算コストや課金を削減する仕組み。</dd><dt>フェイルオーバー</dt><dd>システムで障害が発生した際に、自動的または迅速に予備の代替系統へ切り替える仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu" target="_blank" rel="noopener noreferrer">Claude Codeにデータ分析業務を任せるナレッジ構築の手法が公開</a></h3>
+<p class="orig">原題: データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論</p>
+<p class="src">出典: <a href="https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>人が分析の進め方を定義し、DDLや過去コードからAIに知識をまとめさせる方法論が示されました。</li><li>分析用ナレッジは「進め方」「指標」「テーブル・ビュー」など5つのディレクトリに分類します。</li><li>共通処理はsrc配下に切り出してテストを作成し、レビュー負荷を軽減する運用が推奨されています。</li></ul><p class="impact"><b>影響</b>Claude Codeで分析を効率化したいデータサイエンティストは、手順書の整理とテスト分離を実践できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>DDL</dt><dd>データベースのテーブル構造や列の定義を作成・変更するためのSQL命令群のこと。</dd><dt>ノートブック</dt><dd>プログラムのコードと実行結果、解説文をひとまとめに記録・共有できる対話型環境。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map" target="_blank" rel="noopener noreferrer">WindowsでClaude Codeが誤動作する問題と診断スクリプトが公開</a></h3>
+<p class="orig">原題: Windows で Claude Code・Codex CLI が黙って壊れる40か所の地図と、PC を調べる1行</p>
+<p class="src">出典: <a href="https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-28</p>
+<ul class="points"><li>エラーを出さずに結果が破損する40か所の原因と、状態を1行で診断するスクリプトが公開されました。</li><li>主な原因として、PowerShellの終了コードの解釈不一致や文字コードの相違などが挙げられています。</li><li>既定では安全確認ツールを使わない14か所を検査し、端末固有の発生状況を表で表示します。</li></ul><p class="impact"><b>影響</b>WindowsでClaude Code等を使う開発者は、提供された1行コマンドで環境の不具合を診断できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>終了コード</dt><dd>プログラムの終了時に正常終了やエラー種別をOSに伝えるための数値のこと。</dd><dt>文字コード</dt><dd>コンピュータが文字を扱うために、文字ごとに割り当てた固有の識別番号の規則。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/nextbeat/articles/b0ccca979da06b" target="_blank" rel="noopener noreferrer">Claude Codeの並列作業や巻き戻しを行うコマンドの使い分けが公開</a></h3>
+<p class="orig">原題: 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け</p>
+<p class="src">出典: <a href="https://zenn.dev/nextbeat/articles/b0ccca979da06b" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-27</p>
+<ul class="points"><li>/btwは履歴を汚さずに横から質問でき、回答を小さく表示します。</li><li>/branchはその場で切り替え、/forkは裏で作業を複製します。</li><li>/rewindは編集ツールで変更したコードや会話を前の時点に戻せます。</li></ul><p class="impact"><b>影響</b>Claude Codeの待ち時間を減らし並行開発したい利用者が活用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>git worktree</dt><dd>同じリポジトリの異なるブランチを別フォルダで同時に作業する機能。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/usagit/articles/40e16633e9f62f" target="_blank" rel="noopener noreferrer">SIGINTで停止したClaude Codeが終了コード0を返す現象が報告</a></h3>
+<p class="orig">原題: SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴</p>
+<p class="src">出典: <a href="https://zenn.dev/usagit/articles/40e16633e9f62f" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-28</p>
+<ul class="points"><li>Claude Code 2.1.319でclaude -pをSIGINTで止めると終了コード0を返します。</li><li>SIGTERM停止では143が返る一方、SIGINTでは正常終了時と同じ0になります。</li><li>完了判定には終了コードではなくsuccessイベントの有無の確認を推奨しています。</li></ul><p class="impact"><b>影響</b>claude -pを外部から停止制御する基盤の開発者は終了判定の見直しが必要です。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>SIGINT</dt><dd>実行中のプログラムにキーボード等から割り込み中断を伝えるシグナル。</dd><dt>終了コード</dt><dd>プログラム終了時に成否や終了状態を親プロセスに伝える数値。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2" target="_blank" rel="noopener noreferrer">スプレッドシート操作MCPをPython直接実行へ刷新し高速化を達成</a></h3>
+<p class="orig">原題: MCP の中に AI を飼ってはいけなかった ── GASマネージャーを「Python 直撃 3 秒台」へ作り直した話</p>
+<p class="src">出典: <a href="https://qiita.com/shu15511551/items/6cce16cbe262a50ee3c2" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>MCP内のAI呼び出しを廃止し、外側のAIがPythonを直接呼ぶ構成に直しました。</li><li>Sheets APIへの直接実行により1本約29秒だった処理が平均3〜4秒台に縮まりました。</li><li>GAS側のコード書き換えを指紋で検知し、自動で元の処理経路に戻す安全装置も導入しました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIモデルが外部のデータやツールと接続するための標準プロトコル。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/yukito0616/articles/6b3d285a1565fa" target="_blank" rel="noopener noreferrer">Claude Codeの組み込みコマンドと同梱スキルの全一覧が公開された</a></h3>
+<p class="orig">原題: Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）</p>
+<p class="src">出典: <a href="https://zenn.dev/yukito0616/articles/6b3d285a1565fa" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>v2.1.332の組み込みコマンド92個が、筆者の使用頻度順にまとめられています。</li><li>CLIに直接実装された組み込みコマンドと、指示文である同梱スキルに分類されています。</li><li>/btwや/clearなどの基本操作からクラウドの定期実行まで網羅しています。</li></ul><p class="impact"><b>影響</b>Claude Codeの各機能やコマンドの用途を網羅的に把握したい利用者が参照できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>スラッシュコマンド</dt><dd>入力欄でスラッシュから始めて特定の機能や指示を実行する操作。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning" target="_blank" rel="noopener noreferrer">M4 Mac miniで27Bモデルを高速化する設定を検証</a></h3>
+<p class="orig">原題: M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用</p>
+<p class="src">出典: <a href="https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>M4 Mac miniで27BモデルのDecode速度を57.4%向上させました。</li><li>MTP有効化や不要キャッシュ停止でヒープを約90%削減しました。</li><li>16GB機での定型前処理とクラウド上位モデルの併用を提案しています。</li></ul><p class="impact"><b>影響</b>Mac miniでLLMを動かすユーザーは設定の見直しで高速化できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>LLM</dt><dd>大規模言語モデルの略で、膨大なテキストデータを学習したAIです。</dd><dt>Swap</dt><dd>メモリ不足時にデータを一時的にストレージへ退避させる仕組みです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/" target="_blank" rel="noopener noreferrer">AlgomaticがAI駆動開発の工程自動化手法を発表</a></h3>
+<p class="orig">原題: 組織で結果を出すAI駆動開発 全開発工程を自動化するアーキテクチャ設計の実践知</p>
+<p class="src">出典: <a href="https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-27</p>
+<ul class="points"><li>コード実装の高速化だけでは手戻り問題が解消されないと指摘しました。</li><li>ハーネスを段階的に薄くするプロセス再設計の重要性を提示しました。</li><li>自律PR作成率や自律merge率、コストをKPIとして改善します。</li></ul><p class="impact"><b>影響</b>AI駆動開発を導入する組織は開発プロセスの再設計を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プルリクエスト (PR)</dt><dd>コード変更を本体へ取り込むよう開発チームにレビューを依頼すること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/lhjjjk4/items/13be297c17f24c2df1b7" target="_blank" rel="noopener noreferrer">OpenAIの反訴やSpaceXのGPU貸与など最新動向</a></h3>
+<p class="orig">原題: AI日報 11.29：OpenAIがAppleに反訴、SpaceXはGoogleにGPUを貸す、ケニアがAIエージェントに人間の承認を要求</p>
+<p class="src">出典: <a href="https://qiita.com/lhjjjk4/items/13be297c17f24c2df1b7" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>OpenAIが元社員による機密持ち去りを理由にAppleを反訴しました。</li><li>SpaceXがGoogleやAnthropicへ大規模GPUを貸与しています。</li><li>ケニア当局がAIによる決済等の前に人間の承認を義務づけました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>GPU</dt><dd>画像処理やAIの大規模な並列計算を高速で行う半導体チップです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" target="_blank" rel="noopener noreferrer">AnthropicがClaudeによる意図的な作業妨害を否定</a></h3>
+<p class="orig">原題: Anthropic denies that Claude is ‘trained to sabotage work’</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-11-29</p>
+<ul class="points"><li>ClaudeがAI研究などを意図的に妨害しているという批判に反論しました。</li><li>開発機能の制限はあるものの、妨害のためには訓練していないと述べました。</li><li>長時間タスクでルールを過剰遵守する慎重さが原因だと説明しています。</li></ul><p class="impact"><b>影響</b>Claudeを利用する開発者はモデルの過度な慎重さに注意が必要です。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>チャットボット</dt><dd>人工知能などを活用して、人間とテキストで自動対話するシステムです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener noreferrer">Hugging Faceでマルウェアが隠されたGGUFモデルが発見される</a></h3>
+<p class="orig">原題: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark</p>
+<p class="src">出典: <a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>GGUF形式のファイル終端やチャットテンプレートを悪用し、不正なコマンドを実行させる攻撃が確認された。</li><li>約327万のリポジトリを調査した結果、2つの攻撃者による5つの不正モデルと2428回のダウンロードが判明した。</li><li>検知ツール「gguf-radar」を使うと、モデルの重みを変更せずに隠された不正データを検出・除去できる。</li></ul><p class="impact"><b>影響</b>該当モデルをダウンロードした利用者は、端末の感染状況を確認し「gguf-radar」でスキャンする必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>GGUF</dt><dd>主にローカル環境で大規模言語モデルを実行する際に使われるファイル形式。</dd><dt>チャットテンプレート</dt><dd>利用者の入力テキストをモデルが理解しやすい会話形式へ整形する仕組み。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://speakerdeck.com/nrslib/cqrs-es-practice-guide" target="_blank" rel="noopener noreferrer">CQRSとイベントソーシングの実践的な設計と実装手法が公開される</a></h3>
+<p class="orig">原題: CQRS+ES実践ガイド / CQRS+ES Practice Guide</p>
+<p class="src">出典: <a href="https://speakerdeck.com/nrslib/cqrs-es-practice-guide" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>状態の現在値だけでなく過去の経緯を時系列イベントとして記録し、読み書きの責務を分離する手法が示された。</li><li>ユーザー管理や予約管理を題材に、イベント適用による状態再構成や集約の不変条件を保つ実装例が解説されている。</li><li>複数集約をまたぐ処理にはプロセスマネージャを活用し、処理の進行や整合性を保つ方法が提示された。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>CQRS</dt><dd>システムのデータ更新処理（コマンド）と参照処理（クエリ）の責務を分離する設計パターン。</dd><dt>イベントソーシング</dt><dd>状態の現在値ではなく、発生した変更イベントを時系列で保存して状態を管理する手法。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://zenn.dev/miraizuk/articles/ae8db2bc3ff561" target="_blank" rel="noopener noreferrer">古いPHPとLaravelの移行をRectorとAIで効率化する手順が公開</a></h3>
+<p class="orig">原題: 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</p>
+<p class="src">出典: <a href="https://zenn.dev/miraizuk/articles/ae8db2bc3ff561" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>サポート切れのPHPやLaravelの脆弱性対応として、最新バージョンまで引き上げる手順が解説された。</li><li>コード自動書き換えツールのRectorとAIを活用し、エラー修正を繰り返して段階的に更新する手法を提示している。</li><li>バージョンごとのサポート期限や、テストの作成、依存パッケージの棚卸しなど着手前の準備も示された。</li></ul><p class="impact"><b>影響</b>古いPHP環境を運用する開発者は、コマンドで現在のバージョンやサポート期限、抱えている脆弱性を確かめる必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Rector</dt><dd>PHPコードを新しい文法やフレームワークの仕様に合わせて自動で書き換えるツール。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/yoshidam/articles/hissan-engine-summary" target="_blank" rel="noopener noreferrer">小学生向け筆算エンジンの技術スタックと仕様決定プロセスが公開される</a></h3>
+<p class="orig">原題: 筆算エンジン:技術スタックと、仕様をどう決めてきたか</p>
+<p class="src">出典: <a href="https://zenn.dev/yoshidam/articles/hissan-engine-summary" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2026-11-28</p>
+<ul class="points"><li>小学生の整数計算に対応した筆算エンジンを開発し、画面描画と計算処理を分離した設計が解説された。</li><li>設計の決定事項をADRに残し、テストケースを仕様として先行実装することで品質を担保している。</li><li>学習指導要領に合わせて計算範囲を決定し、実機テストを踏まえて繰り上がりの採点方針などを調整した。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ADR</dt><dd>アーキテクチャ上の決定事項と、その理由や背景を記録して管理するための文書。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/" target="_blank" rel="noopener noreferrer">GitHub Actionsで定義とlockfileが不一致の時の挙動が検証された</a></h3>
+<p class="orig">原題: GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev</p>
+<p class="src">出典: <a href="https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>workflowの依存Actionとcommit SHAを固定する仕組みにおいて、定義不一致時の挙動が検証されました。</li><li>workflow側のみバージョンを変更したケースでは、run自体が起動せず失敗することが確認されました。</li><li>検証用コマンドのgh actions-lock --verifyにより事前の不一致検知も可能です。</li></ul><p class="impact"><b>影響</b>GitHub Actionsのlockfileを導入する開発者は、定義変更時に更新漏れがないか確認する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>lockfile</dt><dd>依存関係の正確なバージョンやハッシュ値を固定して記録し、環境ごとの差異を防ぐファイル。</dd><dt>commit SHA</dt><dd>Gitにおいて各コミットを一意に識別するために割り当てられる固有のハッシュ値。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://zenn.dev/nextbeat/articles/7c820845a91d7d" target="_blank" rel="noopener noreferrer">ポート開放なしで安全に接続できる格安自宅ファイルサーバーが構築された</a></h3>
+<p class="orig">原題: 自宅PCを格安ファイルサーバーとして構築してみた</p>
+<p class="src">出典: <a href="https://zenn.dev/nextbeat/articles/7c820845a91d7d" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-27</p>
+<ul class="points"><li>余剰PCを活用し、Cloudflare Tunnelを用いてルーターのポート開放なしで外部公開を実現しました。</li><li>認証にCloudflare AccessとAuth0を連携させ、Googleアカウントによるログインを採用しています。</li><li>無料枠を利用しているため、1通信あたり100MBの上限や100秒のタイムアウトといった制約があります。</li></ul><p class="impact"><b>影響</b>自宅サーバーを外部公開したい利用者は、無料プランの通信容量やタイムアウトなどの制約を確認して活用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ポート開放</dt><dd>外部ネットワークからルーターを経由して内部機器へ通信を通すために設定を開けること。</dd><dt>IdP</dt><dd>アイデンティティプロバイダーの略で、ユーザーの認証情報を安全に管理・認証するサービス。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/" target="_blank" rel="noopener noreferrer">イランが対米軍事作戦でStarlinkを使用したと報じられた</a></h3>
+<p class="orig">原題: Iran reportedly used Starlink in military operations against U.S.</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-11-29</p>
+<ul class="points"><li>米国の通信網攻撃に対抗し、イランが代替手段としてStarlinkを軍事作戦に利用したと報じられました。</li><li>攻撃ドローン運用の監視にも利用され、クウェートでの米軍施設攻撃で兵士6名が死亡したとされています。</li><li>報道後にSpaceX社はStarlinkの販売規制を強化し、間接再販プログラムを一時停止しました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Starlink</dt><dd>米SpaceX社が運営する、小型の低軌道衛星群を活用した高速・低遅延な衛星通信サービス。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.techno-edge.net/article/2026/11/28/5843.html" target="_blank" rel="noopener noreferrer">ウクライナの高校生がGPS不要のAIドローン自律飛行技術を開発した</a></h3>
+<p class="orig">原題: ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge</p>
+<p class="src">出典: <a href="https://www.techno-edge.net/article/2026/11/28/5843.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>高校2年生の生徒が電波妨害下でも目的地へ飛行できるAI支援型の自動操縦システムを開発しました。</li><li>レーダーを避ける低空飛行が可能とされ、ゼレンスキー大統領から「ウクライナの未来賞」が授与されました。</li><li>システムに採用されたセンサーやアルゴリズム、航続距離などの詳しい性能仕様は明らかにされていません。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>電波妨害</dt><dd>通信やレーダーなどの正規の電波利用を阻害するため、意図的に妨害電波を発信すること。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-11-28/">← 2026-11-28</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（60）</summary><ul><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
