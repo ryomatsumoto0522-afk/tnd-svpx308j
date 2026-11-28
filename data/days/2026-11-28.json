@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T00:32:53.060Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://aws.amazon.com/jp/blogs/news/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/",
+      "title": "AWS のセキュリティ新機能: API と AI エンドポイントの検出から保護までを実現",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T12:23:09.000Z",
+      "summary": "AWSはAPIとAIエンドポイントを検出・保護する「API Portal」などの新機能を一般提供しました。AWS WAFにはAPI保護用とAIエンドポイント保護用の新しいマネージドルールグループが追加されました。API Gateway、CloudFront、Application Load Balancerに対応します。",
+      "headline": "AWSがAPIやAIエンドポイントの検出と保護を行う新機能を提供",
+      "points": [
+        "AWSはAPIとAIエンドポイントを検出・保護する「API Portal」などの新機能を一般提供しました。",
+        "AWS WAFにはAPI保護用とAIエンドポイント保護用の新しいマネージドルールグループが追加されました。",
+        "API Gateway、CloudFront、Application Load Balancerに対応します。"
+      ],
+      "impact": "エンドポイントを保護したい開発者は、API Portalでの検出やAWS WAFのルールグループを有効化できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部ツールやデータを接続するためのオープンな標準規格。"
+        },
+        {
+          "term": "WAF",
+          "explanation": "Webアプリケーションへの悪意ある通信を検知・遮断するセキュリティツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://aws.amazon.com/jp/blogs/news/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
+      "title": "Enterprise-Managed Authorization で実現する AI エージェントによる AWS への安全なアクセス",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T12:22:24.000Z",
+      "summary": "AWSサインインが、ID-JAGを用いたEnterprise-Managed Authorizationに対応しました。OktaなどのIdPを通じ、AIエージェントによるAWS MCP Serverへのアクセスを一元認可できます。ユーザーが追加の長期認証情報を管理したり、個別同意フローを行ったりする必要はありません。",
+      "headline": "AWSがIdP経由でAIエージェントのアクセスを認可するEMAをサポート",
+      "points": [
+        "AWSサインインが、ID-JAGを用いたEnterprise-Managed Authorizationに対応しました。",
+        "OktaなどのIdPを通じ、AIエージェントによるAWS MCP Serverへのアクセスを一元認可できます。",
+        "ユーザーが追加の長期認証情報を管理したり、個別同意フローを行ったりする必要はありません。"
+      ],
+      "impact": "AIエージェントにAWSアクセスを許可したい管理者は、OktaとAWSで信頼関係や認可ポリシーを設定します。",
+      "glossary": [
+        {
+          "term": "IdP",
+          "explanation": "ユーザーの認証情報を一元管理し、外部サービスへ本人確認結果を提供する基盤。"
+        },
+        {
+          "term": "IAM",
+          "explanation": "AWSリソースへのアクセス権限をユーザーやサービス単位で詳細に管理する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-ceo-ai-safety-engineering/",
+      "title": "AI の安全性は緊急ブレーキ頼みではなく、より優れたエンジニアリングで実現",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T12:24:32.000Z",
+      "summary": "AWSのCEOであるMatt Garman氏が、AIの安全設計に関するブログを公開しました。既存のセキュリティ原則に基づき、モデルとは独立したインフラ層での分離や監視の重要性を主張しています。AIエージェントに独自のアイデンティティを付与し、最小限の権限を設定すべきだと述べています。",
+      "headline": "AWSのCEOがAIの安全性確保には優れたエンジニアリングが必要と提言",
+      "points": [
+        "AWSのCEOであるMatt Garman氏が、AIの安全設計に関するブログを公開しました。",
+        "既存のセキュリティ原則に基づき、モデルとは独立したインフラ層での分離や監視の重要性を主張しています。",
+        "AIエージェントに独自のアイデンティティを付与し、最小限の権限を設定すべきだと述べています。"
+      ],
+      "glossary": [
+        {
+          "term": "サンドボックス",
+          "explanation": "プログラムを隔離された安全な環境で実行し、外部システムへの影響を防ぐ仕組み。"
+        },
+        {
+          "term": "オブザーバビリティ",
+          "explanation": "システムの内部状態を出力データから推測・把握できるようにする可観測性のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
+      "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
+      "source": "AWS What's New",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T19:00:00.000Z",
+      "summary": "アイドル時にゼロへ自動縮小し、数秒で再開する「Neptune Graph Sessions」の提供を開始しました。開始サイズとして4または8 s-NCUを選択でき、最大2倍のメモリ領域まで自動で対応します。アイドル状態が15分続くとスケールトゥゼロになり、データは保持されたまま課金を抑えられます。",
+      "headline": "Amazon Neptuneがエージェント向けの新機能Graph Sessionsを発表",
+      "points": [
+        "アイドル時にゼロへ自動縮小し、数秒で再開する「Neptune Graph Sessions」の提供を開始しました。",
+        "開始サイズとして4または8 s-NCUを選択でき、最大2倍のメモリ領域まで自動で対応します。",
+        "アイドル状態が15分続くとスケールトゥゼロになり、データは保持されたまま課金を抑えられます。"
+      ],
+      "impact": "エージェントやタスクごとにグラフを用意したい利用者は、コンソールやCLIから作成してopenCypherで利用できます。",
+      "glossary": [
+        {
+          "term": "スケールトゥゼロ",
+          "explanation": "利用がないアイドル時にリソースをゼロまで縮小し、待機コストを削減する仕組み。"
+        },
+        {
+          "term": "openCypher",
+          "explanation": "グラフデータベースに対してデータの検索や操作を行うための標準的なクエリ言語。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003513/",
+      "title": "MCPに新機能「Skills over MCP」登場 ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T04:33:51.000Z",
+      "summary": "AIエージェントがMCP経由でツールのスキルを取得できるようになります。必要なときだけスキルを読み込めるためコンテキストを節約できます。ClaudeやClaude CodeのPro、Max、Ultraプランではデフォルトで有効化されます。",
+      "headline": "MCPに新機能「Skills over MCP」がβ版として追加された",
+      "points": [
+        "AIエージェントがMCP経由でツールのスキルを取得できるようになります。",
+        "必要なときだけスキルを読み込めるためコンテキストを節約できます。",
+        "ClaudeやClaude CodeのPro、Max、Ultraプランではデフォルトで有効化されます。"
+      ],
+      "impact": "ClaudeやClaude Codeの対象プラン利用者は、追加の設定なく新機能を利用できます。",
+      "glossary": [
+        {
+          "term": "Model Context Protocol",
+          "explanation": "AIとデータベースなどの外部ツールを標準的に接続するための通信規約。"
+        },
+        {
+          "term": "コンテキスト",
+          "explanation": "AIが指示の理解や応答を行う際に一度に読み込んで処理できる文脈や情報量のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://forest.watch.impress.co.jp/docs/news/2159782.html",
+      "title": "業務向け「Copilot」アプリに「Office」を統合、人とエージェントが協働する「Workspaces」も【Ignite 2026】／「Home」は一般提供、自律型の「Autopilot」はFrontier向けに展開開始",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T07:28:30.000Z",
+      "summary": "CopilotアプリにOfficeを統合する機能やHomeの一般提供が開始されました。人と自律エージェントが協働するWorkspacesなどが提供開始されました。スライドやスプレッドシートの作成機能は既存ライセンスに含まれ追加課金はありません。",
+      "headline": "マイクロソフトが業務向けCopilotにOffice統合などを発表",
+      "points": [
+        "CopilotアプリにOfficeを統合する機能やHomeの一般提供が開始されました。",
+        "人と自律エージェントが協働するWorkspacesなどが提供開始されました。",
+        "スライドやスプレッドシートの作成機能は既存ライセンスに含まれ追加課金はありません。"
+      ],
+      "impact": "Microsoft 365 Copilotの利用者は、追加料金なしでスライドや表作成機能を利用できます。",
+      "glossary": [
+        {
+          "term": "一般提供",
+          "explanation": "ソフトウェア製品やサービスが開発・試用段階を終え、すべての利用者に正式公開されること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/kurodaschool/articles/e478038976268c",
+      "title": "静的サイト251ページのAI検索対応：facts.json・llms-full.txt・.md配信の実装記録",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T15:17:00.000Z",
+      "summary": "251ページの静的サイトでfacts.jsonやllms.txtなどの派生物を自動生成します。一次情報のみを人が編集し、各ページ本文のMarkdownなどを機械的に生成します。robots.txtでClaudeBotなど18種のAIクローラを明示的に許可しています。",
+      "headline": "静的サイトをAI検索向けに最適化する実装事例が公開された",
+      "points": [
+        "251ページの静的サイトでfacts.jsonやllms.txtなどの派生物を自動生成します。",
+        "一次情報のみを人が編集し、各ページ本文のMarkdownなどを機械的に生成します。",
+        "robots.txtでClaudeBotなど18種のAIクローラを明示的に許可しています。"
+      ],
+      "glossary": [
+        {
+          "term": "静的サイト",
+          "explanation": "サーバ側で処理を行わず、あらかじめ作成されたHTMLファイルをそのまま配信するWebサイト。"
+        },
+        {
+          "term": "クローラ",
+          "explanation": "Webサイトを自動で巡回し、検索エンジンのインデックスや学習用のデータを収集するプログラム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://qiita.com/joinclass/items/2042e685ee7a426047dc",
+      "title": "ultrathink と --effort xhigh の使い分け — 設計レビュー・リファクタ・定型作業で推論量を変えて時間と精度を測る",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T23:30:06.000Z",
+      "summary": "コスト削減のため、作業の種類ごとに推論量設定であるeffortを使い分けています。定型作業はlow、障害修正はmedium、設計レビュー等はhighに割り当てられました。課題ファイルを流して所要時間やコスト、正解率を計測するスクリプトを作成しました。",
+      "headline": "Claude Codeの推論量をタスクに応じて使い分ける手法が公開",
+      "points": [
+        "コスト削減のため、作業の種類ごとに推論量設定であるeffortを使い分けています。",
+        "定型作業はlow、障害修正はmedium、設計レビュー等はhighに割り当てられました。",
+        "課題ファイルを流して所要時間やコスト、正解率を計測するスクリプトを作成しました。"
+      ],
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "AIがテキストを処理する際の最小単位で、文字や単語ごとに区切られたデータのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-bash-orphan-processes",
+      "title": "Windows の Claude Code で裏の Bash を止めても、中で動かしたものは残り続ける",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T13:31:36.000Z",
+      "summary": "TaskStop実行後も&やパイプで動かした子プロセスが終了せず残留します。Git Bashの挙動によりWindowsのtaskkillが子を追跡できないのが原因です。対策としてコマンドにtimeoutを付けることやプロセスの監視が推奨されます。",
+      "headline": "WindowsのClaude Codeで裏のBashを止めてもプロセスが残る不具合が判明",
+      "points": [
+        "TaskStop実行後も&やパイプで動かした子プロセスが終了せず残留します。",
+        "Git Bashの挙動によりWindowsのtaskkillが子を追跡できないのが原因です。",
+        "対策としてコマンドにtimeoutを付けることやプロセスの監視が推奨されます。"
+      ],
+      "impact": "WindowsでClaude Codeを自動実行する開発者は、意図しないプロセス残留がないか確認する必要があります。",
+      "glossary": [
+        {
+          "term": "taskkill",
+          "explanation": "Windowsで実行中のプロセスやその子プロセスを終了させるコマンド。"
+        },
+        {
+          "term": "MSYS2",
+          "explanation": "Windows上でLinux互換のコマンド環境を提供するソフトウェア。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/azarashi_ora/articles/ora-claude-code-hook-cap",
+      "title": "Claude Code のフックで「前回の続き」を差し込んでたら、1 万字を超えて頭だけになってた（設定とスクリプトつき）",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T13:14:21.000Z",
+      "summary": "フックの出力が1万字を超えるとファイルに退避され先頭2,000字の見本のみ渡ります。エラーが出ないためAIが全文を読みに行かず見本だけで作業を進める現象が起きました。出力が1万字を超えないよう文字数を監視して警告を出すスクリプト対策が有効です。",
+      "headline": "Claude Codeフックの出力が1万字を超えると冒頭しか届かない仕様が判明",
+      "points": [
+        "フックの出力が1万字を超えるとファイルに退避され先頭2,000字の見本のみ渡ります。",
+        "エラーが出ないためAIが全文を読みに行かず見本だけで作業を進める現象が起きました。",
+        "出力が1万字を超えないよう文字数を監視して警告を出すスクリプト対策が有効です。"
+      ],
+      "impact": "フックでClaude Codeに状態を差し込んでいる開発者は、出力が1万字を超えていないか確認する必要があります。",
+      "glossary": [
+        {
+          "term": "フック",
+          "explanation": "プログラムの特定の処理やイベントの発生時に外部処理を割り込ませる仕組み。"
+        },
+        {
+          "term": "標準出力",
+          "explanation": "コマンドやプログラムが通常の出力結果を外部に渡すための標準的な出力経路。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/hiyori_akane/articles/claude-duet-oshi-features",
+      "title": "スマホからMacのClaude Codeにお願いできる！Claude Duetの推し機能6つ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T12:49:40.000Z",
+      "summary": "外出先のスマホからMacで実行中のClaude Codeセッションへ指示を送信できます。日々のタスク整理や状況報告など秘書のように作業を補助する機能が備わっています。Mac側で事前にセッションを開く必要があり一部のアクセス許可はMac側で行います。",
+      "headline": "スマホからClaude Codeを遠隔操作できるClaude Duetの活用例が公開",
+      "points": [
+        "外出先のスマホからMacで実行中のClaude Codeセッションへ指示を送信できます。",
+        "日々のタスク整理や状況報告など秘書のように作業を補助する機能が備わっています。",
+        "Mac側で事前にセッションを開く必要があり一部のアクセス許可はMac側で行います。"
+      ],
+      "impact": "MacでClaude Codeを使っている利用者は、外出先からスマホで作業を依頼・進行確認できるようになります。",
+      "glossary": [
+        {
+          "term": "ComfyUI",
+          "explanation": "画面上でノードを繋ぎ合わせて画像生成AIの処理の流れを構築するツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/okamyuji/articles/ai-small-start-system-design",
+      "title": "AIと考えるスモールスタートのシステム設計 - EC2の1台から作り直さずに育て、状態遷移はTLA+で形式検証する",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T19:13:31.000Z",
+      "summary": "月額約21ドルのEC2単体とSQLiteで始め、作り直さずに拡張可能な設計を採用しました。条件付き更新やSQL方言の分離によりコードを変更せず別のDBへ移行できます。AIが実装した状態遷移を形式仕様記述言語TLA+で検証し破綻を防いでいます。",
+      "headline": "EC2とSQLiteから拡張可能に育てTLA+で状態を検証するシステム設計が公開",
+      "points": [
+        "月額約21ドルのEC2単体とSQLiteで始め、作り直さずに拡張可能な設計を採用しました。",
+        "条件付き更新やSQL方言の分離によりコードを変更せず別のDBへ移行できます。",
+        "AIが実装した状態遷移を形式仕様記述言語TLA+で検証し破綻を防いでいます。"
+      ],
+      "impact": "小規模にWebサービスを始めたい開発者は、DB差し替え口の工夫やTLA+による検証手法を参考にできます。",
+      "glossary": [
+        {
+          "term": "TLA+",
+          "explanation": "システムの状態や処理の遷移を数学的に記述し、矛盾がないか調べるための言語。"
+        },
+        {
+          "term": "ADR",
+          "explanation": "システム設計での決定事項、その背景や却下理由を記録して残す短い文書。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/coco666/articles/68a496ecd207c8",
+      "title": "AI動画の「カットごとに顔が変わる・尺が合わない・文字が潰れる」を解決する『音声先行クロック＋IDロック』演出術",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-27T15:40:51.000Z",
+      "summary": "音声を先に合成して実測秒数を基準にカットを設計する手法を提示した。キャラクター特徴を固定したIDアンカー文字列の一致で顔ブレを防ぐ。テロップ等はHTMLアニメーションとして録画し動画上に合成する。",
+      "headline": "AI動画の破綻を防ぐ演出術とEvoForgeの活用法が解説される",
+      "points": [
+        "音声を先に合成して実測秒数を基準にカットを設計する手法を提示した。",
+        "キャラクター特徴を固定したIDアンカー文字列の一致で顔ブレを防ぐ。",
+        "テロップ等はHTMLアニメーションとして録画し動画上に合成する。"
+      ],
+      "impact": "連続カットのAI動画を制作するクリエイターは、音声先行の手順やID固定の設計を取り入れるとよい。",
+      "glossary": [
+        {
+          "term": "インペイント",
+          "explanation": "画像や映像の不要な部分や破綻した領域だけを修正・再生成する技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://zenn.dev/ayuayu/articles/bbe40706d3441a",
+      "title": "【Windows/PowerShell版】Laravel Sail環境にLaravel Breeze（Vue 3 + TS）とViteを導入",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-27T11:46:00.000Z",
+      "summary": "Windows環境でLaravel BreezeとViteの環境構築手順が整理された。esbuildのスクリプト制限解除やViteのserver設定調整を行った。ホスト接続のためhostを0.0.0.0としポーリング監視を有効化した。",
+      "headline": "Laravel SailにVue 3とTypeScriptのBreeze環境を導入する手順が公開",
+      "points": [
+        "Windows環境でLaravel BreezeとViteの環境構築手順が整理された。",
+        "esbuildのスクリプト制限解除やViteのserver設定調整を行った。",
+        "ホスト接続のためhostを0.0.0.0としポーリング監視を有効化した。"
+      ],
+      "impact": "WindowsのDocker上でLaravelとVue 3を開発するエンジニアは、Viteの設定や権限の対処法を確認できる。",
+      "glossary": [
+        {
+          "term": "Laravel Sail",
+          "explanation": "Dockerを使ってLaravelの開発環境を容易に構築・実行できる公式CLIツール。"
+        },
+        {
+          "term": "ホットリロード",
+          "explanation": "ソースコードの変更を検知して、ブラウザを再読み込みせずに画面へ即時反映する機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://zenn.dev/t_azk/articles/vue-fallthrough-attrs-override-root-prop",
+      "title": "Vue 3 のフォールスルー属性は、ルートに置いた子コンポーネントの prop を後勝ちで上書きする。:type を書いても負ける",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-27T12:44:00.000Z",
+      "summary": "包む部品のルートに置いた子コンポーネントのpropが親の属性に上書きされる。Vueはフォールスルー属性を最後に重ねるためテンプレートの指定が負ける。包む部品でinheritAttrsをfalseにし、必要な属性のみ手動で渡して解決する。",
+      "headline": "Vue 3でフォールスルー属性がルート部品のpropを上書きする現象が判明",
+      "points": [
+        "包む部品のルートに置いた子コンポーネントのpropが親の属性に上書きされる。",
+        "Vueはフォールスルー属性を最後に重ねるためテンプレートの指定が負ける。",
+        "包む部品でinheritAttrsをfalseにし、必要な属性のみ手動で渡して解決する。"
+      ],
+      "impact": "Vue 3でコンポーネントをラップする部品を作る開発者は、inheritAttrsの設定やpropの競合に注意する必要がある。",
+      "glossary": [
+        {
+          "term": "フォールスルー属性",
+          "explanation": "コンポーネント側で明示的に宣言されていない、親から渡された属性のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/kipcop/articles/f35-vue-35x3-i18n",
+      "title": "【付録】Vueアプリの多言語対応（i18n） - 35日でフロントエンドの基礎を完全に理解する",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-11-27T14:21:58.000Z",
+      "summary": "文章をコードに直書きせず、言語ごとのメッセージ辞書に分離する設計を解説した。語順の違いは変数の埋め込みで対応し、英語などの複数形は辞書側で分岐する。日付や数値の地域ごとの書式にはブラウザ標準のIntl APIを活用する。",
+      "headline": "Vueアプリにおけるvue-i18nを用いた多言語対応の基本設計が解説される",
+      "points": [
+        "文章をコードに直書きせず、言語ごとのメッセージ辞書に分離する設計を解説した。",
+        "語順の違いは変数の埋め込みで対応し、英語などの複数形は辞書側で分岐する。",
+        "日付や数値の地域ごとの書式にはブラウザ標準のIntl APIを活用する。"
+      ],
+      "impact": "多言語対応を実装するVue開発者は、文章の分離方法や複数形・書式処理の仕組みを理解して設計する必要がある。",
+      "glossary": [
+        {
+          "term": "i18n",
+          "explanation": "ソフトウェアを複数の言語や地域の仕様に合わせて切り替え可能にする国際化のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
+      "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-11-27T22:30:00.000Z",
+      "summary": "書き込み、読み取り、コンパクターの各ノードのサイズを個別に指定できるようになりました。追加料金は不要で、マネジメントコンソールやAWS CLI、SDKから作成時やノード追加時に設定できます。",
+      "headline": "Timestream for InfluxDBが異種クラスターに対応",
+      "points": [
+        "書き込み、読み取り、コンパクターの各ノードのサイズを個別に指定できるようになりました。",
+        "追加料金は不要で、マネジメントコンソールやAWS CLI、SDKから作成時やノード追加時に設定できます。"
+      ],
+      "impact": "負荷に応じてノード構成を最適化したい管理者は、コンソールなどから役割別のサイズ設定を利用できます。",
+      "glossary": [
+        {
+          "term": "コンパクション",
+          "explanation": "データベースで断片化したデータや不要な領域を整理・統合して効率化する処理。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+      "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-11-27T21:03:00.000Z",
+      "summary": "AWSサービスのメトリクスをOpenTelemetry形式に変換し、PromQLで検索可能にする機能が追加されました。追加料金なしで利用でき、ARNやリージョンなどの属性が付与され、タグの変換は有償で選択できます。",
+      "headline": "CloudWatchが無料のOpenTelemetry変換を提供",
+      "points": [
+        "AWSサービスのメトリクスをOpenTelemetry形式に変換し、PromQLで検索可能にする機能が追加されました。",
+        "追加料金なしで利用でき、ARNやリージョンなどの属性が付与され、タグの変換は有償で選択できます。"
+      ],
+      "impact": "AWSのメトリクスをPromQLで横断検索したい管理者は、コンソールやCLIから本機能を有効化できます。",
+      "glossary": [
+        {
+          "term": "OpenTelemetry",
+          "explanation": "システムのログやメトリクスなどの観測データを収集・転送するための標準規格。"
+        },
+        {
+          "term": "PromQL",
+          "explanation": "監視システムPrometheusでメトリクスを集計・抽出するためのクエリ言語。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://ikotaslabs.com/news/2026-11-27",
+      "title": "Linuxカーネルのバグ「TCPanic」を発見、TCP通信のみでホストが停止する脆弱性 | Ikotas Labs",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-27T09:14:53.000Z",
+      "summary": "外部からTCP通信を受信するだけでマルチコアサーバーが停止する脆弱性「TCPanic」が報告されました。IPv4とIPv6の両方に影響し、認証不要で悪用可能ですが、Linux 7.3.4などで修正されています。",
+      "headline": "TCP通信だけでLinuxが停止する脆弱性が発見される",
+      "points": [
+        "外部からTCP通信を受信するだけでマルチコアサーバーが停止する脆弱性「TCPanic」が報告されました。",
+        "IPv4とIPv6の両方に影響し、認証不要で悪用可能ですが、Linux 7.3.4などで修正されています。"
+      ],
+      "impact": "外部からのTCP通信を直接受信するLinuxシステムの管理者は、修正版カーネルへの更新が必要です。",
+      "glossary": [
+        {
+          "term": "カーネルパニック",
+          "explanation": "OSの中核プログラムが致命的なエラーを検出し、安全のためにシステム全体を停止させる動作。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+      "title": "First images of the impact of DART asteroid deflection experiment",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-11-26T17:24:37Z",
+      "summary": "探査機Heraが小惑星ディモルフォスを撮影し、NASAのDART実験による巨大な衝突痕を確認しました。衝突によってスタジアム規模のクレーターが生じ、小惑星全体の形状が変わり激しく揺動していることが判明しました。",
+      "headline": "探査機Heraが小惑星衝突実験のクレーター撮影に初成功",
+      "points": [
+        "探査機Heraが小惑星ディモルフォスを撮影し、NASAのDART実験による巨大な衝突痕を確認しました。",
+        "衝突によってスタジアム規模のクレーターが生じ、小惑星全体の形状が変わり激しく揺動していることが判明しました。"
+      ],
+      "glossary": [
+        {
+          "term": "キューブサット",
+          "explanation": "10センチメートル立方程度の規格化されたユニットで構成される超小型人工衛星。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 118,
+    "shortlisted": 75,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 36447,
+    "outputTokens": 14102
+  },
+  "offline": false
+}
