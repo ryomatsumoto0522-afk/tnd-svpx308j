@@ -1,0 +1,494 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T23:09:54.822Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+      "source": "AWS What's New",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T10:00:00.000Z",
+      "summary": "ユーザーのデスクトップ環境でAIエージェントが動作し、業務を直接支援する。管理者は役割に応じたBedrockモデルや連携ツール、アクセス権限を一元管理できる。米国東部（オハイオ）で提供され、プレビュー期間中は追加料金なしで利用できる。",
+      "headline": "Amazon WorkSpacesでAIエージェント協働機能のプレビュー開始",
+      "points": [
+        "ユーザーのデスクトップ環境でAIエージェントが動作し、業務を直接支援する。",
+        "管理者は役割に応じたBedrockモデルや連携ツール、アクセス権限を一元管理できる。",
+        "米国東部（オハイオ）で提供され、プレビュー期間中は追加料金なしで利用できる。"
+      ],
+      "impact": "WorkSpaces管理者はコンソールから検証可能ですが、標準の利用料金が発生します。",
+      "glossary": [
+        {
+          "term": "Amazon Bedrock",
+          "explanation": "AWSが提供する、複数の高性能な基盤モデルをAPI経由で利用できるフルマネージドサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T10:46:31Z",
+      "summary": "Antigravity CLI 1.5.17で、カスタムエージェント実行時のトークン消費枠が1.5.16の4倍になる問題が報告された。デフォルトエージェント利用時は消費枠が増加せず、従来のバージョンと同じ挙動を示す。1.5.17のリリースノートに記載はなく、週次や5時間ごとのGemini利用枠を急速に消費する。",
+      "headline": "Antigravity CLIでカスタム指定時のGemini消費量が4倍に",
+      "points": [
+        "Antigravity CLI 1.5.17で、カスタムエージェント実行時のトークン消費枠が1.5.16の4倍になる問題が報告された。",
+        "デフォルトエージェント利用時は消費枠が増加せず、従来のバージョンと同じ挙動を示す。",
+        "1.5.17のリリースノートに記載はなく、週次や5時間ごとのGemini利用枠を急速に消費する。"
+      ],
+      "impact": "当該CLIでカスタムエージェントを使う開発者は、割り当て枠の早期枯渇に注意する必要があります。",
+      "glossary": [
+        {
+          "term": "クォータ",
+          "explanation": "サービスの過剰利用やコスト急増を防ぐために設定される、利用量や回数の上限値。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://zenn.dev/nalt/articles/agent-memory-tax-design",
+      "title": "エージェントの長期記憶は要約するほど素のRAGに負ける。生ログ併用の2層設計",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T07:44:39.000Z",
+      "summary": "会話履歴を要約・構造化する長期記憶システムは、細部喪失などにより単純なRAGより精度が落ちる場合がある。記憶化による精度低下を軽減するため、整理された記憶と未加工の生ログを並列検索する2層設計が有効とされる。実験では、2層検索アプローチにより記憶税による損失が約半分に抑えられることが確認された。",
+      "headline": "AIエージェントの長期記憶要約が精度を下げる記憶税が判明",
+      "points": [
+        "会話履歴を要約・構造化する長期記憶システムは、細部喪失などにより単純なRAGより精度が落ちる場合がある。",
+        "記憶化による精度低下を軽減するため、整理された記憶と未加工の生ログを並列検索する2層設計が有効とされる。",
+        "実験では、2層検索アプローチにより記憶税による損失が約半分に抑えられることが確認された。"
+      ],
+      "impact": "エージェントの記憶機能を実装するエンジニアは、生ログ検索を併用した2層設計の採用を検討できます。",
+      "glossary": [
+        {
+          "term": "RAG",
+          "explanation": "外部データから関連文書を検索し、プロンプトに補加してモデルに回答を生成させる手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://zenn.dev/miyan/articles/claude-code-fintech-guardrails-2026",
+      "title": "金融システムで Claude Code を使うための5つのガードレール — 規制・境界・監査の現実",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T10:17:13.000Z",
+      "summary": "金融庁やFISCの最新規制を踏まえ、Claude Codeを開発プロセスに組み込むためのガードレールが整理された。適用領域は情報系やチャネル系が中心で、勘定系処理の丸投げや個人情報経路へのMCP接続は禁止とされる。設定ファイルのGit管理や委託先管理など、監査と再現性を担保する体制構築が重要とされている。",
+      "headline": "金融システム開発でのClaude Code運用向け統制指針が提示",
+      "points": [
+        "金融庁やFISCの最新規制を踏まえ、Claude Codeを開発プロセスに組み込むためのガードレールが整理された。",
+        "適用領域は情報系やチャネル系が中心で、勘定系処理の丸投げや個人情報経路へのMCP接続は禁止とされる。",
+        "設定ファイルのGit管理や委託先管理など、監査と再現性を担保する体制構築が重要とされている。"
+      ],
+      "impact": "金融分野でAI支援開発を導入する担当者は、自社のリスク方針や安全基準に沿った統制設計の確認が求められます。",
+      "glossary": [
+        {
+          "term": "FISC",
+          "explanation": "金融機関のシステムにおける安全対策基準の策定や調査研究を行う日本の公益財団法人。"
+        },
+        {
+          "term": "PII",
+          "explanation": "氏名や住所、口座番号など、特定の個人を直接的または間接的に識別できる個人情報のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
+      "title": "ソフトウェアファクトリーを構築する Mastra Factory を試してみた",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T10:58:29.000Z",
+      "summary": "IssueからPRマージまでをAIが自律進行する仕組みです開発対象と分離してセッション管理や状態管理を横断制御します2026年11月時点でベータ版として公開されています",
+      "headline": "Mastra Factoryによる自律開発環境の検証事例が公開",
+      "points": [
+        "IssueからPRマージまでをAIが自律進行する仕組みです",
+        "開発対象と分離してセッション管理や状態管理を横断制御します",
+        "2026年11月時点でベータ版として公開されています"
+      ],
+      "impact": "自律的なソフトウェア開発を検証したい開発者が導入を確認できます",
+      "glossary": [
+        {
+          "term": "ソフトウェアファクトリー",
+          "explanation": "開発ライフサイクル全体をAIやパイプラインで自動化する考え方"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/skillselion/articles/8330bc925bc65a",
+      "title": "agent-browser の ref はいつ無効になるのか: 曖昧なら押さないフォールバックと、sleep を使わない待機の書き方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T07:05:27.000Z",
+      "summary": "refは同一画面内のDOM更新を維持し画面遷移時は失効します要素置換時に同名ボタン等の重複があれば誤操作を防ぎ失敗します固定秒数の待機を避け要素やURLなど具体的な条件待機を求めます",
+      "headline": "agent-browserの要素参照規則と待機仕様が判明",
+      "points": [
+        "refは同一画面内のDOM更新を維持し画面遷移時は失効します",
+        "要素置換時に同名ボタン等の重複があれば誤操作を防ぎ失敗します",
+        "固定秒数の待機を避け要素やURLなど具体的な条件待機を求めます"
+      ],
+      "impact": "agent-browserを使う開発者は固定待機を避けた記述を確認する必要があります",
+      "glossary": [
+        {
+          "term": "アクセシビリティツリー",
+          "explanation": "支援技術向けにDOMを変換した画面の役割や構造を表す情報"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/maura/articles/ccfd2b6cbc1c83",
+      "title": "Claude Code のフックやスクリプトが動いているのに効かない。止まっていなかった8件と、届いたかを見る点検の型",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T10:18:30.000Z",
+      "summary": "エラーを出さず正常終了しつつ通知が届かない事例が8件ありました出力を1行に縮めたり例外を捨てたりする実装が原因でした結果の表示や沈黙の有無など4つの観点で見直す点検型が示されました",
+      "headline": "Claude Codeのフックが通知を握りつぶす問題と点検法",
+      "points": [
+        "エラーを出さず正常終了しつつ通知が届かない事例が8件ありました",
+        "出力を1行に縮めたり例外を捨てたりする実装が原因でした",
+        "結果の表示や沈黙の有無など4つの観点で見直す点検型が示されました"
+      ],
+      "impact": "Claude Codeのフックを使う人は通知経路が正常か点検する必要があります",
+      "glossary": [
+        {
+          "term": "フック",
+          "explanation": "特定イベントの前後に割り込んで処理を実行する仕組み"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://qiita.com/NovaSolver/items/7665e49d9ca27c25b579",
+      "title": "GCIがほぼ0%でも不合格にした：AIのメッシュ試験167件のうち22件をメッシュ収束ゲートが落とした",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T23:00:05.000Z",
+      "summary": "メッシュ試験167件のうち22件がゲートで弾かれましたGCIが低くても要素数の増加比が不足していれば合格になりません不合格の多くは特定面に要素サイズを指定し直すことで合格しました",
+      "headline": "AIの数値解析でメッシュ収束ゲートが22件を不合格に判定",
+      "points": [
+        "メッシュ試験167件のうち22件がゲートで弾かれました",
+        "GCIが低くても要素数の増加比が不足していれば合格になりません",
+        "不合格の多くは特定面に要素サイズを指定し直すことで合格しました"
+      ],
+      "impact": "NovaSolverを使う人は微小面への個別メッシュ指定などを意識する必要があります",
+      "glossary": [
+        {
+          "term": "メッシュ",
+          "explanation": "数値解析のために解析対象の形状を細かく分割した格子網"
+        },
+        {
+          "term": "GCI",
+          "explanation": "格子を細かくした際の計算値の変化から離散化誤差を評価する指標"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T23:03:37.000Z",
+      "summary": "AIへの自然言語指示の追加だけではミスを防ぎきれず破綻した。lintや型、テスト、Hookなど機械的な検証の導入が推奨された。Claude Code公式もCLAUDE.mdを200行未満にするよう推奨している。",
+      "headline": "AIへの指示肥大化を防ぎ検証自動化を優先すべき理由が解説される",
+      "points": [
+        "AIへの自然言語指示の追加だけではミスを防ぎきれず破綻した。",
+        "lintや型、テスト、Hookなど機械的な検証の導入が推奨された。",
+        "Claude Code公式もCLAUDE.mdを200行未満にするよう推奨している。"
+      ],
+      "impact": "AIを活用して開発するエンジニアは、指示書を肥大化させず機械的なテストや検証の仕組みを整備する必要がある。",
+      "glossary": [
+        {
+          "term": "lint",
+          "explanation": "ソースコードを自動解析して文法ミスや潜在的な不具合を指摘するツール。"
+        },
+        {
+          "term": "Hook",
+          "explanation": "プログラムの特定の処理のタイミングに合わせて、別の処理を自動実行する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://tech.every.tv/entry/2026/11/28/090000",
+      "title": "ソフトウェアファクトリーと信頼 - every Tech Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T12:44:25.000Z",
+      "summary": "エブリーは開発効率化のためソフトウェアファクトリー化を進める。issueからPR作成までをAIが担い人は要件や判断に注力する。攻撃対策としてエージェントの実行環境に鍵を置かない原則を掲げた。",
+      "headline": "エブリーが組織的な開発体制ソフトウェアファクトリー化を推進",
+      "points": [
+        "エブリーは開発効率化のためソフトウェアファクトリー化を進める。",
+        "issueからPR作成までをAIが担い人は要件や判断に注力する。",
+        "攻撃対策としてエージェントの実行環境に鍵を置かない原則を掲げた。"
+      ],
+      "impact": "ソフトウェアファクトリーを導入する開発組織は、実行環境を信頼せず鍵管理などのセキュリティ境界を設計する必要がある。",
+      "glossary": [
+        {
+          "term": "プルリクエスト",
+          "explanation": "コードの変更内容を本体へ統合してもらうために、チームに確認を依頼する機能。"
+        },
+        {
+          "term": "プロンプトインジェクション",
+          "explanation": "悪意ある入力を用いてAIを騙し、開発者が想定していない処理を実行させる攻撃手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://github.com/google-gemini/demolab",
+      "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T00:12:29.000Z",
+      "summary": "GeminiチームがWeb制作や調査用のエージェントスキル群を公開した。deep-researchは並列調査を行い90％以上の評価で好まれた。Claude CodeやCursorなど主要ツール向けに導入可能である。",
+      "headline": "GoogleのGeminiチームが実験的スキル群Demolabを公開",
+      "points": [
+        "GeminiチームがWeb制作や調査用のエージェントスキル群を公開した。",
+        "deep-researchは並列調査を行い90％以上の評価で好まれた。",
+        "Claude CodeやCursorなど主要ツール向けに導入可能である。"
+      ],
+      "impact": "Gemini向けのエージェント機能を拡張したい開発者は、CLIやエディタからdemolabのスキルを導入して利用できる。",
+      "glossary": [
+        {
+          "term": "CLI",
+          "explanation": "キーボードによる文字の入力によってコンピュータに命令を与える操作環境。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://qiita.com/boraemon2000/items/f4a56849faca508e8b97",
+      "title": "AIとの作業を明日も続けるために、結果が分かる一行を残す",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-29T22:39:19.000Z",
+      "summary": "翌日の作業再開を容易にするため対象と結果を1行で残す方法が紹介された。警告の有無や変化した数値、表記の差などを具体的に書くことが推奨された。次に開く資料の名前やリンクを1つ添えることで確認の手間が省ける。",
+      "headline": "AIとの作業引き継ぎを円滑にする一行メモの残し方が共有される",
+      "points": [
+        "翌日の作業再開を容易にするため対象と結果を1行で残す方法が紹介された。",
+        "警告の有無や変化した数値、表記の差などを具体的に書くことが推奨された。",
+        "次に開く資料の名前やリンクを1つ添えることで確認の手間が省ける。"
+      ],
+      "impact": "AIと共同で作業を行う人は、作業終了時に結果と次に開く資料のリンクを1行で記録しておくとよい。",
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://news.web.nhk/newsweb/na/nd-20261126de81901",
+      "title": "5年後の世界はどうなる？ 「AIの父」の懸念を追って | NHKニュース",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-11-28T11:10:56.000Z",
+      "summary": "「AIの父」と呼ばれるヒントン教授が、5年後の未来に2つの可能性があると指摘しました。ほぼ全員の暮らしが良くなる未来と、社会に大きな混乱をもたらす未来の双方が挙げられています。",
+      "headline": "ヒントン教授がAI進化に伴う5年後の社会像について語る",
+      "points": [
+        "「AIの父」と呼ばれるヒントン教授が、5年後の未来に2つの可能性があると指摘しました。",
+        "ほぼ全員の暮らしが良くなる未来と、社会に大きな混乱をもたらす未来の双方が挙げられています。"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://inside.java/2026/11/29/jvm-memory-debugging/",
+      "title": "Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "summary": "JavaOne 2026にて、AIエージェントによるJVMメモリ障害の調査支援手法が提示されました。ヒープダンプやGCログなどの診断データをAIが迅速に分析し、問題特定を早めます。AIの解決策提示により、ダウンタイムの削減や性能向上が期待されます。",
+      "headline": "LangChain4jを用いたJVMメモリ診断の効率化手法が紹介される",
+      "points": [
+        "JavaOne 2026にて、AIエージェントによるJVMメモリ障害の調査支援手法が提示されました。",
+        "ヒープダンプやGCログなどの診断データをAIが迅速に分析し、問題特定を早めます。",
+        "AIの解決策提示により、ダウンタイムの削減や性能向上が期待されます。"
+      ],
+      "impact": "Java開発者はAIエージェントを活用したメモリ障害の解析手法を確認できます。",
+      "glossary": [
+        {
+          "term": "JVM",
+          "explanation": "Javaのプログラムを実行するための仮想的なソフトウェア環境。"
+        },
+        {
+          "term": "LangChain4j",
+          "explanation": "Java環境で大規模言語モデルやAIエージェントを扱うための枠組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://inside.java/podcast/76/",
+      "title": "Episode 76 “Java in the Age of AI” [AtA]",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "summary": "ポッドキャストにて、AIワークロードに対応するJavaの機能拡張について議論されました。GPU向けコードの記述やJavaネイティブモデルの実現などの取り組みが紹介されました。将来的な構想として、モデル訓練の性能向上を目指すアイデアも語られています。",
+      "headline": "OpenJDK責任者がAI時代におけるJavaの拡張構想を語る",
+      "points": [
+        "ポッドキャストにて、AIワークロードに対応するJavaの機能拡張について議論されました。",
+        "GPU向けコードの記述やJavaネイティブモデルの実現などの取り組みが紹介されました。",
+        "将来的な構想として、モデル訓練の性能向上を目指すアイデアも語られています。"
+      ],
+      "impact": "Java開発者は公式ポッドキャストでAI対応に向けた開発計画の動向を把握できます。",
+      "glossary": [
+        {
+          "term": "OpenJDK",
+          "explanation": "Javaプラットフォームのオープンソース実装を提供する開発プロジェクト。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "source": "Hacker News",
+      "genre": "backend",
+      "publishedAt": "2026-11-29T01:14:32Z",
+      "summary": "自前ホストのWordPressサイトの53％が、1月1日までに公式サポート外となります。全体の31％はすでに公式修正が停止された旧バージョンで稼働しています。2022年に修正提供が終了したPHP 7.4も依然として14％のサイトで利用されています。",
+      "headline": "WordPressサイトの半数以上がサポート終了のPHPを使用と判明",
+      "points": [
+        "自前ホストのWordPressサイトの53％が、1月1日までに公式サポート外となります。",
+        "全体の31％はすでに公式修正が停止された旧バージョンで稼働しています。",
+        "2022年に修正提供が終了したPHP 7.4も依然として14％のサイトで利用されています。"
+      ],
+      "impact": "WordPressサイトの管理者は、利用中のPHPバージョンを確認し更新を検討する必要があります。",
+      "glossary": [
+        {
+          "term": "EOL",
+          "explanation": "ソフトウェアなどの製品に対する公式なサポートや更新が終了すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://zenn.dev/7kaji/articles/a9e056ced5f0c1",
+      "title": "Apple container で docker compose を動かす（DNS 名と SSH で簡単になった）",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-29T02:45:09.000Z",
+      "summary": "container 1.7.1ではDNS機能とSSH経由の操作に対応し、転送スクリプトが不要になった。公式本体のcompose対応は見送られ、machine内でDocker環境を動かす構成が確実とされる。推奨カーネルへの更新により、Docker必須の設定が揃った環境でそのまま動作する。",
+      "headline": "Apple container上のDocker環境構築がDNSとSSH対応で容易に",
+      "points": [
+        "container 1.7.1ではDNS機能とSSH経由の操作に対応し、転送スクリプトが不要になった。",
+        "公式本体のcompose対応は見送られ、machine内でDocker環境を動かす構成が確実とされる。",
+        "推奨カーネルへの更新により、Docker必須の設定が揃った環境でそのまま動作する。"
+      ],
+      "impact": "Apple container上でdocker composeを使いたい開発者は、最新手順で環境を構築できる。",
+      "glossary": [
+        {
+          "term": "docker compose",
+          "explanation": "複数のコンテナからなるアプリケーションをまとめて定義・管理するツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
+      "title": "HTTPの更なる高速化を支える新しい輻輳制御技術",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-11-29T06:38:57.000Z",
+      "summary": "Rapid Startにより初期通信の遅延を抑え、実環境の約70%の接続で1 RTT以上のTTLB削減を確認した。既存のCUBICアルゴリズムが抱える課題を解決する新たなアプローチとしてCubackが提示された。",
+      "headline": "HTTP高速化に向けた新たな輻輳制御技術Rapid Startなどが発表",
+      "points": [
+        "Rapid Startにより初期通信の遅延を抑え、実環境の約70%の接続で1 RTT以上のTTLB削減を確認した。",
+        "既存のCUBICアルゴリズムが抱える課題を解決する新たなアプローチとしてCubackが提示された。"
+      ],
+      "glossary": [
+        {
+          "term": "輻輳制御",
+          "explanation": "ネットワークの混雑を防ぎ、パケットの損失や遅延を抑えながら通信速度を最適化する仕組み。"
+        },
+        {
+          "term": "TTLB",
+          "explanation": "リクエスト送信からレスポンスの最後のデータを受信し終えるまでの時間。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-11-29T18:51:00.000Z",
+      "summary": "Snowflake HorizonやDatabricks UnityのカタログをAWSの分析エンジンから検索・照会できる。外部カタログのテーブルやメタデータ、リネージ情報を読み取り、スケジュールに応じて自動更新する。Glue Data Catalogが利用可能なすべてのAWSリージョンで提供が開始された。",
+      "headline": "AWS GlueがSnowflakeとDatabricksのカタログ統合に対応",
+      "points": [
+        "Snowflake HorizonやDatabricks UnityのカタログをAWSの分析エンジンから検索・照会できる。",
+        "外部カタログのテーブルやメタデータ、リネージ情報を読み取り、スケジュールに応じて自動更新する。",
+        "Glue Data Catalogが利用可能なすべてのAWSリージョンで提供が開始された。"
+      ],
+      "impact": "外部カタログのデータをAWS上で統合管理したい利用者は、マネジメントコンソール等から設定して利用できる。",
+      "glossary": [
+        {
+          "term": "メタデータ",
+          "explanation": "データそのものではなく、作成者やタグなどデータの属性を説明する付随情報。"
+        },
+        {
+          "term": "リネージ",
+          "explanation": "データがどこから発生し、どのように変換・移動されたかという来歴や依存関係。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://posfie.com/@kalofollow/p/A3KLKTQ",
+      "title": "光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-11-29T03:42:03.000Z",
+      "summary": "5GHz動作時の1周期（0.2ナノ秒）で光が進む距離は約6cmであり、メモリ配置の制約になると話題になった。実際には熱設計や配線内の電気信号の遅延、メモリ自体のレイテンシが現実の限界要因であるとの指摘も上がった。",
+      "headline": "高クロックCPUにおける光速や信号遅延の物理的限界がSNSで話題に",
+      "points": [
+        "5GHz動作時の1周期（0.2ナノ秒）で光が進む距離は約6cmであり、メモリ配置の制約になると話題になった。",
+        "実際には熱設計や配線内の電気信号の遅延、メモリ自体のレイテンシが現実の限界要因であるとの指摘も上がった。"
+      ],
+      "glossary": [
+        {
+          "term": "レイテンシ",
+          "explanation": "データの要求を出してから、実際に処理結果や応答が返ってくるまでに生じる遅延時間。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 113,
+    "shortlisted": 68,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 37782,
+    "outputTokens": 12794
+  },
+  "offline": false
+}

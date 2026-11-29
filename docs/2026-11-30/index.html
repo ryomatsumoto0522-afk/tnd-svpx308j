@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-11-30</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年11月30日(月)</p>
+<p class="meta">更新 2026-11-30 08:09 · 取得ソース 22/23 · 選定 20件（候補 68件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">1</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/" target="_blank" rel="noopener noreferrer">Amazon WorkSpacesでAIエージェント協働機能のプレビュー開始</a></h3>
+<p class="orig">原題: Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-11-29</p>
+<ul class="points"><li>ユーザーのデスクトップ環境でAIエージェントが動作し、業務を直接支援する。</li><li>管理者は役割に応じたBedrockモデルや連携ツール、アクセス権限を一元管理できる。</li><li>米国東部（オハイオ）で提供され、プレビュー期間中は追加料金なしで利用できる。</li></ul><p class="impact"><b>影響</b>WorkSpaces管理者はコンソールから検証可能ですが、標準の利用料金が発生します。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Amazon Bedrock</dt><dd>AWSが提供する、複数の高性能な基盤モデルをAPI経由で利用できるフルマネージドサービス。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener noreferrer">Antigravity CLIでカスタム指定時のGemini消費量が4倍に</a></h3>
+<p class="orig">原題: Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</p>
+<p class="src">出典: <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-11-29</p>
+<ul class="points"><li>Antigravity CLI 1.5.17で、カスタムエージェント実行時のトークン消費枠が1.5.16の4倍になる問題が報告された。</li><li>デフォルトエージェント利用時は消費枠が増加せず、従来のバージョンと同じ挙動を示す。</li><li>1.5.17のリリースノートに記載はなく、週次や5時間ごとのGemini利用枠を急速に消費する。</li></ul><p class="impact"><b>影響</b>当該CLIでカスタムエージェントを使う開発者は、割り当て枠の早期枯渇に注意する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>クォータ</dt><dd>サービスの過剰利用やコスト急増を防ぐために設定される、利用量や回数の上限値。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://zenn.dev/nalt/articles/agent-memory-tax-design" target="_blank" rel="noopener noreferrer">AIエージェントの長期記憶要約が精度を下げる記憶税が判明</a></h3>
+<p class="orig">原題: エージェントの長期記憶は要約するほど素のRAGに負ける。生ログ併用の2層設計</p>
+<p class="src">出典: <a href="https://zenn.dev/nalt/articles/agent-memory-tax-design" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>会話履歴を要約・構造化する長期記憶システムは、細部喪失などにより単純なRAGより精度が落ちる場合がある。</li><li>記憶化による精度低下を軽減するため、整理された記憶と未加工の生ログを並列検索する2層設計が有効とされる。</li><li>実験では、2層検索アプローチにより記憶税による損失が約半分に抑えられることが確認された。</li></ul><p class="impact"><b>影響</b>エージェントの記憶機能を実装するエンジニアは、生ログ検索を併用した2層設計の採用を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>RAG</dt><dd>外部データから関連文書を検索し、プロンプトに補加してモデルに回答を生成させる手法。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/" target="_blank" rel="noopener noreferrer">Amazon WorkSpacesでAIエージェント協働機能のプレビュー開始</a></h3>
+<p class="orig">原題: Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-11-29</p>
+<ul class="points"><li>ユーザーのデスクトップ環境でAIエージェントが動作し、業務を直接支援する。</li><li>管理者は役割に応じたBedrockモデルや連携ツール、アクセス権限を一元管理できる。</li><li>米国東部（オハイオ）で提供され、プレビュー期間中は追加料金なしで利用できる。</li></ul><p class="impact"><b>影響</b>WorkSpaces管理者はコンソールから検証可能ですが、標準の利用料金が発生します。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Amazon Bedrock</dt><dd>AWSが提供する、複数の高性能な基盤モデルをAPI経由で利用できるフルマネージドサービス。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener noreferrer">Antigravity CLIでカスタム指定時のGemini消費量が4倍に</a></h3>
+<p class="orig">原題: Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</p>
+<p class="src">出典: <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-11-29</p>
+<ul class="points"><li>Antigravity CLI 1.5.17で、カスタムエージェント実行時のトークン消費枠が1.5.16の4倍になる問題が報告された。</li><li>デフォルトエージェント利用時は消費枠が増加せず、従来のバージョンと同じ挙動を示す。</li><li>1.5.17のリリースノートに記載はなく、週次や5時間ごとのGemini利用枠を急速に消費する。</li></ul><p class="impact"><b>影響</b>当該CLIでカスタムエージェントを使う開発者は、割り当て枠の早期枯渇に注意する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>クォータ</dt><dd>サービスの過剰利用やコスト急増を防ぐために設定される、利用量や回数の上限値。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/nalt/articles/agent-memory-tax-design" target="_blank" rel="noopener noreferrer">AIエージェントの長期記憶要約が精度を下げる記憶税が判明</a></h3>
+<p class="orig">原題: エージェントの長期記憶は要約するほど素のRAGに負ける。生ログ併用の2層設計</p>
+<p class="src">出典: <a href="https://zenn.dev/nalt/articles/agent-memory-tax-design" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>会話履歴を要約・構造化する長期記憶システムは、細部喪失などにより単純なRAGより精度が落ちる場合がある。</li><li>記憶化による精度低下を軽減するため、整理された記憶と未加工の生ログを並列検索する2層設計が有効とされる。</li><li>実験では、2層検索アプローチにより記憶税による損失が約半分に抑えられることが確認された。</li></ul><p class="impact"><b>影響</b>エージェントの記憶機能を実装するエンジニアは、生ログ検索を併用した2層設計の採用を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>RAG</dt><dd>外部データから関連文書を検索し、プロンプトに補加してモデルに回答を生成させる手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/miyan/articles/claude-code-fintech-guardrails-2026" target="_blank" rel="noopener noreferrer">金融システム開発でのClaude Code運用向け統制指針が提示</a></h3>
+<p class="orig">原題: 金融システムで Claude Code を使うための5つのガードレール — 規制・境界・監査の現実</p>
+<p class="src">出典: <a href="https://zenn.dev/miyan/articles/claude-code-fintech-guardrails-2026" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>金融庁やFISCの最新規制を踏まえ、Claude Codeを開発プロセスに組み込むためのガードレールが整理された。</li><li>適用領域は情報系やチャネル系が中心で、勘定系処理の丸投げや個人情報経路へのMCP接続は禁止とされる。</li><li>設定ファイルのGit管理や委託先管理など、監査と再現性を担保する体制構築が重要とされている。</li></ul><p class="impact"><b>影響</b>金融分野でAI支援開発を導入する担当者は、自社のリスク方針や安全基準に沿った統制設計の確認が求められます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>FISC</dt><dd>金融機関のシステムにおける安全対策基準の策定や調査研究を行う日本の公益財団法人。</dd><dt>PII</dt><dd>氏名や住所、口座番号など、特定の個人を直接的または間接的に識別できる個人情報のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://azukiazusa.dev/blog/mastra-factory-software-factory/" target="_blank" rel="noopener noreferrer">Mastra Factoryによる自律開発環境の検証事例が公開</a></h3>
+<p class="orig">原題: ソフトウェアファクトリーを構築する Mastra Factory を試してみた</p>
+<p class="src">出典: <a href="https://azukiazusa.dev/blog/mastra-factory-software-factory/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-29</p>
+<ul class="points"><li>IssueからPRマージまでをAIが自律進行する仕組みです</li><li>開発対象と分離してセッション管理や状態管理を横断制御します</li><li>2026年11月時点でベータ版として公開されています</li></ul><p class="impact"><b>影響</b>自律的なソフトウェア開発を検証したい開発者が導入を確認できます</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ソフトウェアファクトリー</dt><dd>開発ライフサイクル全体をAIやパイプラインで自動化する考え方</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/skillselion/articles/8330bc925bc65a" target="_blank" rel="noopener noreferrer">agent-browserの要素参照規則と待機仕様が判明</a></h3>
+<p class="orig">原題: agent-browser の ref はいつ無効になるのか: 曖昧なら押さないフォールバックと、sleep を使わない待機の書き方</p>
+<p class="src">出典: <a href="https://zenn.dev/skillselion/articles/8330bc925bc65a" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>refは同一画面内のDOM更新を維持し画面遷移時は失効します</li><li>要素置換時に同名ボタン等の重複があれば誤操作を防ぎ失敗します</li><li>固定秒数の待機を避け要素やURLなど具体的な条件待機を求めます</li></ul><p class="impact"><b>影響</b>agent-browserを使う開発者は固定待機を避けた記述を確認する必要があります</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>アクセシビリティツリー</dt><dd>支援技術向けにDOMを変換した画面の役割や構造を表す情報</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/maura/articles/ccfd2b6cbc1c83" target="_blank" rel="noopener noreferrer">Claude Codeのフックが通知を握りつぶす問題と点検法</a></h3>
+<p class="orig">原題: Claude Code のフックやスクリプトが動いているのに効かない。止まっていなかった8件と、届いたかを見る点検の型</p>
+<p class="src">出典: <a href="https://zenn.dev/maura/articles/ccfd2b6cbc1c83" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-11-29</p>
+<ul class="points"><li>エラーを出さず正常終了しつつ通知が届かない事例が8件ありました</li><li>出力を1行に縮めたり例外を捨てたりする実装が原因でした</li><li>結果の表示や沈黙の有無など4つの観点で見直す点検型が示されました</li></ul><p class="impact"><b>影響</b>Claude Codeのフックを使う人は通知経路が正常か点検する必要があります</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>フック</dt><dd>特定イベントの前後に割り込んで処理を実行する仕組み</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/NovaSolver/items/7665e49d9ca27c25b579" target="_blank" rel="noopener noreferrer">AIの数値解析でメッシュ収束ゲートが22件を不合格に判定</a></h3>
+<p class="orig">原題: GCIがほぼ0%でも不合格にした：AIのメッシュ試験167件のうち22件をメッシュ収束ゲートが落とした</p>
+<p class="src">出典: <a href="https://qiita.com/NovaSolver/items/7665e49d9ca27c25b579" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-11-30</p>
+<ul class="points"><li>メッシュ試験167件のうち22件がゲートで弾かれました</li><li>GCIが低くても要素数の増加比が不足していれば合格になりません</li><li>不合格の多くは特定面に要素サイズを指定し直すことで合格しました</li></ul><p class="impact"><b>影響</b>NovaSolverを使う人は微小面への個別メッシュ指定などを意識する必要があります</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>メッシュ</dt><dd>数値解析のために解析対象の形状を細かく分割した格子網</dd><dt>GCI</dt><dd>格子を細かくした際の計算値の変化から離散化誤差を評価する指標</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/karamage/articles/506ee10c5fdc59" target="_blank" rel="noopener noreferrer">AIへの指示肥大化を防ぎ検証自動化を優先すべき理由が解説される</a></h3>
+<p class="orig">原題: ルールを増やすな、検証を自動化しろ</p>
+<p class="src">出典: <a href="https://zenn.dev/karamage/articles/506ee10c5fdc59" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-29</p>
+<ul class="points"><li>AIへの自然言語指示の追加だけではミスを防ぎきれず破綻した。</li><li>lintや型、テスト、Hookなど機械的な検証の導入が推奨された。</li><li>Claude Code公式もCLAUDE.mdを200行未満にするよう推奨している。</li></ul><p class="impact"><b>影響</b>AIを活用して開発するエンジニアは、指示書を肥大化させず機械的なテストや検証の仕組みを整備する必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>lint</dt><dd>ソースコードを自動解析して文法ミスや潜在的な不具合を指摘するツール。</dd><dt>Hook</dt><dd>プログラムの特定の処理のタイミングに合わせて、別の処理を自動実行する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://tech.every.tv/entry/2026/11/28/090000" target="_blank" rel="noopener noreferrer">エブリーが組織的な開発体制ソフトウェアファクトリー化を推進</a></h3>
+<p class="orig">原題: ソフトウェアファクトリーと信頼 - every Tech Blog</p>
+<p class="src">出典: <a href="https://tech.every.tv/entry/2026/11/28/090000" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>エブリーは開発効率化のためソフトウェアファクトリー化を進める。</li><li>issueからPR作成までをAIが担い人は要件や判断に注力する。</li><li>攻撃対策としてエージェントの実行環境に鍵を置かない原則を掲げた。</li></ul><p class="impact"><b>影響</b>ソフトウェアファクトリーを導入する開発組織は、実行環境を信頼せず鍵管理などのセキュリティ境界を設計する必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>プルリクエスト</dt><dd>コードの変更内容を本体へ統合してもらうために、チームに確認を依頼する機能。</dd><dt>プロンプトインジェクション</dt><dd>悪意ある入力を用いてAIを騙し、開発者が想定していない処理を実行させる攻撃手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">GoogleのGeminiチームが実験的スキル群Demolabを公開</a></h3>
+<p class="orig">原題: GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos</p>
+<p class="src">出典: <a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>GeminiチームがWeb制作や調査用のエージェントスキル群を公開した。</li><li>deep-researchは並列調査を行い90％以上の評価で好まれた。</li><li>Claude CodeやCursorなど主要ツール向けに導入可能である。</li></ul><p class="impact"><b>影響</b>Gemini向けのエージェント機能を拡張したい開発者は、CLIやエディタからdemolabのスキルを導入して利用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>CLI</dt><dd>キーボードによる文字の入力によってコンピュータに命令を与える操作環境。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/boraemon2000/items/f4a56849faca508e8b97" target="_blank" rel="noopener noreferrer">AIとの作業引き継ぎを円滑にする一行メモの残し方が共有される</a></h3>
+<p class="orig">原題: AIとの作業を明日も続けるために、結果が分かる一行を残す</p>
+<p class="src">出典: <a href="https://qiita.com/boraemon2000/items/f4a56849faca508e8b97" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-11-30</p>
+<ul class="points"><li>翌日の作業再開を容易にするため対象と結果を1行で残す方法が紹介された。</li><li>警告の有無や変化した数値、表記の差などを具体的に書くことが推奨された。</li><li>次に開く資料の名前やリンクを1つ添えることで確認の手間が省ける。</li></ul><p class="impact"><b>影響</b>AIと共同で作業を行う人は、作業終了時に結果と次に開く資料のリンクを1行で記録しておくとよい。</p>
+
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://news.web.nhk/newsweb/na/nd-20261126de81901" target="_blank" rel="noopener noreferrer">ヒントン教授がAI進化に伴う5年後の社会像について語る</a></h3>
+<p class="orig">原題: 5年後の世界はどうなる？ 「AIの父」の懸念を追って | NHKニュース</p>
+<p class="src">出典: <a href="https://news.web.nhk/newsweb/na/nd-20261126de81901" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-28</p>
+<ul class="points"><li>「AIの父」と呼ばれるヒントン教授が、5年後の未来に2つの可能性があると指摘しました。</li><li>ほぼ全員の暮らしが良くなる未来と、社会に大きな混乱をもたらす未来の双方が挙げられています。</li></ul>
+
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/2026/11/29/jvm-memory-debugging/" target="_blank" rel="noopener noreferrer">LangChain4jを用いたJVMメモリ診断の効率化手法が紹介される</a></h3>
+<p class="orig">原題: Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action</p>
+<p class="src">出典: <a href="https://inside.java/2026/11/29/jvm-memory-debugging/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-11-29</p>
+<ul class="points"><li>JavaOne 2026にて、AIエージェントによるJVMメモリ障害の調査支援手法が提示されました。</li><li>ヒープダンプやGCログなどの診断データをAIが迅速に分析し、問題特定を早めます。</li><li>AIの解決策提示により、ダウンタイムの削減や性能向上が期待されます。</li></ul><p class="impact"><b>影響</b>Java開発者はAIエージェントを活用したメモリ障害の解析手法を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>JVM</dt><dd>Javaのプログラムを実行するための仮想的なソフトウェア環境。</dd><dt>LangChain4j</dt><dd>Java環境で大規模言語モデルやAIエージェントを扱うための枠組み。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/podcast/76/" target="_blank" rel="noopener noreferrer">OpenJDK責任者がAI時代におけるJavaの拡張構想を語る</a></h3>
+<p class="orig">原題: Episode 76 “Java in the Age of AI” [AtA]</p>
+<p class="src">出典: <a href="https://inside.java/podcast/76/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-11-26</p>
+<ul class="points"><li>ポッドキャストにて、AIワークロードに対応するJavaの機能拡張について議論されました。</li><li>GPU向けコードの記述やJavaネイティブモデルの実現などの取り組みが紹介されました。</li><li>将来的な構想として、モデル訓練の性能向上を目指すアイデアも語られています。</li></ul><p class="impact"><b>影響</b>Java開発者は公式ポッドキャストでAI対応に向けた開発計画の動向を把握できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>OpenJDK</dt><dd>Javaプラットフォームのオープンソース実装を提供する開発プロジェクト。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://adamgreenough.net/blog/wordpress-php-versions/" target="_blank" rel="noopener noreferrer">WordPressサイトの半数以上がサポート終了のPHPを使用と判明</a></h3>
+<p class="orig">原題: Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#39;s EOL by Jan</p>
+<p class="src">出典: <a href="https://adamgreenough.net/blog/wordpress-php-versions/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-11-29</p>
+<ul class="points"><li>自前ホストのWordPressサイトの53％が、1月1日までに公式サポート外となります。</li><li>全体の31％はすでに公式修正が停止された旧バージョンで稼働しています。</li><li>2022年に修正提供が終了したPHP 7.4も依然として14％のサイトで利用されています。</li></ul><p class="impact"><b>影響</b>WordPressサイトの管理者は、利用中のPHPバージョンを確認し更新を検討する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>EOL</dt><dd>ソフトウェアなどの製品に対する公式なサポートや更新が終了すること。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://zenn.dev/7kaji/articles/a9e056ced5f0c1" target="_blank" rel="noopener noreferrer">Apple container上のDocker環境構築がDNSとSSH対応で容易に</a></h3>
+<p class="orig">原題: Apple container で docker compose を動かす（DNS 名と SSH で簡単になった）</p>
+<p class="src">出典: <a href="https://zenn.dev/7kaji/articles/a9e056ced5f0c1" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-29</p>
+<ul class="points"><li>container 1.7.1ではDNS機能とSSH経由の操作に対応し、転送スクリプトが不要になった。</li><li>公式本体のcompose対応は見送られ、machine内でDocker環境を動かす構成が確実とされる。</li><li>推奨カーネルへの更新により、Docker必須の設定が揃った環境でそのまま動作する。</li></ul><p class="impact"><b>影響</b>Apple container上でdocker composeを使いたい開発者は、最新手順で環境を構築できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>docker compose</dt><dd>複数のコンテナからなるアプリケーションをまとめて定義・管理するツール。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu" target="_blank" rel="noopener noreferrer">HTTP高速化に向けた新たな輻輳制御技術Rapid Startなどが発表</a></h3>
+<p class="orig">原題: HTTPの更なる高速化を支える新しい輻輳制御技術</p>
+<p class="src">出典: <a href="https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-29</p>
+<ul class="points"><li>Rapid Startにより初期通信の遅延を抑え、実環境の約70%の接続で1 RTT以上のTTLB削減を確認した。</li><li>既存のCUBICアルゴリズムが抱える課題を解決する新たなアプローチとしてCubackが提示された。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>輻輳制御</dt><dd>ネットワークの混雑を防ぎ、パケットの損失や遅延を抑えながら通信速度を最適化する仕組み。</dd><dt>TTLB</dt><dd>リクエスト送信からレスポンスの最後のデータを受信し終えるまでの時間。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/" target="_blank" rel="noopener noreferrer">AWS GlueがSnowflakeとDatabricksのカタログ統合に対応</a></h3>
+<p class="orig">原題: AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-11-30</p>
+<ul class="points"><li>Snowflake HorizonやDatabricks UnityのカタログをAWSの分析エンジンから検索・照会できる。</li><li>外部カタログのテーブルやメタデータ、リネージ情報を読み取り、スケジュールに応じて自動更新する。</li><li>Glue Data Catalogが利用可能なすべてのAWSリージョンで提供が開始された。</li></ul><p class="impact"><b>影響</b>外部カタログのデータをAWS上で統合管理したい利用者は、マネジメントコンソール等から設定して利用できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>メタデータ</dt><dd>データそのものではなく、作成者やタグなどデータの属性を説明する付随情報。</dd><dt>リネージ</dt><dd>データがどこから発生し、どのように変換・移動されたかという来歴や依存関係。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://posfie.com/@kalofollow/p/A3KLKTQ" target="_blank" rel="noopener noreferrer">高クロックCPUにおける光速や信号遅延の物理的限界がSNSで話題に</a></h3>
+<p class="orig">原題: 光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」</p>
+<p class="src">出典: <a href="https://posfie.com/@kalofollow/p/A3KLKTQ" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-11-29</p>
+<ul class="points"><li>5GHz動作時の1周期（0.2ナノ秒）で光が進む距離は約6cmであり、メモリ配置の制約になると話題になった。</li><li>実際には熱設計や配線内の電気信号の遅延、メモリ自体のレイテンシが現実の限界要因であるとの指摘も上がった。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>レイテンシ</dt><dd>データの要求を出してから、実際に処理結果や応答が返ってくるまでに生じる遅延時間。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-11-29/">← 2026-11-29</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（61）</summary><ul><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
