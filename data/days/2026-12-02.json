@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T14:27:29.163Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "source": "AWS What's New",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "summary": "AWS環境内で信頼性の高いClaudeエージェントを自律的に実行できるフルマネージドサービスです。追加料金は不要で、使用するClaudeモデルやAWSリソースの料金のみで利用できます。IAMによるアクセス制御やCloudTrailなどによる監査と追跡に対応しています。",
+      "headline": "Amazon BedrockでClaude Managed Agentsのプレビュー版が提供開始",
+      "points": [
+        "AWS環境内で信頼性の高いClaudeエージェントを自律的に実行できるフルマネージドサービスです。",
+        "追加料金は不要で、使用するClaudeモデルやAWSリソースの料金のみで利用できます。",
+        "IAMによるアクセス制御やCloudTrailなどによる監査と追跡に対応しています。"
+      ],
+      "impact": "AWS環境でClaudeエージェントを利用する開発者は、Amazon BedrockのコンソールやAnthropic SDKから利用を開始できます。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "指示された目標を達成するために、自ら判断して自律的に思考や行動を行うAIシステムのこと。"
+        },
+        {
+          "term": "フルマネージドサービス",
+          "explanation": "クラウド事業者運用側がサーバーの管理や保守などを自動で行ってくれるサービスのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-02T02:40:52.000Z",
+      "summary": "ソフトウェア開発やAIエージェントによる業務自動化向けの混合エキスパートモデルです。Hugging FaceやAmazon Bedrockなどを通じて商用利用可能な独自のライセンスで提供されます。独自のAI半導体Trainium3で稼働し、高い出力速度と低コストを実現しています。",
+      "headline": "Amazonが商用利用可能な1.1兆パラメータのオープンウェイトモデルErgoを公開",
+      "points": [
+        "ソフトウェア開発やAIエージェントによる業務自動化向けの混合エキスパートモデルです。",
+        "Hugging FaceやAmazon Bedrockなどを通じて商用利用可能な独自のライセンスで提供されます。",
+        "独自のAI半導体Trainium3で稼働し、高い出力速度と低コストを実現しています。"
+      ],
+      "impact": "開発者や企業は、自社のハードウェアやAmazon Bedrockを通じてErgoモデルをダウンロードまたは利用できます。",
+      "glossary": [
+        {
+          "term": "オープンウェイトモデル",
+          "explanation": "AIモデルの重みパラメータが一般に公開されており、利用や改変ができるモデルのこと。"
+        },
+        {
+          "term": "混合エキスパートモデル（MoE）",
+          "explanation": "複数の専門モデルを組み合わせ、入力に応じて最適なモデルだけを稼働させて効率的に処理する方式のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+      "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T23:43:53.000Z",
+      "summary": "数理論理を用いる自動推論でルールの有効性を検証し、エージェントの行動を制御します。エージェントの外部でルール順守を強制するため、エージェント自身がルールを回避できません。自然言語で記述されたルール案から矛盾や抜け穴を自動で検出し、修正案を提示します。",
+      "headline": "AIエージェントのルール違反を自動推論で防ぐAWS Greenlightがプレビュー公開",
+      "points": [
+        "数理論理を用いる自動推論でルールの有効性を検証し、エージェントの行動を制御します。",
+        "エージェントの外部でルール順守を強制するため、エージェント自身がルールを回避できません。",
+        "自然言語で記述されたルール案から矛盾や抜け穴を自動で検出し、修正案を提示します。"
+      ],
+      "impact": "企業はKiroやClaude CodeなどのプラグインとしてGreenlightを利用し、AIエージェントの安全な運用を実現できます。",
+      "glossary": [
+        {
+          "term": "自動推論",
+          "explanation": "数理論理を用いてプログラムやシステムの挙動が仕様通りであることを数学的に証明する技術のこと。"
+        },
+        {
+          "term": "サンドボックス",
+          "explanation": "外部から切り離された安全な仮想環境でプログラムを実行し、システムへの影響を防ぐ仕組みのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/",
+      "title": "AWS と OpenAI がパートナーシップ拡大で企業による AI のセキュリティ確保・構築・スケールを支援",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T22:36:25.000Z",
+      "summary": "Amazon BedrockでのOpenAI最新サイバーモデルGPT-6 Cyberの提供などが開始されます。総額2,500万ドルのAWSクレジットや、脆弱性発見を支援するDaybreakとの統合が行われます。両社のエンジニアによる共同のフォワードデプロイドエンジニアリングサービスが提供されます。",
+      "headline": "AWSとOpenAIがパートナーシップを拡大し企業のAI活用とセキュリティを支援",
+      "points": [
+        "Amazon BedrockでのOpenAI最新サイバーモデルGPT-6 Cyberの提供などが開始されます。",
+        "総額2,500万ドルのAWSクレジットや、脆弱性発見を支援するDaybreakとの統合が行われます。",
+        "両社のエンジニアによる共同のフォワードデプロイドエンジニアリングサービスが提供されます。"
+      ],
+      "impact": "企業はAWSとOpenAIの支援を受けて、セキュリティを確保しながらAIモデルを本番環境へ迅速に移行できます。",
+      "glossary": [
+        {
+          "term": "フォワードデプロイドエンジニアリング",
+          "explanation": "顧客の現場に専門エンジニアが直接赴き、課題解決やシステム導入を密着して支援する体制のこと。"
+        },
+        {
+          "term": "脆弱性",
+          "explanation": "ソフトウェアやシステムにおけるセキュリティ上の欠陥や弱点のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "source": "GitHub Blog（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "summary": "複数の小型AIを並列で実行することで、単体の強力なモデルよりも効率よくバグ発見率を高める仕組みを導入しました。異なるモデルを組み合わせることで、1つのモデルだけでは気づけない弱点や見落としを補うことができます。重複する指摘や誤検知を減らすため、投票機能とエージェントによる集約を使って1つの分かりやすいレビューにまとめています。",
+      "headline": "GitHub Copilotが複数のAIモデルを組み合わせてコードレビュー機能を刷新",
+      "points": [
+        "複数の小型AIを並列で実行することで、単体の強力なモデルよりも効率よくバグ発見率を高める仕組みを導入しました。",
+        "異なるモデルを組み合わせることで、1つのモデルだけでは気づけない弱点や見落としを補うことができます。",
+        "重複する指摘や誤検知を減らすため、投票機能とエージェントによる集約を使って1つの分かりやすいレビューにまとめています。"
+      ],
+      "impact": "開発チームや利用者は、より重要度の高いプルリクエストに対応した新しいMaxティアや刷新されたLiteおよびBalancedティアを利用できます。",
+      "glossary": [
+        {
+          "term": "プルリクエスト",
+          "explanation": "開発したコードの変更を本流のプログラムに統合してもらうよう依頼する仕組みのことです。"
+        },
+        {
+          "term": "誤検知",
+          "explanation": "問題がない正常な状態であるにもかかわらず、誤ってバグやエラーと判定してしまう現象のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-continuum-end-to-end-security-ai-agents/",
+      "title": "AWS Continuum の新機能: AI エージェントとソフトウェアを開発からランタイムまでマシンスピードで保護",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T22:36:02.000Z",
+      "summary": "AWS Continuumは開発からランタイムまでを保護する自律型セキュリティサービスである。悪意あるオープンソースパッケージやMCPサーバーの検出、脅威への対応、AIエージェントの保護を行う3つの機能を提供する。AnthropicのMythosやOpenAIのGPT-6 Cyberなどのフロンティアモデルを活用している。",
+      "headline": "AWSがAIエージェントとソフトウェアを守るAWS Continuumを発表",
+      "points": [
+        "AWS Continuumは開発からランタイムまでを保護する自律型セキュリティサービスである。",
+        "悪意あるオープンソースパッケージやMCPサーバーの検出、脅威への対応、AIエージェントの保護を行う3つの機能を提供する。",
+        "AnthropicのMythosやOpenAIのGPT-6 Cyberなどのフロンティアモデルを活用している。"
+      ],
+      "impact": "企業はソフトウェアサプライチェーンのリスクや稼働中のAIエージェントのセキュリティ脅威から環境を保護する必要がある。",
+      "glossary": [
+        {
+          "term": "AI エージェント",
+          "explanation": "自律的に目標を達成するために判断や行動を行うAIシステムのこと。"
+        },
+        {
+          "term": "MCP サーバー",
+          "explanation": "モデルコンテキストプロトコルを用いてAIと外部データやツールを接続するサーバーのこと。"
+        },
+        {
+          "term": "オープンソースコード",
+          "explanation": "ソースコードが一般に公開され、誰でも自由に使用・改変・再配布できるソフトウェアのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "source": "AWS What's New",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "summary": "AIエージェントの行動を制御するオープンソースのサンドボックスStrands Boxに対応しました。エージェントはマイクロVMで隔離され、ポリシーに基づいてファイルや通信などの実行が制限されます。AgentCore CLIを使うことで、プロジェクトの作成からローカルでのテスト、本番環境へのデプロイが可能です。",
+      "headline": "Amazon Bedrock AgentCore runtimeがStrands Boxをサポート開始",
+      "points": [
+        "AIエージェントの行動を制御するオープンソースのサンドボックスStrands Boxに対応しました。",
+        "エージェントはマイクロVMで隔離され、ポリシーに基づいてファイルや通信などの実行が制限されます。",
+        "AgentCore CLIを使うことで、プロジェクトの作成からローカルでのテスト、本番環境へのデプロイが可能です。"
+      ],
+      "impact": "本番環境でAIエージェントを安全に運用したい開発者は、対応リージョンでの機能確認やドキュメントの参照が必要です。",
+      "glossary": [
+        {
+          "term": "サンドボックス",
+          "explanation": "外部から受け取ったプログラムを安全な環境下で実行し、システムへの影響を隔離する仕組みのことです。"
+        },
+        {
+          "term": "マイクロVM",
+          "explanation": "従来の仮想マシンよりも軽量かつ高速に起動する、セキュリティ隔離に特化した小さな仮想化環境のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+      "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-02T08:48:02.000Z",
+      "summary": "AWSは分析サービスをDuckDBで刷新し、Amazon AthenaをはじめAmazon EMRやAmazon Redshiftへ順次展開する。DuckDBを搭載したAmazon Athenaはクエリを最大2倍高速化し、100 GB以上のクエリでコストを最大50%削減する。DuckDB Scalesにより、1つのクエリを複数のサーバーへ分散して数十テラバイトのデータを数秒で処理できる。",
+      "headline": "AWSが分析サービスへDuckDBを全面的に採用",
+      "points": [
+        "AWSは分析サービスをDuckDBで刷新し、Amazon AthenaをはじめAmazon EMRやAmazon Redshiftへ順次展開する。",
+        "DuckDBを搭載したAmazon Athenaはクエリを最大2倍高速化し、100 GB以上のクエリでコストを最大50%削減する。",
+        "DuckDB Scalesにより、1つのクエリを複数のサーバーへ分散して数十テラバイトのデータを数秒で処理できる。"
+      ],
+      "impact": "Amazon AthenaなどのAWS分析サービスを利用するユーザーやAIエージェントは、より高速かつ低コストでデータをクエリできるようになる。",
+      "glossary": [
+        {
+          "term": "DuckDB",
+          "explanation": "1台のサーバー上で高速に動作するように設計された、オープンソースのデータ分析向けデータベース管理システム。"
+        },
+        {
+          "term": "Amazon Athena",
+          "explanation": "サーバーレスでデータストアに保存されたデータを直接SQLでクエリできる、AWSのインタラクティブな分析サービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "summary": "企業はAI FactoriesやBedrockを通じて自社データセンターでClaudeを実行できる新ハードウェアNitro v7によりプロンプトや出力などのデータがモデル提供者にアクセスされない仕組みを実現したAI Factoriesでは自社製TrainiumチップやNvidiaのGPUなどのインフラを利用できる",
+      "headline": "AWSがAnthropicのClaudeをオンプレミスで提供開始",
+      "points": [
+        "企業はAI FactoriesやBedrockを通じて自社データセンターでClaudeを実行できる",
+        "新ハードウェアNitro v7によりプロンプトや出力などのデータがモデル提供者にアクセスされない仕組みを実現した",
+        "AI Factoriesでは自社製TrainiumチップやNvidiaのGPUなどのインフラを利用できる"
+      ],
+      "impact": "厳格なセキュリティが求められる組織の管理者はオンプレミス環境でのClaude導入を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "オンプレミス",
+          "explanation": "サーバーやソフトウェアなどのシステムを自社の施設内に導入し運用する形態のこと。"
+        },
+        {
+          "term": "AIエージェント",
+          "explanation": "AIが自律的に状況を判断し、人間の指示に基づいて複雑なタスクを遂行する仕組みのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+      "title": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-02T06:21:43.000Z",
+      "summary": "AWSはワードプロセッサのQuick Docs、スプレッドシートのQuick Sheets、プレゼンテーションのQuick Slidesを発表したこれらは企業向けAIエージェントAWS Quickの新機能として提供されるQuick Docsは2026年12月中、Quick SheetsとQuick Slidesは2027年1月にプレビュー版の提供を予定している",
+      "headline": "AWSがAIネイティブなオフィススイート3製品を提供へ",
+      "points": [
+        "AWSはワードプロセッサのQuick Docs、スプレッドシートのQuick Sheets、プレゼンテーションのQuick Slidesを発表した",
+        "これらは企業向けAIエージェントAWS Quickの新機能として提供される",
+        "Quick Docsは2026年12月中、Quick SheetsとQuick Slidesは2027年1月にプレビュー版の提供を予定している"
+      ],
+      "impact": "企業ユーザーはWebブラウザ上でAIエージェントと協力しながらドキュメント作成などの作業を行える。",
+      "glossary": [
+        {
+          "term": "オフィススイート",
+          "explanation": "文書作成や表計算、プレゼンテーションなどの業務用ソフトウェアをひとまとめにした製品群のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
+      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T10:07:15.000Z",
+      "summary": "SpaceXSIはAIコードエディタCursorの名前とブランドをGrok Buildに一本化した新しいAgents Windowの導入により応答性を従来の3倍に高め、Projectsなどの新機能を追加した今後はAI関連製品をGrokブランドにまとめて展開する方針を示している",
+      "headline": "SpaceXがCursorの名称をGrok Buildに変更してブランド統合",
+      "points": [
+        "SpaceXSIはAIコードエディタCursorの名前とブランドをGrok Buildに一本化した",
+        "新しいAgents Windowの導入により応答性を従来の3倍に高め、Projectsなどの新機能を追加した",
+        "今後はAI関連製品をGrokブランドにまとめて展開する方針を示している"
+      ],
+      "impact": "開発者はCursorから名称変更されたGrok Buildを利用し、新機能や刷新されたAgents Windowを確認する必要がある。",
+      "glossary": [
+        {
+          "term": "コードエディタ",
+          "explanation": "プログラミング言語のソースコードを効率的に記述・編集するためのソフトウェアのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T23:25:16.000Z",
+      "summary": "Apple Watchに話しかけてチャットボットのClaudeと会話できる専用アプリが公開された無料プランを含むすべてのプランのユーザーが利用可能となっている利用にはwatchOS 26搭載の時計と、最新版のClaudeを導入したペアリング済みのiPhoneが必要である",
+      "headline": "AnthropicがApple Watch向けのClaudeアプリをリリース",
+      "points": [
+        "Apple Watchに話しかけてチャットボットのClaudeと会話できる専用アプリが公開された",
+        "無料プランを含むすべてのプランのユーザーが利用可能となっている",
+        "利用にはwatchOS 26搭載の時計と、最新版のClaudeを導入したペアリング済みのiPhoneが必要である"
+      ],
+      "impact": "Apple Watchのユーザーは、対応するwatchOSとiPhoneを用意することで手元から音声でClaudeを利用できる。",
+      "glossary": [
+        {
+          "term": "Claude",
+          "explanation": "Anthropic社が開発・提供する、高度な自然言語処理能力を持つAIチャットボット。"
+        },
+        {
+          "term": "watchOS",
+          "explanation": "Apple Watchなどのスマートウォッチ向けにAppleが開発しているオペレーティングシステム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+      "title": "From ChatMemory to the Session API in Spring AI 2.1",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Spring AI 2.1ではChatMemory APIなどが非推奨となり、Spring AI 3.0.0で削除される予定である後継となるSession APIは、会話を追記型のイベントログとして記録してモデルのコンテキストを構築する移行には依存関係の変更やセッションリポジトリのスターター導入、アドバイザーの置き換えが必要となる",
+      "headline": "Spring AI 2.1でSession APIが導入され旧APIが非推奨に",
+      "points": [
+        "Spring AI 2.1ではChatMemory APIなどが非推奨となり、Spring AI 3.0.0で削除される予定である",
+        "後継となるSession APIは、会話を追記型のイベントログとして記録してモデルのコンテキストを構築する",
+        "移行には依存関係の変更やセッションリポジトリのスターター導入、アドバイザーの置き換えが必要となる"
+      ],
+      "impact": "Spring AIを利用する開発者は、将来のバージョン削除に向けてChatMemory APIからSession APIへの移行を行う必要がある。",
+      "glossary": [
+        {
+          "term": "API",
+          "explanation": "ソフトウェアやプログラム同士が機能を連携させるための仕組みや窓口のこと。"
+        },
+        {
+          "term": "リポジトリ",
+          "explanation": "ソフトウェアのソースコードや関連データを一元的に保管・管理する場所のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://inside.java/2026/11/30/quality-heads-up/",
+      "title": "JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "これまでのjlinkでは--strip-debugを指定しても外部ネイティブデバッグファイルが生成イメージにコピーされていたJDK 28以降ではstrip-debugプラグインによって外部デバッグシンボルファイルが自動的に除外される除外されるファイルにはLinuxやAIXの.debuginfo/.diz、macOSの.dSYM/.diz、Windowsの.pdb/.map/.dizが含まれる",
+      "headline": "JDK 28のjlinkで外部デバッグシンボルファイルが除外対象に",
+      "points": [
+        "これまでのjlinkでは--strip-debugを指定しても外部ネイティブデバッグファイルが生成イメージにコピーされていた",
+        "JDK 28以降ではstrip-debugプラグインによって外部デバッグシンボルファイルが自動的に除外される",
+        "除外されるファイルにはLinuxやAIXの.debuginfo/.diz、macOSの.dSYM/.diz、Windowsの.pdb/.map/.dizが含まれる"
+      ],
+      "impact": "JDK 28で外部デバッグファイルを保持したいユーザーは、新しいオプションへの置き換えを行う必要がある。",
+      "glossary": [
+        {
+          "term": "JDK",
+          "explanation": "Javaのプログラムを開発・実行するために必要なツールやライブラリをまとめた開発キット。"
+        },
+        {
+          "term": "プラグイン",
+          "explanation": "ソフトウェアに後から機能を追加するための拡張プログラムのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://astral.sh/blog/ty-1.0",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "source": "Hacker News",
+      "genre": "backend",
+      "publishedAt": "2026-12-01T16:55:20Z",
+      "summary": "Astral社は高速なPython型チェッカーおよび言語サーバーのバージョン1.0をリリースしたインクリメンタルな設計を採用し、他ツールと比較して圧倒的な処理速度とメモリ効率を実現している高度な推論機能を備え、Pythonの型システムと適合性の向上に貢献する",
+      "headline": "Rust製の高速なPython型チェッカー兼言語サーバーty 1.0が登場",
+      "points": [
+        "Astral社は高速なPython型チェッカーおよび言語サーバーのバージョン1.0をリリースした",
+        "インクリメンタルな設計を採用し、他ツールと比較して圧倒的な処理速度とメモリ効率を実現している",
+        "高度な推論機能を備え、Pythonの型システムと適合性の向上に貢献する"
+      ],
+      "impact": "Python開発者はuvやVS Code拡張機能を通じて、プロダクション環境でtyを利用することができる。",
+      "glossary": [
+        {
+          "term": "型チェッカー",
+          "explanation": "プログラムのソースコードにあるデータの型エラーを静的に検査・検出するツール。"
+        },
+        {
+          "term": "言語サーバー",
+          "explanation": "コード補完やエラー検出などのIDE機能をエディタに提供するバックエンドプログラム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 24,
+      "url": "https://zenn.dev/hiromoo/articles/terraform-state-transitions",
+      "title": "Terraform入門 ─ 3つの状態からplanを理解する",
+      "source": "Zenn（AI）",
+      "genre": "infra",
+      "publishedAt": "2026-12-02T14:21:39.000Z",
+      "summary": "Infrastructure as Code（IaC）ツールであるTerraformの基本的な概念と流れを解説している。hashicorp/localプロバイダーを用いたローカルファイル管理の具体的な設定例を示している。HCL形式の構成ファイルや変数の渡し方、Stateファイルを通じた管理の重要性に触れている。",
+      "headline": "Terraformの仕組みや変数定義、Stateの役割を解説する",
+      "points": [
+        "Infrastructure as Code（IaC）ツールであるTerraformの基本的な概念と流れを解説している。",
+        "hashicorp/localプロバイダーを用いたローカルファイル管理の具体的な設定例を示している。",
+        "HCL形式の構成ファイルや変数の渡し方、Stateファイルを通じた管理の重要性に触れている。"
+      ],
+      "impact": "インフラをコードで管理する開発者は、構成ファイルや変数の分離方法、Stateの取り扱いに注意する必要がある。",
+      "glossary": [
+        {
+          "term": "Terraform",
+          "explanation": "コードを使ってインフラストラクチャを構築・管理するためのInfrastructure as Codeツール。"
+        },
+        {
+          "term": "IaC",
+          "explanation": "インフラの構築や設定をコードによって自動化し、管理する手法のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 26,
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "source": "Google DeepMind",
+      "genre": "tech",
+      "publishedAt": "2026-12-01T17:01:46.000Z",
+      "summary": "Google DeepMindが、人間の細胞の反応を予測するオープンな基盤モデルCellGemmaを発表した。Gemma 4 E4Bアーキテクチャをベースにし、単体のワークステーションGPUで大規模な仮想スクリーニングを実行できる。2万近い全遺伝子を固有のトークンとして扱い、5億6,400万以上の細胞状態から学習している。",
+      "headline": "細胞の反応を予測してがん研究を加速するCellGemmaの公開",
+      "points": [
+        "Google DeepMindが、人間の細胞の反応を予測するオープンな基盤モデルCellGemmaを発表した。",
+        "Gemma 4 E4Bアーキテクチャをベースにし、単体のワークステーションGPUで大規模な仮想スクリーニングを実行できる。",
+        "2万近い全遺伝子を固有のトークンとして扱い、5億6,400万以上の細胞状態から学習している。"
+      ],
+      "impact": "研究者はCellGemmaを使用して、新しい治療薬や遺伝子ターゲットの仮想スクリーニングを効率的に行うことができる。",
+      "glossary": [
+        {
+          "term": "基盤モデル",
+          "explanation": "多様なタスクに適用できるよう、大量のデータを用いて事前学習された大規模なAIモデルのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 27,
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "title": "Building the next cognitive network",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "summary": "エージェントAIや量子コンピューティングなど、確率的ワークロードに合わせてネットワークが進化している。マルチエージェントシステム（MAS）では、エージェント間の認知的な失敗により誤った結論に至る課題がある。Outshiftが開発したSCOPEは、OpenTelemetryの収集データを読み取り、エージェントの協調を検証する。",
+      "headline": "確率的ワークロードに対応する次世代の認知的ネットワーク",
+      "points": [
+        "エージェントAIや量子コンピューティングなど、確率的ワークロードに合わせてネットワークが進化している。",
+        "マルチエージェントシステム（MAS）では、エージェント間の認知的な失敗により誤った結論に至る課題がある。",
+        "Outshiftが開発したSCOPEは、OpenTelemetryの収集データを読み取り、エージェントの協調を検証する。"
+      ],
+      "impact": "複雑なタスクを扱うマルチエージェントシステムを運用する組織は、認知的な失敗や同期エラーへの対策を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "マルチエージェントシステム",
+          "explanation": "複数の自律的なAIエージェントが協調して複雑な問題やタスクを解決するシステム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 28,
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "title": "Cryptopocalypse",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-01T15:37:49Z",
+      "summary": "量子コンピュータによるRSA暗号解読の噂がSNSやメディアを通じて拡散した。ピーター・ショーが示した量子アルゴリズムから32年経つが、実用的な量子コンピュータはまだ存在しない。Anthropicが発表した実際の成果は、特定のポスト量子暗号方式に対する理論的なアルゴリズムの結果であった。",
+      "headline": "暗号解読の噂と実際の量子コンピュータ研究をめぐる議論",
+      "points": [
+        "量子コンピュータによるRSA暗号解読の噂がSNSやメディアを通じて拡散した。",
+        "ピーター・ショーが示した量子アルゴリズムから32年経つが、実用的な量子コンピュータはまだ存在しない。",
+        "Anthropicが発表した実際の成果は、特定のポスト量子暗号方式に対する理論的なアルゴリズムの結果であった。"
+      ],
+      "impact": "技術ニュースやSNS上の情報を確認する読者は、過度なセンセーショナリズムや根拠のない噂に惑わされないよう注意する必要がある。",
+      "glossary": [
+        {
+          "term": "量子コンピュータ",
+          "explanation": "量子力学の原理を利用して、従来のコンピュータでは困難な複雑な計算を高速で行う計算機。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 29,
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-01T20:39:45Z",
+      "summary": "約2万人のBorderlands 3プレイヤーのデータとAIを使い、炎症性疾患に関連する2つの細菌シグナルを特定した腸内細菌であるAlistipesとPseudoruminococcusのレベルと疾患との関連が見つかったゲーム内のパズルを解くことで、腸内微生物の遺伝子配列の比較が改善され、大規模な研究が可能になった",
+      "headline": "ゲームのプレイデータとAIを活用して腸内細菌と炎症性疾患の関連を発見",
+      "points": [
+        "約2万人のBorderlands 3プレイヤーのデータとAIを使い、炎症性疾患に関連する2つの細菌シグナルを特定した",
+        "腸内細菌であるAlistipesとPseudoruminococcusのレベルと疾患との関連が見つかった",
+        "ゲーム内のパズルを解くことで、腸内微生物の遺伝子配列の比較が改善され、大規模な研究が可能になった"
+      ],
+      "impact": "研究者は、今回の発見をもとにマウスや人間での追加実験を行い、メカニズムの確認や新しい治療戦略の開発を進める必要がある",
+      "glossary": [
+        {
+          "term": "マイクロバイオーム",
+          "explanation": "ヒトの体内などに共生する微生物の生態系や、その遺伝情報全体のことを指す"
+        },
+        {
+          "term": "市民科学",
+          "explanation": "一般の市民が科学的な研究やデータ収集に協力し、科学の発展に寄与する取り組みのこと"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 184,
+    "shortlisted": 80,
+    "bodyFailures": 0,
+    "summaryFailures": 1
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 29199,
+    "outputTokens": 5685
+  },
+  "offline": false
+}

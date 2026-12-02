@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-02</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月2日(水)</p>
+<p class="meta">更新 2026-12-02 23:27 · 取得ソース 23/23 · 選定 20件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">12</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">4</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/" target="_blank" rel="noopener noreferrer">Amazon BedrockでClaude Managed Agentsのプレビュー版が提供開始</a></h3>
+<p class="orig">原題: Claude Managed Agents for Amazon Bedrock is now available in preview</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-02</p>
+<ul class="points"><li>AWS環境内で信頼性の高いClaudeエージェントを自律的に実行できるフルマネージドサービスです。</li><li>追加料金は不要で、使用するClaudeモデルやAWSリソースの料金のみで利用できます。</li><li>IAMによるアクセス制御やCloudTrailなどによる監査と追跡に対応しています。</li></ul><p class="impact"><b>影響</b>AWS環境でClaudeエージェントを利用する開発者は、Amazon BedrockのコンソールやAnthropic SDKから利用を開始できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>指示された目標を達成するために、自ら判断して自律的に思考や行動を行うAIシステムのこと。</dd><dt>フルマネージドサービス</dt><dd>クラウド事業者運用側がサーバーの管理や保守などを自動で行ってくれるサービスのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.itmedia.co.jp/news/article/2612/02/2000003627/" target="_blank" rel="noopener noreferrer">Amazonが商用利用可能な1.1兆パラメータのオープンウェイトモデルErgoを公開</a></h3>
+<p class="orig">原題: Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003627/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-02</p>
+<ul class="points"><li>ソフトウェア開発やAIエージェントによる業務自動化向けの混合エキスパートモデルです。</li><li>Hugging FaceやAmazon Bedrockなどを通じて商用利用可能な独自のライセンスで提供されます。</li><li>独自のAI半導体Trainium3で稼働し、高い出力速度と低コストを実現しています。</li></ul><p class="impact"><b>影響</b>開発者や企業は、自社のハードウェアやAmazon Bedrockを通じてErgoモデルをダウンロードまたは利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>オープンウェイトモデル</dt><dd>AIモデルの重みパラメータが一般に公開されており、利用や改変ができるモデルのこと。</dd><dt>混合エキスパートモデル（MoE）</dt><dd>複数の専門モデルを組み合わせ、入力に応じて最適なモデルだけを稼働させて効率的に処理する方式のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://www.itmedia.co.jp/news/article/2612/02/2000003614/" target="_blank" rel="noopener noreferrer">AIエージェントのルール違反を自動推論で防ぐAWS Greenlightがプレビュー公開</a></h3>
+<p class="orig">原題: AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003614/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-02</p>
+<ul class="points"><li>数理論理を用いる自動推論でルールの有効性を検証し、エージェントの行動を制御します。</li><li>エージェントの外部でルール順守を強制するため、エージェント自身がルールを回避できません。</li><li>自然言語で記述されたルール案から矛盾や抜け穴を自動で検出し、修正案を提示します。</li></ul><p class="impact"><b>影響</b>企業はKiroやClaude CodeなどのプラグインとしてGreenlightを利用し、AIエージェントの安全な運用を実現できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>自動推論</dt><dd>数理論理を用いてプログラムやシステムの挙動が仕様通りであることを数学的に証明する技術のこと。</dd><dt>サンドボックス</dt><dd>外部から切り離された安全な仮想環境でプログラムを実行し、システムへの影響を防ぐ仕組みのこと。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/" target="_blank" rel="noopener noreferrer">Amazon BedrockでClaude Managed Agentsのプレビュー版が提供開始</a></h3>
+<p class="orig">原題: Claude Managed Agents for Amazon Bedrock is now available in preview</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-02</p>
+<ul class="points"><li>AWS環境内で信頼性の高いClaudeエージェントを自律的に実行できるフルマネージドサービスです。</li><li>追加料金は不要で、使用するClaudeモデルやAWSリソースの料金のみで利用できます。</li><li>IAMによるアクセス制御やCloudTrailなどによる監査と追跡に対応しています。</li></ul><p class="impact"><b>影響</b>AWS環境でClaudeエージェントを利用する開発者は、Amazon BedrockのコンソールやAnthropic SDKから利用を開始できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>指示された目標を達成するために、自ら判断して自律的に思考や行動を行うAIシステムのこと。</dd><dt>フルマネージドサービス</dt><dd>クラウド事業者運用側がサーバーの管理や保守などを自動で行ってくれるサービスのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/02/2000003627/" target="_blank" rel="noopener noreferrer">Amazonが商用利用可能な1.1兆パラメータのオープンウェイトモデルErgoを公開</a></h3>
+<p class="orig">原題: Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003627/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-02</p>
+<ul class="points"><li>ソフトウェア開発やAIエージェントによる業務自動化向けの混合エキスパートモデルです。</li><li>Hugging FaceやAmazon Bedrockなどを通じて商用利用可能な独自のライセンスで提供されます。</li><li>独自のAI半導体Trainium3で稼働し、高い出力速度と低コストを実現しています。</li></ul><p class="impact"><b>影響</b>開発者や企業は、自社のハードウェアやAmazon Bedrockを通じてErgoモデルをダウンロードまたは利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>オープンウェイトモデル</dt><dd>AIモデルの重みパラメータが一般に公開されており、利用や改変ができるモデルのこと。</dd><dt>混合エキスパートモデル（MoE）</dt><dd>複数の専門モデルを組み合わせ、入力に応じて最適なモデルだけを稼働させて効率的に処理する方式のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/02/2000003614/" target="_blank" rel="noopener noreferrer">AIエージェントのルール違反を自動推論で防ぐAWS Greenlightがプレビュー公開</a></h3>
+<p class="orig">原題: AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003614/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-02</p>
+<ul class="points"><li>数理論理を用いる自動推論でルールの有効性を検証し、エージェントの行動を制御します。</li><li>エージェントの外部でルール順守を強制するため、エージェント自身がルールを回避できません。</li><li>自然言語で記述されたルール案から矛盾や抜け穴を自動で検出し、修正案を提示します。</li></ul><p class="impact"><b>影響</b>企業はKiroやClaude CodeなどのプラグインとしてGreenlightを利用し、AIエージェントの安全な運用を実現できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>自動推論</dt><dd>数理論理を用いてプログラムやシステムの挙動が仕様通りであることを数学的に証明する技術のこと。</dd><dt>サンドボックス</dt><dd>外部から切り離された安全な仮想環境でプログラムを実行し、システムへの影響を防ぐ仕組みのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/" target="_blank" rel="noopener noreferrer">AWSとOpenAIがパートナーシップを拡大し企業のAI活用とセキュリティを支援</a></h3>
+<p class="orig">原題: AWS と OpenAI がパートナーシップ拡大で企業による AI のセキュリティ確保・構築・スケールを支援</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-02</p>
+<ul class="points"><li>Amazon BedrockでのOpenAI最新サイバーモデルGPT-6 Cyberの提供などが開始されます。</li><li>総額2,500万ドルのAWSクレジットや、脆弱性発見を支援するDaybreakとの統合が行われます。</li><li>両社のエンジニアによる共同のフォワードデプロイドエンジニアリングサービスが提供されます。</li></ul><p class="impact"><b>影響</b>企業はAWSとOpenAIの支援を受けて、セキュリティを確保しながらAIモデルを本番環境へ迅速に移行できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>フォワードデプロイドエンジニアリング</dt><dd>顧客の現場に専門エンジニアが直接赴き、課題解決やシステム導入を密着して支援する体制のこと。</dd><dt>脆弱性</dt><dd>ソフトウェアやシステムにおけるセキュリティ上の欠陥や弱点のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener noreferrer">GitHub Copilotが複数のAIモデルを組み合わせてコードレビュー機能を刷新</a></h3>
+<p class="orig">原題: More agents, fewer blind spots: Inside GitHub Copilot code review</p>
+<p class="src">出典: <a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-01</p>
+<ul class="points"><li>複数の小型AIを並列で実行することで、単体の強力なモデルよりも効率よくバグ発見率を高める仕組みを導入しました。</li><li>異なるモデルを組み合わせることで、1つのモデルだけでは気づけない弱点や見落としを補うことができます。</li><li>重複する指摘や誤検知を減らすため、投票機能とエージェントによる集約を使って1つの分かりやすいレビューにまとめています。</li></ul><p class="impact"><b>影響</b>開発チームや利用者は、より重要度の高いプルリクエストに対応した新しいMaxティアや刷新されたLiteおよびBalancedティアを利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>プルリクエスト</dt><dd>開発したコードの変更を本流のプログラムに統合してもらうよう依頼する仕組みのことです。</dd><dt>誤検知</dt><dd>問題がない正常な状態であるにもかかわらず、誤ってバグやエラーと判定してしまう現象のことです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/aws-continuum-end-to-end-security-ai-agents/" target="_blank" rel="noopener noreferrer">AWSがAIエージェントとソフトウェアを守るAWS Continuumを発表</a></h3>
+<p class="orig">原題: AWS Continuum の新機能: AI エージェントとソフトウェアを開発からランタイムまでマシンスピードで保護</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/aws-continuum-end-to-end-security-ai-agents/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-02</p>
+<ul class="points"><li>AWS Continuumは開発からランタイムまでを保護する自律型セキュリティサービスである。</li><li>悪意あるオープンソースパッケージやMCPサーバーの検出、脅威への対応、AIエージェントの保護を行う3つの機能を提供する。</li><li>AnthropicのMythosやOpenAIのGPT-6 Cyberなどのフロンティアモデルを活用している。</li></ul><p class="impact"><b>影響</b>企業はソフトウェアサプライチェーンのリスクや稼働中のAIエージェントのセキュリティ脅威から環境を保護する必要がある。</p>
+<details class="gloss"><summary>用語メモ（3）</summary><dl><dt>AI エージェント</dt><dd>自律的に目標を達成するために判断や行動を行うAIシステムのこと。</dd><dt>MCP サーバー</dt><dd>モデルコンテキストプロトコルを用いてAIと外部データやツールを接続するサーバーのこと。</dd><dt>オープンソースコード</dt><dd>ソースコードが一般に公開され、誰でも自由に使用・改変・再配布できるソフトウェアのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/" target="_blank" rel="noopener noreferrer">Amazon Bedrock AgentCore runtimeがStrands Boxをサポート開始</a></h3>
+<p class="orig">原題: Amazon Bedrock AgentCore runtime now supports Strands Box</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-02</p>
+<ul class="points"><li>AIエージェントの行動を制御するオープンソースのサンドボックスStrands Boxに対応しました。</li><li>エージェントはマイクロVMで隔離され、ポリシーに基づいてファイルや通信などの実行が制限されます。</li><li>AgentCore CLIを使うことで、プロジェクトの作成からローカルでのテスト、本番環境へのデプロイが可能です。</li></ul><p class="impact"><b>影響</b>本番環境でAIエージェントを安全に運用したい開発者は、対応リージョンでの機能確認やドキュメントの参照が必要です。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>サンドボックス</dt><dd>外部から受け取ったプログラムを安全な環境下で実行し、システムへの影響を隔離する仕組みのことです。</dd><dt>マイクロVM</dt><dd>従来の仮想マシンよりも軽量かつ高速に起動する、セキュリティ隔離に特化した小さな仮想化環境のことです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/" target="_blank" rel="noopener noreferrer">AWSが分析サービスへDuckDBを全面的に採用</a></h3>
+<p class="orig">原題: AWS はエージェント時代の分析に向けて DuckDB を全面採用</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-02</p>
+<ul class="points"><li>AWSは分析サービスをDuckDBで刷新し、Amazon AthenaをはじめAmazon EMRやAmazon Redshiftへ順次展開する。</li><li>DuckDBを搭載したAmazon Athenaはクエリを最大2倍高速化し、100 GB以上のクエリでコストを最大50%削減する。</li><li>DuckDB Scalesにより、1つのクエリを複数のサーバーへ分散して数十テラバイトのデータを数秒で処理できる。</li></ul><p class="impact"><b>影響</b>Amazon AthenaなどのAWS分析サービスを利用するユーザーやAIエージェントは、より高速かつ低コストでデータをクエリできるようになる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>DuckDB</dt><dd>1台のサーバー上で高速に動作するように設計された、オープンソースのデータ分析向けデータベース管理システム。</dd><dt>Amazon Athena</dt><dd>サーバーレスでデータストアに保存されたデータを直接SQLでクエリできる、AWSのインタラクティブな分析サービス。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener noreferrer">AWSがAnthropicのClaudeをオンプレミスで提供開始</a></h3>
+<p class="orig">原題: AWS is making Anthropic Claude available on-premises for the first time</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-02</p>
+<ul class="points"><li>企業はAI FactoriesやBedrockを通じて自社データセンターでClaudeを実行できる</li><li>新ハードウェアNitro v7によりプロンプトや出力などのデータがモデル提供者にアクセスされない仕組みを実現した</li><li>AI Factoriesでは自社製TrainiumチップやNvidiaのGPUなどのインフラを利用できる</li></ul><p class="impact"><b>影響</b>厳格なセキュリティが求められる組織の管理者はオンプレミス環境でのClaude導入を確認する必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>オンプレミス</dt><dd>サーバーやソフトウェアなどのシステムを自社の施設内に導入し運用する形態のこと。</dd><dt>AIエージェント</dt><dd>AIが自律的に状況を判断し、人間の指示に基づいて複雑なタスクを遂行する仕組みのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/02/2000003640/" target="_blank" rel="noopener noreferrer">AWSがAIネイティブなオフィススイート3製品を提供へ</a></h3>
+<p class="orig">原題: AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003640/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-02</p>
+<ul class="points"><li>AWSはワードプロセッサのQuick Docs、スプレッドシートのQuick Sheets、プレゼンテーションのQuick Slidesを発表した</li><li>これらは企業向けAIエージェントAWS Quickの新機能として提供される</li><li>Quick Docsは2026年12月中、Quick SheetsとQuick Slidesは2027年1月にプレビュー版の提供を予定している</li></ul><p class="impact"><b>影響</b>企業ユーザーはWebブラウザ上でAIエージェントと協力しながらドキュメント作成などの作業を行える。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>オフィススイート</dt><dd>文書作成や表計算、プレゼンテーションなどの業務用ソフトウェアをひとまとめにした製品群のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003606/" target="_blank" rel="noopener noreferrer">SpaceXがCursorの名称をGrok Buildに変更してブランド統合</a></h3>
+<p class="orig">原題: さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/01/2000003606/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-01</p>
+<ul class="points"><li>SpaceXSIはAIコードエディタCursorの名前とブランドをGrok Buildに一本化した</li><li>新しいAgents Windowの導入により応答性を従来の3倍に高め、Projectsなどの新機能を追加した</li><li>今後はAI関連製品をGrokブランドにまとめて展開する方針を示している</li></ul><p class="impact"><b>影響</b>開発者はCursorから名称変更されたGrok Buildを利用し、新機能や刷新されたAgents Windowを確認する必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>コードエディタ</dt><dd>プログラミング言語のソースコードを効率的に記述・編集するためのソフトウェアのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" target="_blank" rel="noopener noreferrer">AnthropicがApple Watch向けのClaudeアプリをリリース</a></h3>
+<p class="orig">原題: You can now use Claude by talking to your Apple Watch</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-02</p>
+<ul class="points"><li>Apple Watchに話しかけてチャットボットのClaudeと会話できる専用アプリが公開された</li><li>無料プランを含むすべてのプランのユーザーが利用可能となっている</li><li>利用にはwatchOS 26搭載の時計と、最新版のClaudeを導入したペアリング済みのiPhoneが必要である</li></ul><p class="impact"><b>影響</b>Apple Watchのユーザーは、対応するwatchOSとiPhoneを用意することで手元から音声でClaudeを利用できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Claude</dt><dd>Anthropic社が開発・提供する、高度な自然言語処理能力を持つAIチャットボット。</dd><dt>watchOS</dt><dd>Apple Watchなどのスマートウォッチ向けにAppleが開発しているオペレーティングシステム。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api" target="_blank" rel="noopener noreferrer">Spring AI 2.1でSession APIが導入され旧APIが非推奨に</a></h3>
+<p class="orig">原題: From ChatMemory to the Session API in Spring AI 2.1</p>
+<p class="src">出典: <a href="https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api" target="_blank" rel="noopener noreferrer">Spring Blog</a> · 2026-11-30</p>
+<ul class="points"><li>Spring AI 2.1ではChatMemory APIなどが非推奨となり、Spring AI 3.0.0で削除される予定である</li><li>後継となるSession APIは、会話を追記型のイベントログとして記録してモデルのコンテキストを構築する</li><li>移行には依存関係の変更やセッションリポジトリのスターター導入、アドバイザーの置き換えが必要となる</li></ul><p class="impact"><b>影響</b>Spring AIを利用する開発者は、将来のバージョン削除に向けてChatMemory APIからSession APIへの移行を行う必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>API</dt><dd>ソフトウェアやプログラム同士が機能を連携させるための仕組みや窓口のこと。</dd><dt>リポジトリ</dt><dd>ソフトウェアのソースコードや関連データを一元的に保管・管理する場所のこと。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/2026/11/30/quality-heads-up/" target="_blank" rel="noopener noreferrer">JDK 28のjlinkで外部デバッグシンボルファイルが除外対象に</a></h3>
+<p class="orig">原題: JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up</p>
+<p class="src">出典: <a href="https://inside.java/2026/11/30/quality-heads-up/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-11-30</p>
+<ul class="points"><li>これまでのjlinkでは--strip-debugを指定しても外部ネイティブデバッグファイルが生成イメージにコピーされていた</li><li>JDK 28以降ではstrip-debugプラグインによって外部デバッグシンボルファイルが自動的に除外される</li><li>除外されるファイルにはLinuxやAIXの.debuginfo/.diz、macOSの.dSYM/.diz、Windowsの.pdb/.map/.dizが含まれる</li></ul><p class="impact"><b>影響</b>JDK 28で外部デバッグファイルを保持したいユーザーは、新しいオプションへの置き換えを行う必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>JDK</dt><dd>Javaのプログラムを開発・実行するために必要なツールやライブラリをまとめた開発キット。</dd><dt>プラグイン</dt><dd>ソフトウェアに後から機能を追加するための拡張プログラムのこと。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener noreferrer">Rust製の高速なPython型チェッカー兼言語サーバーty 1.0が登場</a></h3>
+<p class="orig">原題: Ty 1.0: Fast Python type checker and language server</p>
+<p class="src">出典: <a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-02</p>
+<ul class="points"><li>Astral社は高速なPython型チェッカーおよび言語サーバーのバージョン1.0をリリースした</li><li>インクリメンタルな設計を採用し、他ツールと比較して圧倒的な処理速度とメモリ効率を実現している</li><li>高度な推論機能を備え、Pythonの型システムと適合性の向上に貢献する</li></ul><p class="impact"><b>影響</b>Python開発者はuvやVS Code拡張機能を通じて、プロダクション環境でtyを利用することができる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>型チェッカー</dt><dd>プログラムのソースコードにあるデータの型エラーを静的に検査・検出するツール。</dd><dt>言語サーバー</dt><dd>コード補完やエラー検出などのIDE機能をエディタに提供するバックエンドプログラム。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://zenn.dev/hiromoo/articles/terraform-state-transitions" target="_blank" rel="noopener noreferrer">Terraformの仕組みや変数定義、Stateの役割を解説する</a></h3>
+<p class="orig">原題: Terraform入門 ─ 3つの状態からplanを理解する</p>
+<p class="src">出典: <a href="https://zenn.dev/hiromoo/articles/terraform-state-transitions" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-02</p>
+<ul class="points"><li>Infrastructure as Code（IaC）ツールであるTerraformの基本的な概念と流れを解説している。</li><li>hashicorp/localプロバイダーを用いたローカルファイル管理の具体的な設定例を示している。</li><li>HCL形式の構成ファイルや変数の渡し方、Stateファイルを通じた管理の重要性に触れている。</li></ul><p class="impact"><b>影響</b>インフラをコードで管理する開発者は、構成ファイルや変数の分離方法、Stateの取り扱いに注意する必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Terraform</dt><dd>コードを使ってインフラストラクチャを構築・管理するためのInfrastructure as Codeツール。</dd><dt>IaC</dt><dd>インフラの構築や設定をコードによって自動化し、管理する手法のこと。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" target="_blank" rel="noopener noreferrer">細胞の反応を予測してがん研究を加速するCellGemmaの公開</a></h3>
+<p class="orig">原題: CellGemma: Predicting cell responses to help accelerate cancer research</p>
+<p class="src">出典: <a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> · 2026-12-02</p>
+<ul class="points"><li>Google DeepMindが、人間の細胞の反応を予測するオープンな基盤モデルCellGemmaを発表した。</li><li>Gemma 4 E4Bアーキテクチャをベースにし、単体のワークステーションGPUで大規模な仮想スクリーニングを実行できる。</li><li>2万近い全遺伝子を固有のトークンとして扱い、5億6,400万以上の細胞状態から学習している。</li></ul><p class="impact"><b>影響</b>研究者はCellGemmaを使用して、新しい治療薬や遺伝子ターゲットの仮想スクリーニングを効率的に行うことができる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>基盤モデル</dt><dd>多様なタスクに適用できるよう、大量のデータを用いて事前学習された大規模なAIモデルのこと。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/" target="_blank" rel="noopener noreferrer">確率的ワークロードに対応する次世代の認知的ネットワーク</a></h3>
+<p class="orig">原題: Building the next cognitive network</p>
+<p class="src">出典: <a href="https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> · 2026-12-02</p>
+<ul class="points"><li>エージェントAIや量子コンピューティングなど、確率的ワークロードに合わせてネットワークが進化している。</li><li>マルチエージェントシステム（MAS）では、エージェント間の認知的な失敗により誤った結論に至る課題がある。</li><li>Outshiftが開発したSCOPEは、OpenTelemetryの収集データを読み取り、エージェントの協調を検証する。</li></ul><p class="impact"><b>影響</b>複雑なタスクを扱うマルチエージェントシステムを運用する組織は、認知的な失敗や同期エラーへの対策を確認する必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>マルチエージェントシステム</dt><dd>複数の自律的なAIエージェントが協調して複雑な問題やタスクを解決するシステム。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.argmin.net/p/cryptopocalypse" target="_blank" rel="noopener noreferrer">暗号解読の噂と実際の量子コンピュータ研究をめぐる議論</a></h3>
+<p class="orig">原題: Cryptopocalypse</p>
+<p class="src">出典: <a href="https://www.argmin.net/p/cryptopocalypse" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-02</p>
+<ul class="points"><li>量子コンピュータによるRSA暗号解読の噂がSNSやメディアを通じて拡散した。</li><li>ピーター・ショーが示した量子アルゴリズムから32年経つが、実用的な量子コンピュータはまだ存在しない。</li><li>Anthropicが発表した実際の成果は、特定のポスト量子暗号方式に対する理論的なアルゴリズムの結果であった。</li></ul><p class="impact"><b>影響</b>技術ニュースやSNS上の情報を確認する読者は、過度なセンセーショナリズムや根拠のない噂に惑わされないよう注意する必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>量子コンピュータ</dt><dd>量子力学の原理を利用して、従来のコンピュータでは困難な複雑な計算を高速で行う計算機。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank" rel="noopener noreferrer">ゲームのプレイデータとAIを活用して腸内細菌と炎症性疾患の関連を発見</a></h3>
+<p class="orig">原題: Bacteria linked to inflammatory bowel disease identified with help from gamers</p>
+<p class="src">出典: <a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-02</p>
+<ul class="points"><li>約2万人のBorderlands 3プレイヤーのデータとAIを使い、炎症性疾患に関連する2つの細菌シグナルを特定した</li><li>腸内細菌であるAlistipesとPseudoruminococcusのレベルと疾患との関連が見つかった</li><li>ゲーム内のパズルを解くことで、腸内微生物の遺伝子配列の比較が改善され、大規模な研究が可能になった</li></ul><p class="impact"><b>影響</b>研究者は、今回の発見をもとにマウスや人間での追加実験を行い、メカニズムの確認や新しい治療戦略の開発を進める必要がある</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>マイクロバイオーム</dt><dd>ヒトの体内などに共生する微生物の生態系や、その遺伝情報全体のことを指す</dd><dt>市民科学</dt><dd>一般の市民が科学的な研究やデータ収集に協力し、科学の発展に寄与する取り組みのこと</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-01/">← 2026-12-01</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（63）</summary><ul><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
