@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-04</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月4日(金)</p>
+<p class="meta">更新 2026-12-04 03:50 · 取得ソース 23/23 · 選定 20件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">12</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">5</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://www.itmedia.co.jp/news/article/2612/03/2000003657/" target="_blank" rel="noopener noreferrer">Googleが音声対話モデル「Gemini 4 Live」を発表</a></h3>
+<p class="orig">原題: Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003657/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-03</p>
+<ul class="points"><li>音声応答開始までの時間を従来の1秒超から0.39秒に短縮した。</li><li>70以上の言語に対応するリアルタイム音声翻訳モデルも同時に発表した。</li><li>GeminiアプリやGoogle翻訳などの各種サービスで順次提供される。</li></ul><p class="impact"><b>影響</b>開発者や一般ユーザーは、Geminiアプリや各種APIを通じて新しい音声対話・翻訳モデルを利用できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ベンチマーク</dt><dd>コンピュータやシステムの性能を客観的に比較・測定するためのテストのこと。</dd><dt>コンテキストウィンドウ</dt><dd>AIが一度に処理できるテキストやデータなどの最大容量を示す範囲のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.itmedia.co.jp/news/article/2612/03/2000003674/" target="_blank" rel="noopener noreferrer">ChatGPTのAIエージェントdotsがPlusプランでも利用可能に</a></h3>
+<p class="orig">原題: ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003674/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-03</p>
+<ul class="points"><li>OpenAIは常駐型AIエージェント機能dotsの提供対象を月額20ドルのPlusユーザーに拡大しました</li><li>dotsはバックグラウンドで自発的に作業を行いメール管理や価格調査などを実行できます</li><li>モバイルアプリの刷新によりタブバーからdotsへ簡単にアクセスできるようになりました</li></ul><p class="impact"><b>影響</b>Plus以上の有料プランを利用する18歳以上のユーザーは対象地域から機能を利用できます</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>ユーザーの指示に従うだけでなく自律的に判断しタスクを遂行するAIシステムのことです</dd><dt>ブラウザ</dt><dd>Webサイトの閲覧やインターネット上の情報を表示するために使用するソフトウェアのことです</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/" target="_blank" rel="noopener noreferrer">AWSとAnthropicがパートナーシップを拡大しオンプレミスでのAI活用を支援</a></h3>
+<p class="orig">原題: AWS と Anthropic がパートナーシップ拡大でより多くの組織の AI 活用拡大を支援</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-03</p>
+<ul class="points"><li>AWS AI FactoriesのAmazon Bedrockを通じてClaudeモデルが初めてオンプレミスで利用可能になりました。</li><li>お客様は自らのデータセンター内でClaude Managed Agents for Amazon Bedrockによるエージェント構築が行えます。</li><li>金融や法務など厳格なデータ主権が求められる規制の厳しい業界でのAI活用を安全に実現します。</li></ul><p class="impact"><b>影響</b>規制の厳しい業界や機密データを扱う組織は、自社のデータセンター内で安全にClaudeモデルを活用できるようになります。</p>
+<details class="gloss"><summary>用語メモ（3）</summary><dl><dt>オンプレミス</dt><dd>サーバーなどの情報システムを自社内の施設に設置して運用することです。</dd><dt>Amazon Bedrock</dt><dd>多様なAIモデルをAPI経由で簡単に利用・構築できるAWSのフルマネージドサービスです。</dd><dt>データ主権</dt><dd>データが保存されている国家の法律や規制がそのデータに対して適用される権利のことです。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/03/2000003657/" target="_blank" rel="noopener noreferrer">Googleが音声対話モデル「Gemini 4 Live」を発表</a></h3>
+<p class="orig">原題: Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003657/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-03</p>
+<ul class="points"><li>音声応答開始までの時間を従来の1秒超から0.39秒に短縮した。</li><li>70以上の言語に対応するリアルタイム音声翻訳モデルも同時に発表した。</li><li>GeminiアプリやGoogle翻訳などの各種サービスで順次提供される。</li></ul><p class="impact"><b>影響</b>開発者や一般ユーザーは、Geminiアプリや各種APIを通じて新しい音声対話・翻訳モデルを利用できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ベンチマーク</dt><dd>コンピュータやシステムの性能を客観的に比較・測定するためのテストのこと。</dd><dt>コンテキストウィンドウ</dt><dd>AIが一度に処理できるテキストやデータなどの最大容量を示す範囲のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/03/2000003674/" target="_blank" rel="noopener noreferrer">ChatGPTのAIエージェントdotsがPlusプランでも利用可能に</a></h3>
+<p class="orig">原題: ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003674/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-03</p>
+<ul class="points"><li>OpenAIは常駐型AIエージェント機能dotsの提供対象を月額20ドルのPlusユーザーに拡大しました</li><li>dotsはバックグラウンドで自発的に作業を行いメール管理や価格調査などを実行できます</li><li>モバイルアプリの刷新によりタブバーからdotsへ簡単にアクセスできるようになりました</li></ul><p class="impact"><b>影響</b>Plus以上の有料プランを利用する18歳以上のユーザーは対象地域から機能を利用できます</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>ユーザーの指示に従うだけでなく自律的に判断しタスクを遂行するAIシステムのことです</dd><dt>ブラウザ</dt><dd>Webサイトの閲覧やインターネット上の情報を表示するために使用するソフトウェアのことです</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/" target="_blank" rel="noopener noreferrer">AWSとAnthropicがパートナーシップを拡大しオンプレミスでのAI活用を支援</a></h3>
+<p class="orig">原題: AWS と Anthropic がパートナーシップ拡大でより多くの組織の AI 活用拡大を支援</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-03</p>
+<ul class="points"><li>AWS AI FactoriesのAmazon Bedrockを通じてClaudeモデルが初めてオンプレミスで利用可能になりました。</li><li>お客様は自らのデータセンター内でClaude Managed Agents for Amazon Bedrockによるエージェント構築が行えます。</li><li>金融や法務など厳格なデータ主権が求められる規制の厳しい業界でのAI活用を安全に実現します。</li></ul><p class="impact"><b>影響</b>規制の厳しい業界や機密データを扱う組織は、自社のデータセンター内で安全にClaudeモデルを活用できるようになります。</p>
+<details class="gloss"><summary>用語メモ（3）</summary><dl><dt>オンプレミス</dt><dd>サーバーなどの情報システムを自社内の施設に設置して運用することです。</dd><dt>Amazon Bedrock</dt><dd>多様なAIモデルをAPI経由で簡単に利用・構築できるAWSのフルマネージドサービスです。</dd><dt>データ主権</dt><dd>データが保存されている国家の法律や規制がそのデータに対して適用される権利のことです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener noreferrer">Gemini APIが会話途中のシステム指示の更新に対応</a></h3>
+<p class="orig">原題: Introducing mid-conversation instructions in the Gemini API</p>
+<p class="src">出典: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener noreferrer">Google AI Blog</a> · 2026-12-04</p>
+<ul class="points"><li>Gemini APIのInteractions APIを利用し、会話の途中でシステム指示やツールを変更できるようになりました。</li><li>プロンプトキャッシュを維持したまま、コストやレイテンシーを抑えてエージェントのルールを更新できます。</li><li>新しいシステム指示は上位の指示と同等の権限を持ち、競合する場合は最新の指示が優先されます。</li></ul><p class="impact"><b>影響</b>Gemini APIを利用して長時間の会話やエージェントを開発するエンジニアは、キャッシュを無効化せずに指示やツールを動的に更新できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>プロンプトキャッシュ</dt><dd>AIに入力したデータを一時保存し、次回以降の処理速度向上やコスト削減を図る仕組みです。</dd><dt>API</dt><dd>ソフトウェアやプログラム同士が機能を連携するためのインターフェースです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/03/2000003683/" target="_blank" rel="noopener noreferrer">OpenAIがGrok Buildへのモデル提供継続とAstraの提供拡大を発表</a></h3>
+<p class="orig">原題: OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003683/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-03</p>
+<ul class="points"><li>OpenAIは米SpaceX傘下のGrok Buildへモデル提供を継続する新契約を結んだ</li><li>最上位モデルAstraの提供対象をより多くの開発者や企業へ広げる</li><li>新契約では敵対的蒸留への対策など保護策が強化されている</li></ul><p class="impact"><b>影響</b>Grok Buildの開発者はOpenAIのモデルやAstraを引き続き利用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>敵対的蒸留</dt><dd>他社モデルの出力を無断で利用して自身のAIモデルの性能を高める手法のこと</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" target="_blank" rel="noopener noreferrer">Claude Codeのバージョン2.1.335がリリース</a></h3>
+<p class="orig">原題: v2.1.335</p>
+<p class="src">出典: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" target="_blank" rel="noopener noreferrer">Claude Code</a> · 2026-12-03</p>
+<ul class="points"><li>リモートMCPサーバーを追加できるclaude mcp add --webなどの機能が追加された</li><li>各種コマンドやメニューでのTab補完がサポートされた</li><li>SSH経由やLinux環境でのサインインに関する修正などが行われた</li></ul><p class="impact"><b>影響</b>Claude Codeのユーザーは新機能や各種不具合の修正を利用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIモデルと外部データやツールを安全に接続するための標準プロトコル</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://gigazine.net/news/20261203-ai2-molmoweb-2/" target="_blank" rel="noopener noreferrer">ブラウザ操作AIエージェントMolmoWeb 2の登場と性能向上</a></h3>
+<p class="orig">原題: ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る</p>
+<p class="src">出典: <a href="https://gigazine.net/news/20261203-ai2-molmoweb-2/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-03</p>
+<ul class="points"><li>MolmoWeb 2は強化学習とデータセット拡充により複雑なブラウザ操作能力を高めた</li><li>27BモデルはOdysseysベンチマークでClaude Opus 4.6を上回る成果を挙げた</li><li>有害なリクエストへの拒否率を向上させる学習が行われている</li></ul><p class="impact"><b>影響</b>開発者や研究者はHugging FaceやGitHubからモデルやコードを利用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>強化学習</dt><dd>試行錯誤を通じて得られる報酬を最大化するようにAIモデルを訓練する学習手法</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/koheip/articles/mobbin-mcp-subscription" target="_blank" rel="noopener noreferrer">AIエージェント向けのMCPサーバーで有料プランを必須化する動き</a></h3>
+<p class="orig">原題: MCPにつなぐのにサブスクが必要？Mobbinに見るAIエージェント向け課金モデル</p>
+<p class="src">出典: <a href="https://zenn.dev/koheip/articles/mobbin-mcp-subscription" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-03</p>
+<ul class="points"><li>MobbinなどのサービスにおいてMCPサーバーの利用が有料プラン限定となっている</li><li>AIエージェント経由のアクセスでは人間向けのWeb広告や導線が機能しないため課金モデルが変化している</li><li>サービス側はレート制限やクレジット制度でエージェントによる処理コストを管理している</li></ul><p class="impact"><b>影響</b>開発者は対応するサービスのMCPサーバーを利用する際に有料プランへの加入が必要になる場合がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIエージェントが外部ツールやデータソースにアクセスするためのオープンな接続規格</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/seisan/articles/72838aadb9704c" target="_blank" rel="noopener noreferrer">AIの実装とレビューを別の系統に分けて品質を保つ運用体制</a></h3>
+<p class="orig">原題: AIに作らせて、別のAIに止めさせる — Claude Code／Codex／Gemini 3系統の承認フロー運用</p>
+<p class="src">出典: <a href="https://zenn.dev/seisan/articles/72838aadb9704c" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-03</p>
+<ul class="points"><li>実装役のAIと、独立した承認者およびGeminiによる3系統のレビュー体制を構築した</li><li>承認者はF1からF3までの致命的な欠陥を特定し、第三者の意見で重大度の較正を行った</li><li>人間の役割は、外向きの最終判断や実機での目視確認に絞る運用としている</li></ul><p class="impact"><b>影響</b>開発担当者は、生成と判定の役割を分離し、客観的なレビューと人間の最終確認を行う必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>SRS</dt><dd>間隔反復システムと呼ばれ、忘れかけた頃に復習を行うことで記憶の定着を促す学習法のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/shotawatanabe/articles/pdm-repo-separation-guardrails" target="_blank" rel="noopener noreferrer">複数チケットの並行進行を防ぐPdMリポジトリ分離と暴走対策</a></h3>
+<p class="orig">原題: 1プロジェクトならSubagentでいい。複数チケットをPRの先まで回す「PdMリポジトリ」分離と暴走防止｜AI開発自動化実践 第1回</p>
+<p class="src">出典: <a href="https://zenn.dev/shotawatanabe/articles/pdm-repo-separation-guardrails" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-03</p>
+<ul class="points"><li>アプリのコードを持つリポジトリとは別に、進行管理だけを担うPdMリポジトリを分離した</li><li>Gitで管理されたrulesやscriptsにより、AIの暴走や空回りを物理的に防ぐガードレールを設けた</li><li>Jiraなどのカンバンと連動させ、機械的QAから人力QAへの引き渡しを効率化している</li></ul><p class="impact"><b>影響</b>開発チームは、複数チケットを同時に進める際に進行管理専用のリポジトリを導入して制御性を高めることができる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>E2Eテスト</dt><dd>システム全体が意図通りに連動して動くかを、実際のユーザー操作に近い形で検証するテスト手法のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/exwzd/articles/20261203_weekly_claude_security" target="_blank" rel="noopener noreferrer">GitHub ActionsでClaude Securityを週次自動実行する</a></h3>
+<p class="orig">原題: GitHub Actions で Claude Security を週次で回し続けるようにしてみた</p>
+<p class="src">出典: <a href="https://zenn.dev/exwzd/articles/20261203_weekly_claude_security" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-03</p>
+<ul class="points"><li>Anthropic公式のClaude Security pluginを使い、毎週月曜にコードの変更点を自動スキャンする</li><li>AIを動かすジョブには読み取り権限だけを渡し、結果の検証や通知は別のジョブで行う構成にした</li><li>過去7日間の差分に範囲を絞り、マージをブロックするチェックにはせず報告用途として運用している</li></ul><p class="impact"><b>影響</b>開発チームは、定期的なAIセキュリティスキャンを安全に導入し、脆弱性や例外承認の期限を確認できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>GitHub Actions</dt><dd>GitHub上でコードのビルドやテストなどの作業を自動化するためのCI/CDプラットフォームのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/hooosberg/items/db5a1f6aef8477ef5d1d" target="_blank" rel="noopener noreferrer">Kokoro-82Mを同梱し完全オフラインで動作する音声読書アプリ</a></h3>
+<p class="orig">原題: 120MBのオフラインAI音声モデル（Kokoro-82M）をiPhoneアプリに同梱し、機内モード対応の就寝用オーディオブックリーダー「Drowsebook」を作った</p>
+<p class="src">出典: <a href="https://qiita.com/hooosberg/items/db5a1f6aef8477ef5d1d" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-12-04</p>
+<ul class="points"><li>音声合成モデルKokoro-82MのCoreML版をアプリに内蔵し、機内モードでも利用できるようにした</li><li>PDFのヘッダーやフッターを自動でクリーニングし、不要なページ番号の読み上げを防ぐ</li><li>音声や環境音を独立制御し、スリープタイマー終了前に滑らかにフェードアウトする機能を備える</li></ul><p class="impact"><b>影響</b>ユーザーは、通信環境がない場所でも手持ちの電子書籍を自然なAI音声で快適に聴くことができる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>CoreML</dt><dd>Apple製デバイス上で機械学習モデルを高速に実行するためのフレームワークのこと。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://spring.io/blog/2026/12/03/spring-ai-agent-announcement" target="_blank" rel="noopener noreferrer">JavaとKotlin向けの型安全なエージェント基盤Spring AI Agentを発表</a></h3>
+<p class="orig">原題: Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin</p>
+<p class="src">出典: <a href="https://spring.io/blog/2026/12/03/spring-ai-agent-announcement" target="_blank" rel="noopener noreferrer">Spring Blog</a> · 2026-12-03</p>
+<ul class="points"><li>Spring AI 2.1をベースにし、任意の型に対応したエージェント基盤やグラフベースのワークフローを提供する</li><li>同期・非同期で動作する新しいAgent&lt;I, O&gt;抽象化や、仮想スレッドに優しいストリーミングモデルを導入している</li><li>2027年5月リリースのSpring AI 3.0への統合に向けて、実験的プロジェクトとして公開された</li></ul><p class="impact"><b>影響</b>JavaおよびKotlinの開発者は、型安全で堅牢なエージェントフレームワークを早期に試してフィードバックを提供できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>仮想スレッド</dt><dd>OSのスレッドとは独立してJVMが多数管理できる軽量なスレッドで、効率的な並行処理を実現する。</dd><dt>型安全性</dt><dd>プログラムのデータ型を厳密に管理し、実行時エラーを未然に防ぐ仕組みのこと。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/2026/12/01/devoxxbelgium-java-next/" target="_blank" rel="noopener noreferrer">Javaの現在と未来を形作る主要なプロジェクトの動向</a></h3>
+<p class="orig">原題: Java Next - From Valhalla to Leyden, from Babylon to Panama, from Amber to Detroit</p>
+<p class="src">出典: <a href="https://inside.java/2026/12/01/devoxxbelgium-java-next/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-12-01</p>
+<ul class="points"><li>Project ValhallaやLeyden、Babylon、Panama、Amber、Loomなどの主要プロジェクトがJavaの進化を牽引している</li><li>各プロジェクトは型システム、起動時間、異種ハードウェア連携、言語表現力などをそれぞれ改善している</li></ul><p class="impact"><b>影響</b>Javaの開発者や利用者は、今後の数年間で言語やAPI、ランタイムがどのように進化するかを把握できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>JITコンパイラ</dt><dd>プログラムの実行時にバイトコードをネイティブな機械語に翻訳し、実行速度を向上させる仕組み。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/2026/12/03/irreducibility-in-jit/" target="_blank" rel="noopener noreferrer">HotSpotのC2コンパイラにおける還元不能な制御フローの処理を検証</a></h3>
+<p class="orig">原題: Handling Irreducibility in a Just-in-Time Compiler</p>
+<p class="src">出典: <a href="https://inside.java/2026/12/03/irreducibility-in-jit/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-12-03</p>
+<ul class="points"><li>複数のエントリポイントを持つ還元不能な制御フローグラフは、コンパイラの最適化を難しくする原因となる</li><li>マスター論文では、ノード分割とディスパッチングの2つのアプローチをHotSpotのC2コンパイラに適応させて比較した</li></ul><p class="impact"><b>影響</b>JVMコンパイラ開発者は、JITコンパイラにおける最適化の速度とコード品質のトレードオフに関する知見を得られる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>JITコンパイラ</dt><dd>プログラムの実行時にコードを最適化してコンパイルし、実行性能を高める仕組み。</dd><dt>制御フローグラフ</dt><dd>プログラムの実行中に取りうるすべてのパスを、ブロックとエッジで表現したグラフ構造。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">Cloudflareがポスト量子暗化の完了予定を2027年に前倒し</a></h3>
+<p class="orig">原題: Cloudflare will be fully post-quantum in 2027</p>
+<p class="src">出典: <a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-03</p>
+<ul class="points"><li>Cloudflareはすべてのシステムをポスト量子暗号へ移行する計画を2027年に加速させる</li><li>AIを活用した研究の進展や米政府機関の共同声明を受け、暗号インフラの早期アップグレードが必要となった</li><li>現在はブラウザ接続の73%でポスト量子暗号による暗号化が利用されている</li></ul><p class="impact"><b>影響</b>ウェブサイト運営者やインターネット利用者は、より早期にポスト量子暗号に対応したセキュリティ環境の恩恵を受ける。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ポスト量子暗号</dt><dd>量子コンピュータでも解読が困難とされる、次世代の暗号方式のこと。</dd><dt>TLS</dt><dd>インターネット上で通信を暗号化して安全にやり取りするためのプロトコル。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/03/2000003702/" target="_blank" rel="noopener noreferrer">米政府による耐量子暗号への移行勧告を大手テック8社が強く支持</a></h3>
+<p class="orig">原題: 「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003702/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-03</p>
+<ul class="points"><li>AmazonやAnthropicなど米大手8社が耐量子暗号への移行を急ぐ米政府の勧告を支持する共同声明を発表した</li><li>最先端AIモデルが数学問題を解き暗号技術の安全性に影響を及ぼしたことなどを受けた措置である</li><li>NSAなどの政府機関も国家安全保障システム等に向けた移行の加速を求めている</li></ul><p class="impact"><b>影響</b>組織や政府の所有者・運用者・ベンダーは耐量子暗号への移行を急ぎ進める必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>耐量子暗号</dt><dd>量子コンピュータでも解読が困難とされる次世代の暗号方式。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">米大手8社が米政府による耐量子暗号への移行勧告を強く支持</a></h3>
+<p class="orig">原題: Joint statement on transition to post-quantum cryptography</p>
+<p class="src">出典: <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Anthropic News</a> · 2026-12-02</p>
+<ul class="points"><li>AmazonやAnthropicなどの米大手8社が米政府の耐量子暗号移行勧告への強い支持を表明した</li><li>NISTのPQC標準アルゴリズムへの移行をできるだけ早く加速するよう求めている</li></ul><p class="impact"><b>影響</b>組織や政府はインターネット全体での変更実装に向けて対応を進める必要がある。</p>
+
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/" target="_blank" rel="noopener noreferrer">AWSがAmazon Bedrock経由でオンプレミスでのAIモデル提供を開始</a></h3>
+<p class="orig">原題: AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に</p>
+<p class="src">出典: <a href="https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-03</p>
+<ul class="points"><li>AWS AI Factoriesを通じてAnthropicやOpenAIのAIモデルがオンプレミス環境で利用可能になった</li><li>顧客のデータセンター内で推論や処理が行われデータが学習に使われることはない</li><li>Claude Managed Agentsなどのパブリックプレビュー版も公開された</li></ul><p class="impact"><b>影響</b>厳格なセキュリティ要件を持つ政府機関や企業は自社のデータセンター内で高性能なAIモデルを利用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>オンプレミス</dt><dd>自社のデータセンターやサーバー設備内にシステムを導入して運用すること。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" rel="noopener noreferrer">ジェフ・ディーンの新興企業Discovery Loopが12億ドルを資金調達</a></h3>
+<p class="orig">原題: Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-03</p>
+<ul class="points"><li>元Googleのジェフ・ディーン氏らが立ち上げたDiscovery Loopがシードラウンドで12億ドルを資金調達した</li><li>ラジカル・ベンチャーズとホスラ・ベンチャーズが主導しアルファベットなども参加した</li><li>インフラを独自構築しAIエージェントを活用して高い生産性を実現している</li></ul><p class="impact"><b>影響</b>関係者や投資家は科学と技術の恩恵をより早くもたらす同社の今後の動向に注目する必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>シードラウンド</dt><dd>起業直後や事業アイディアの段階にある企業が行う初期の資金調達のこと。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-03/">← 2026-12-03</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（65）</summary><ul><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>

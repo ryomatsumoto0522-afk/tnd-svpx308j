@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T18:50:52.063Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
+      "title": "Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-02T23:33:22.000Z",
+      "summary": "音声応答開始までの時間を従来の1秒超から0.39秒に短縮した。70以上の言語に対応するリアルタイム音声翻訳モデルも同時に発表した。GeminiアプリやGoogle翻訳などの各種サービスで順次提供される。",
+      "headline": "Googleが音声対話モデル「Gemini 4 Live」を発表",
+      "points": [
+        "音声応答開始までの時間を従来の1秒超から0.39秒に短縮した。",
+        "70以上の言語に対応するリアルタイム音声翻訳モデルも同時に発表した。",
+        "GeminiアプリやGoogle翻訳などの各種サービスで順次提供される。"
+      ],
+      "impact": "開発者や一般ユーザーは、Geminiアプリや各種APIを通じて新しい音声対話・翻訳モデルを利用できる。",
+      "glossary": [
+        {
+          "term": "ベンチマーク",
+          "explanation": "コンピュータやシステムの性能を客観的に比較・測定するためのテストのこと。"
+        },
+        {
+          "term": "コンテキストウィンドウ",
+          "explanation": "AIが一度に処理できるテキストやデータなどの最大容量を示す範囲のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
+      "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T01:59:29.000Z",
+      "summary": "OpenAIは常駐型AIエージェント機能dotsの提供対象を月額20ドルのPlusユーザーに拡大しましたdotsはバックグラウンドで自発的に作業を行いメール管理や価格調査などを実行できますモバイルアプリの刷新によりタブバーからdotsへ簡単にアクセスできるようになりました",
+      "headline": "ChatGPTのAIエージェントdotsがPlusプランでも利用可能に",
+      "points": [
+        "OpenAIは常駐型AIエージェント機能dotsの提供対象を月額20ドルのPlusユーザーに拡大しました",
+        "dotsはバックグラウンドで自発的に作業を行いメール管理や価格調査などを実行できます",
+        "モバイルアプリの刷新によりタブバーからdotsへ簡単にアクセスできるようになりました"
+      ],
+      "impact": "Plus以上の有料プランを利用する18歳以上のユーザーは対象地域から機能を利用できます",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "ユーザーの指示に従うだけでなく自律的に判断しタスクを遂行するAIシステムのことです"
+        },
+        {
+          "term": "ブラウザ",
+          "explanation": "Webサイトの閲覧やインターネット上の情報を表示するために使用するソフトウェアのことです"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/",
+      "title": "AWS と Anthropic がパートナーシップ拡大でより多くの組織の AI 活用拡大を支援",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-02T18:09:14.000Z",
+      "summary": "AWS AI FactoriesのAmazon Bedrockを通じてClaudeモデルが初めてオンプレミスで利用可能になりました。お客様は自らのデータセンター内でClaude Managed Agents for Amazon Bedrockによるエージェント構築が行えます。金融や法務など厳格なデータ主権が求められる規制の厳しい業界でのAI活用を安全に実現します。",
+      "headline": "AWSとAnthropicがパートナーシップを拡大しオンプレミスでのAI活用を支援",
+      "points": [
+        "AWS AI FactoriesのAmazon Bedrockを通じてClaudeモデルが初めてオンプレミスで利用可能になりました。",
+        "お客様は自らのデータセンター内でClaude Managed Agents for Amazon Bedrockによるエージェント構築が行えます。",
+        "金融や法務など厳格なデータ主権が求められる規制の厳しい業界でのAI活用を安全に実現します。"
+      ],
+      "impact": "規制の厳しい業界や機密データを扱う組織は、自社のデータセンター内で安全にClaudeモデルを活用できるようになります。",
+      "glossary": [
+        {
+          "term": "オンプレミス",
+          "explanation": "サーバーなどの情報システムを自社内の施設に設置して運用することです。"
+        },
+        {
+          "term": "Amazon Bedrock",
+          "explanation": "多様なAIモデルをAPI経由で簡単に利用・構築できるAWSのフルマネージドサービスです。"
+        },
+        {
+          "term": "データ主権",
+          "explanation": "データが保存されている国家の法律や規制がそのデータに対して適用される権利のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI Blog",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "Gemini APIのInteractions APIを利用し、会話の途中でシステム指示やツールを変更できるようになりました。プロンプトキャッシュを維持したまま、コストやレイテンシーを抑えてエージェントのルールを更新できます。新しいシステム指示は上位の指示と同等の権限を持ち、競合する場合は最新の指示が優先されます。",
+      "headline": "Gemini APIが会話途中のシステム指示の更新に対応",
+      "points": [
+        "Gemini APIのInteractions APIを利用し、会話の途中でシステム指示やツールを変更できるようになりました。",
+        "プロンプトキャッシュを維持したまま、コストやレイテンシーを抑えてエージェントのルールを更新できます。",
+        "新しいシステム指示は上位の指示と同等の権限を持ち、競合する場合は最新の指示が優先されます。"
+      ],
+      "impact": "Gemini APIを利用して長時間の会話やエージェントを開発するエンジニアは、キャッシュを無効化せずに指示やツールを動的に更新できます。",
+      "glossary": [
+        {
+          "term": "プロンプトキャッシュ",
+          "explanation": "AIに入力したデータを一時保存し、次回以降の処理速度向上やコスト削減を図る仕組みです。"
+        },
+        {
+          "term": "API",
+          "explanation": "ソフトウェアやプログラム同士が機能を連携するためのインターフェースです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T04:06:27.000Z",
+      "summary": "OpenAIは米SpaceX傘下のGrok Buildへモデル提供を継続する新契約を結んだ最上位モデルAstraの提供対象をより多くの開発者や企業へ広げる新契約では敵対的蒸留への対策など保護策が強化されている",
+      "headline": "OpenAIがGrok Buildへのモデル提供継続とAstraの提供拡大を発表",
+      "points": [
+        "OpenAIは米SpaceX傘下のGrok Buildへモデル提供を継続する新契約を結んだ",
+        "最上位モデルAstraの提供対象をより多くの開発者や企業へ広げる",
+        "新契約では敵対的蒸留への対策など保護策が強化されている"
+      ],
+      "impact": "Grok Buildの開発者はOpenAIのモデルやAstraを引き続き利用できる。",
+      "glossary": [
+        {
+          "term": "敵対的蒸留",
+          "explanation": "他社モデルの出力を無断で利用して自身のAIモデルの性能を高める手法のこと"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "title": "v2.1.335",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T00:17:36.000Z",
+      "summary": "リモートMCPサーバーを追加できるclaude mcp add --webなどの機能が追加された各種コマンドやメニューでのTab補完がサポートされたSSH経由やLinux環境でのサインインに関する修正などが行われた",
+      "headline": "Claude Codeのバージョン2.1.335がリリース",
+      "points": [
+        "リモートMCPサーバーを追加できるclaude mcp add --webなどの機能が追加された",
+        "各種コマンドやメニューでのTab補完がサポートされた",
+        "SSH経由やLinux環境でのサインインに関する修正などが行われた"
+      ],
+      "impact": "Claude Codeのユーザーは新機能や各種不具合の修正を利用できる。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部データやツールを安全に接続するための標準プロトコル"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
+      "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T08:48:14.000Z",
+      "summary": "MolmoWeb 2は強化学習とデータセット拡充により複雑なブラウザ操作能力を高めた27BモデルはOdysseysベンチマークでClaude Opus 4.6を上回る成果を挙げた有害なリクエストへの拒否率を向上させる学習が行われている",
+      "headline": "ブラウザ操作AIエージェントMolmoWeb 2の登場と性能向上",
+      "points": [
+        "MolmoWeb 2は強化学習とデータセット拡充により複雑なブラウザ操作能力を高めた",
+        "27BモデルはOdysseysベンチマークでClaude Opus 4.6を上回る成果を挙げた",
+        "有害なリクエストへの拒否率を向上させる学習が行われている"
+      ],
+      "impact": "開発者や研究者はHugging FaceやGitHubからモデルやコードを利用できる。",
+      "glossary": [
+        {
+          "term": "強化学習",
+          "explanation": "試行錯誤を通じて得られる報酬を最大化するようにAIモデルを訓練する学習手法"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/koheip/articles/mobbin-mcp-subscription",
+      "title": "MCPにつなぐのにサブスクが必要？Mobbinに見るAIエージェント向け課金モデル",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T05:49:45.000Z",
+      "summary": "MobbinなどのサービスにおいてMCPサーバーの利用が有料プラン限定となっているAIエージェント経由のアクセスでは人間向けのWeb広告や導線が機能しないため課金モデルが変化しているサービス側はレート制限やクレジット制度でエージェントによる処理コストを管理している",
+      "headline": "AIエージェント向けのMCPサーバーで有料プランを必須化する動き",
+      "points": [
+        "MobbinなどのサービスにおいてMCPサーバーの利用が有料プラン限定となっている",
+        "AIエージェント経由のアクセスでは人間向けのWeb広告や導線が機能しないため課金モデルが変化している",
+        "サービス側はレート制限やクレジット制度でエージェントによる処理コストを管理している"
+      ],
+      "impact": "開発者は対応するサービスのMCPサーバーを利用する際に有料プランへの加入が必要になる場合がある。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIエージェントが外部ツールやデータソースにアクセスするためのオープンな接続規格"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/seisan/articles/72838aadb9704c",
+      "title": "AIに作らせて、別のAIに止めさせる — Claude Code／Codex／Gemini 3系統の承認フロー運用",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T05:52:27.000Z",
+      "summary": "実装役のAIと、独立した承認者およびGeminiによる3系統のレビュー体制を構築した承認者はF1からF3までの致命的な欠陥を特定し、第三者の意見で重大度の較正を行った人間の役割は、外向きの最終判断や実機での目視確認に絞る運用としている",
+      "headline": "AIの実装とレビューを別の系統に分けて品質を保つ運用体制",
+      "points": [
+        "実装役のAIと、独立した承認者およびGeminiによる3系統のレビュー体制を構築した",
+        "承認者はF1からF3までの致命的な欠陥を特定し、第三者の意見で重大度の較正を行った",
+        "人間の役割は、外向きの最終判断や実機での目視確認に絞る運用としている"
+      ],
+      "impact": "開発担当者は、生成と判定の役割を分離し、客観的なレビューと人間の最終確認を行う必要がある。",
+      "glossary": [
+        {
+          "term": "SRS",
+          "explanation": "間隔反復システムと呼ばれ、忘れかけた頃に復習を行うことで記憶の定着を促す学習法のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/shotawatanabe/articles/pdm-repo-separation-guardrails",
+      "title": "1プロジェクトならSubagentでいい。複数チケットをPRの先まで回す「PdMリポジトリ」分離と暴走防止｜AI開発自動化実践 第1回",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T04:51:29.000Z",
+      "summary": "アプリのコードを持つリポジトリとは別に、進行管理だけを担うPdMリポジトリを分離したGitで管理されたrulesやscriptsにより、AIの暴走や空回りを物理的に防ぐガードレールを設けたJiraなどのカンバンと連動させ、機械的QAから人力QAへの引き渡しを効率化している",
+      "headline": "複数チケットの並行進行を防ぐPdMリポジトリ分離と暴走対策",
+      "points": [
+        "アプリのコードを持つリポジトリとは別に、進行管理だけを担うPdMリポジトリを分離した",
+        "Gitで管理されたrulesやscriptsにより、AIの暴走や空回りを物理的に防ぐガードレールを設けた",
+        "Jiraなどのカンバンと連動させ、機械的QAから人力QAへの引き渡しを効率化している"
+      ],
+      "impact": "開発チームは、複数チケットを同時に進める際に進行管理専用のリポジトリを導入して制御性を高めることができる。",
+      "glossary": [
+        {
+          "term": "E2Eテスト",
+          "explanation": "システム全体が意図通りに連動して動くかを、実際のユーザー操作に近い形で検証するテスト手法のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/exwzd/articles/20261203_weekly_claude_security",
+      "title": "GitHub Actions で Claude Security を週次で回し続けるようにしてみた",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T04:51:37.000Z",
+      "summary": "Anthropic公式のClaude Security pluginを使い、毎週月曜にコードの変更点を自動スキャンするAIを動かすジョブには読み取り権限だけを渡し、結果の検証や通知は別のジョブで行う構成にした過去7日間の差分に範囲を絞り、マージをブロックするチェックにはせず報告用途として運用している",
+      "headline": "GitHub ActionsでClaude Securityを週次自動実行する",
+      "points": [
+        "Anthropic公式のClaude Security pluginを使い、毎週月曜にコードの変更点を自動スキャンする",
+        "AIを動かすジョブには読み取り権限だけを渡し、結果の検証や通知は別のジョブで行う構成にした",
+        "過去7日間の差分に範囲を絞り、マージをブロックするチェックにはせず報告用途として運用している"
+      ],
+      "impact": "開発チームは、定期的なAIセキュリティスキャンを安全に導入し、脆弱性や例外承認の期限を確認できる。",
+      "glossary": [
+        {
+          "term": "GitHub Actions",
+          "explanation": "GitHub上でコードのビルドやテストなどの作業を自動化するためのCI/CDプラットフォームのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://qiita.com/hooosberg/items/db5a1f6aef8477ef5d1d",
+      "title": "120MBのオフラインAI音声モデル（Kokoro-82M）をiPhoneアプリに同梱し、機内モード対応の就寝用オーディオブックリーダー「Drowsebook」を作った",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T18:28:08.000Z",
+      "summary": "音声合成モデルKokoro-82MのCoreML版をアプリに内蔵し、機内モードでも利用できるようにしたPDFのヘッダーやフッターを自動でクリーニングし、不要なページ番号の読み上げを防ぐ音声や環境音を独立制御し、スリープタイマー終了前に滑らかにフェードアウトする機能を備える",
+      "headline": "Kokoro-82Mを同梱し完全オフラインで動作する音声読書アプリ",
+      "points": [
+        "音声合成モデルKokoro-82MのCoreML版をアプリに内蔵し、機内モードでも利用できるようにした",
+        "PDFのヘッダーやフッターを自動でクリーニングし、不要なページ番号の読み上げを防ぐ",
+        "音声や環境音を独立制御し、スリープタイマー終了前に滑らかにフェードアウトする機能を備える"
+      ],
+      "impact": "ユーザーは、通信環境がない場所でも手持ちの電子書籍を自然なAI音声で快適に聴くことができる。",
+      "glossary": [
+        {
+          "term": "CoreML",
+          "explanation": "Apple製デバイス上で機械学習モデルを高速に実行するためのフレームワークのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement",
+      "title": "Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Spring AI 2.1をベースにし、任意の型に対応したエージェント基盤やグラフベースのワークフローを提供する同期・非同期で動作する新しいAgent<I, O>抽象化や、仮想スレッドに優しいストリーミングモデルを導入している2027年5月リリースのSpring AI 3.0への統合に向けて、実験的プロジェクトとして公開された",
+      "headline": "JavaとKotlin向けの型安全なエージェント基盤Spring AI Agentを発表",
+      "points": [
+        "Spring AI 2.1をベースにし、任意の型に対応したエージェント基盤やグラフベースのワークフローを提供する",
+        "同期・非同期で動作する新しいAgent<I, O>抽象化や、仮想スレッドに優しいストリーミングモデルを導入している",
+        "2027年5月リリースのSpring AI 3.0への統合に向けて、実験的プロジェクトとして公開された"
+      ],
+      "impact": "JavaおよびKotlinの開発者は、型安全で堅牢なエージェントフレームワークを早期に試してフィードバックを提供できる。",
+      "glossary": [
+        {
+          "term": "仮想スレッド",
+          "explanation": "OSのスレッドとは独立してJVMが多数管理できる軽量なスレッドで、効率的な並行処理を実現する。"
+        },
+        {
+          "term": "型安全性",
+          "explanation": "プログラムのデータ型を厳密に管理し、実行時エラーを未然に防ぐ仕組みのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://inside.java/2026/12/01/devoxxbelgium-java-next/",
+      "title": "Java Next - From Valhalla to Leyden, from Babylon to Panama, from Amber to Detroit",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Project ValhallaやLeyden、Babylon、Panama、Amber、Loomなどの主要プロジェクトがJavaの進化を牽引している各プロジェクトは型システム、起動時間、異種ハードウェア連携、言語表現力などをそれぞれ改善している",
+      "headline": "Javaの現在と未来を形作る主要なプロジェクトの動向",
+      "points": [
+        "Project ValhallaやLeyden、Babylon、Panama、Amber、Loomなどの主要プロジェクトがJavaの進化を牽引している",
+        "各プロジェクトは型システム、起動時間、異種ハードウェア連携、言語表現力などをそれぞれ改善している"
+      ],
+      "impact": "Javaの開発者や利用者は、今後の数年間で言語やAPI、ランタイムがどのように進化するかを把握できる。",
+      "glossary": [
+        {
+          "term": "JITコンパイラ",
+          "explanation": "プログラムの実行時にバイトコードをネイティブな機械語に翻訳し、実行速度を向上させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://inside.java/2026/12/03/irreducibility-in-jit/",
+      "title": "Handling Irreducibility in a Just-in-Time Compiler",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "複数のエントリポイントを持つ還元不能な制御フローグラフは、コンパイラの最適化を難しくする原因となるマスター論文では、ノード分割とディスパッチングの2つのアプローチをHotSpotのC2コンパイラに適応させて比較した",
+      "headline": "HotSpotのC2コンパイラにおける還元不能な制御フローの処理を検証",
+      "points": [
+        "複数のエントリポイントを持つ還元不能な制御フローグラフは、コンパイラの最適化を難しくする原因となる",
+        "マスター論文では、ノード分割とディスパッチングの2つのアプローチをHotSpotのC2コンパイラに適応させて比較した"
+      ],
+      "impact": "JVMコンパイラ開発者は、JITコンパイラにおける最適化の速度とコード品質のトレードオフに関する知見を得られる。",
+      "glossary": [
+        {
+          "term": "JITコンパイラ",
+          "explanation": "プログラムの実行時にコードを最適化してコンパイルし、実行性能を高める仕組み。"
+        },
+        {
+          "term": "制御フローグラフ",
+          "explanation": "プログラムの実行中に取りうるすべてのパスを、ブロックとエッジで表現したグラフ構造。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-03T13:24:29.000Z",
+      "summary": "Cloudflareはすべてのシステムをポスト量子暗号へ移行する計画を2027年に加速させるAIを活用した研究の進展や米政府機関の共同声明を受け、暗号インフラの早期アップグレードが必要となった現在はブラウザ接続の73%でポスト量子暗号による暗号化が利用されている",
+      "headline": "Cloudflareがポスト量子暗化の完了予定を2027年に前倒し",
+      "points": [
+        "Cloudflareはすべてのシステムをポスト量子暗号へ移行する計画を2027年に加速させる",
+        "AIを活用した研究の進展や米政府機関の共同声明を受け、暗号インフラの早期アップグレードが必要となった",
+        "現在はブラウザ接続の73%でポスト量子暗号による暗号化が利用されている"
+      ],
+      "impact": "ウェブサイト運営者やインターネット利用者は、より早期にポスト量子暗号に対応したセキュリティ環境の恩恵を受ける。",
+      "glossary": [
+        {
+          "term": "ポスト量子暗号",
+          "explanation": "量子コンピュータでも解読が困難とされる、次世代の暗号方式のこと。"
+        },
+        {
+          "term": "TLS",
+          "explanation": "インターネット上で通信を暗号化して安全にやり取りするためのプロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
+      "source": "ITmedia NEWS",
+      "genre": "tech",
+      "publishedAt": "2026-12-03T08:34:37.000Z",
+      "summary": "AmazonやAnthropicなど米大手8社が耐量子暗号への移行を急ぐ米政府の勧告を支持する共同声明を発表した最先端AIモデルが数学問題を解き暗号技術の安全性に影響を及ぼしたことなどを受けた措置であるNSAなどの政府機関も国家安全保障システム等に向けた移行の加速を求めている",
+      "headline": "米政府による耐量子暗号への移行勧告を大手テック8社が強く支持",
+      "points": [
+        "AmazonやAnthropicなど米大手8社が耐量子暗号への移行を急ぐ米政府の勧告を支持する共同声明を発表した",
+        "最先端AIモデルが数学問題を解き暗号技術の安全性に影響を及ぼしたことなどを受けた措置である",
+        "NSAなどの政府機関も国家安全保障システム等に向けた移行の加速を求めている"
+      ],
+      "impact": "組織や政府の所有者・運用者・ベンダーは耐量子暗号への移行を急ぎ進める必要がある。",
+      "glossary": [
+        {
+          "term": "耐量子暗号",
+          "explanation": "量子コンピュータでも解読が困難とされる次世代の暗号方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "source": "Anthropic News",
+      "genre": "tech",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "AmazonやAnthropicなどの米大手8社が米政府の耐量子暗号移行勧告への強い支持を表明したNISTのPQC標準アルゴリズムへの移行をできるだけ早く加速するよう求めている",
+      "headline": "米大手8社が米政府による耐量子暗号への移行勧告を強く支持",
+      "points": [
+        "AmazonやAnthropicなどの米大手8社が米政府の耐量子暗号移行勧告への強い支持を表明した",
+        "NISTのPQC標準アルゴリズムへの移行をできるだけ早く加速するよう求めている"
+      ],
+      "impact": "組織や政府はインターネット全体での変更実装に向けて対応を進める必要がある。",
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
+      "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-03T03:34:46.000Z",
+      "summary": "AWS AI Factoriesを通じてAnthropicやOpenAIのAIモデルがオンプレミス環境で利用可能になった顧客のデータセンター内で推論や処理が行われデータが学習に使われることはないClaude Managed Agentsなどのパブリックプレビュー版も公開された",
+      "headline": "AWSがAmazon Bedrock経由でオンプレミスでのAIモデル提供を開始",
+      "points": [
+        "AWS AI Factoriesを通じてAnthropicやOpenAIのAIモデルがオンプレミス環境で利用可能になった",
+        "顧客のデータセンター内で推論や処理が行われデータが学習に使われることはない",
+        "Claude Managed Agentsなどのパブリックプレビュー版も公開された"
+      ],
+      "impact": "厳格なセキュリティ要件を持つ政府機関や企業は自社のデータセンター内で高性能なAIモデルを利用できる。",
+      "glossary": [
+        {
+          "term": "オンプレミス",
+          "explanation": "自社のデータセンターやサーバー設備内にシステムを導入して運用すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-02T21:42:03.000Z",
+      "summary": "元Googleのジェフ・ディーン氏らが立ち上げたDiscovery Loopがシードラウンドで12億ドルを資金調達したラジカル・ベンチャーズとホスラ・ベンチャーズが主導しアルファベットなども参加したインフラを独自構築しAIエージェントを活用して高い生産性を実現している",
+      "headline": "ジェフ・ディーンの新興企業Discovery Loopが12億ドルを資金調達",
+      "points": [
+        "元Googleのジェフ・ディーン氏らが立ち上げたDiscovery Loopがシードラウンドで12億ドルを資金調達した",
+        "ラジカル・ベンチャーズとホスラ・ベンチャーズが主導しアルファベットなども参加した",
+        "インフラを独自構築しAIエージェントを活用して高い生産性を実現している"
+      ],
+      "impact": "関係者や投資家は科学と技術の恩恵をより早くもたらす同社の今後の動向に注目する必要がある。",
+      "glossary": [
+        {
+          "term": "シードラウンド",
+          "explanation": "起業直後や事業アイディアの段階にある企業が行う初期の資金調達のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 154,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 31073,
+    "outputTokens": 4838
+  },
+  "offline": false
+}
