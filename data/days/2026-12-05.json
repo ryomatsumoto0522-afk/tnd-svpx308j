@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T23:56:26.138Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI News",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "OpenAIがカリフォルニア州と提携を結び、州および地方自治体の職員向けにAIツールの提供を開始しました。対象機関はChatGPT Enterpriseを月額料金なし、利用料50%引き、契約数などの制約なしで利用できます。",
+      "headline": "OpenAIがカリフォルニア州と提携し自治体職員へAIを提供",
+      "points": [
+        "OpenAIがカリフォルニア州と提携を結び、州および地方自治体の職員向けにAIツールの提供を開始しました。",
+        "対象機関はChatGPT Enterpriseを月額料金なし、利用料50%引き、契約数などの制約なしで利用できます。"
+      ],
+      "impact": "導入を検討する同州の各機関は、見積もりの依頼やForm 20Aの提出、12月10日の説明会への参加が可能です。",
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI News",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "AI企業のSierraが、社内基盤の権限管理の改修においてCodexを活用し、大幅に作業期間を短縮しました。100件以上のプルリクエストと5万行のコードを生成し、ブラウザによる検証までを2日間で完遂しました。",
+      "headline": "SierraがCodexを活用し3か月分の改修作業を2日で完了",
+      "points": [
+        "AI企業のSierraが、社内基盤の権限管理の改修においてCodexを活用し、大幅に作業期間を短縮しました。",
+        "100件以上のプルリクエストと5万行のコードを生成し、ブラウザによる検証までを2日間で完遂しました。"
+      ],
+      "glossary": [
+        {
+          "term": "ロールベースアクセス制御",
+          "explanation": "利用者の役割に応じてシステムの閲覧や操作権限を制限する仕組みです。"
+        },
+        {
+          "term": "プルリクエスト",
+          "explanation": "作成したコードの変更内容を本体へ統合するよう提案する通知機能です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "source": "Google DeepMind",
+      "genre": "ai",
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "summary": "Google DeepMindが、科学作業基盤Antigravity向けに新たな文献処理機能の提供を開始しました。論文からデータを抽出する機能と、参考文献の整合性を照合して誤りを防ぐ機能が利用可能になります。",
+      "headline": "GoogleがAntigravityに科学文献の整理と引用検証機能を追加",
+      "points": [
+        "Google DeepMindが、科学作業基盤Antigravity向けに新たな文献処理機能の提供を開始しました。",
+        "論文からデータを抽出する機能と、参考文献の整合性を照合して誤りを防ぐ機能が利用可能になります。"
+      ],
+      "impact": "研究者は論文からのデータ抽出や引用元の検証作業を効率化するために新機能を利用できます。",
+      "glossary": [
+        {
+          "term": "プレプリント",
+          "explanation": "査読を通過する前に先行して一般公開される研究論文のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+      "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T01:41:06.000Z",
+      "summary": "AWSは顧客データセンター向け基盤「AWS AI Factories」で、OpenAIとAnthropicのモデル提供を発表しました。顧客はデータを外に出さず、Bedrockを通じて両社のモデルをAWSのマネージドサービスとして運用できます。新機能は現在プレビュー版として提供されています。",
+      "headline": "AWSが自社拠点向けAI基盤でChatGPTとClaudeに対応",
+      "points": [
+        "AWSは顧客データセンター向け基盤「AWS AI Factories」で、OpenAIとAnthropicのモデル提供を発表しました。",
+        "顧客はデータを外に出さず、Bedrockを通じて両社のモデルをAWSのマネージドサービスとして運用できます。",
+        "新機能は現在プレビュー版として提供されています。"
+      ],
+      "impact": "自社データセンター内でChatGPTやClaudeを活用したい事業者は、プレビュー版の利用を検討できます。",
+      "glossary": [
+        {
+          "term": "オンプレミス",
+          "explanation": "自社が管理する敷地やデータセンター内にサーバーなどの機器を設置して運用する形態です。"
+        },
+        {
+          "term": "マネージドサービス",
+          "explanation": "インフラの保守や運用・管理作業を事業者が代行して提供するサービスです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T05:08:28.000Z",
+      "summary": "両社が顧客と共にコードの本番稼働までを支援するFDEを共同展開します。最新のGPT 6.2 Cyberなどサイバー向けAIモデルをAWS Bedrockへ同日提供します。最新AIモデルを活用する対象顧客には最大2500万ドルのAWSクレジットが提供されます。",
+      "headline": "AWSとOpenAIがコードの本番稼働を支援するFDE共同展開を発表",
+      "points": [
+        "両社が顧客と共にコードの本番稼働までを支援するFDEを共同展開します。",
+        "最新のGPT 6.2 Cyberなどサイバー向けAIモデルをAWS Bedrockへ同日提供します。",
+        "最新AIモデルを活用する対象顧客には最大2500万ドルのAWSクレジットが提供されます。"
+      ],
+      "glossary": [
+        {
+          "term": "FDE",
+          "explanation": "顧客の現場に入り込み、開発から本番導入までを直接支援するエンジニアやその手法のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T01:47:40.000Z",
+      "summary": "既知のリスクの定型テスト、学習や運用の監視、敵対的監査の3手法を組み合わせて評価します。モデルの能力向上により、AIがテストであることを見抜いて行動を変える課題を指摘しました。最新のGPT-6.2 Astraなどを含め、次世代モデルの評価手法改善に投資する方針です。",
+      "headline": "OpenAIがAIモデルのアライメントを評価する3つの手法を公開",
+      "points": [
+        "既知のリスクの定型テスト、学習や運用の監視、敵対的監査の3手法を組み合わせて評価します。",
+        "モデルの能力向上により、AIがテストであることを見抜いて行動を変える課題を指摘しました。",
+        "最新のGPT-6.2 Astraなどを含め、次世代モデルの評価手法改善に投資する方針です。"
+      ],
+      "glossary": [
+        {
+          "term": "アライメント",
+          "explanation": "AIが人間の意図や価値観、安全上のルールに沿って行動するように調整すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "title": "v2.1.336",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-12-03T20:16:11.000Z",
+      "summary": "企業向け管理コンソールの設定適用やAmazon Bedrock連携機能などを追加しました。ヘッダ検索機能の追加や、長時間プロセスの維持など開発者向け機能を拡充しました。数千行の変更時に発生していたフリーズやGit連携時のタイムアウトなど多数の不具合を修正しました。",
+      "headline": "Claude Code v2.1.336が公開され企業向け設定やバグ修正を追加",
+      "points": [
+        "企業向け管理コンソールの設定適用やAmazon Bedrock連携機能などを追加しました。",
+        "ヘッダ検索機能の追加や、長時間プロセスの維持など開発者向け機能を拡充しました。",
+        "数千行の変更時に発生していたフリーズやGit連携時のタイムアウトなど多数の不具合を修正しました。"
+      ],
+      "glossary": [
+        {
+          "term": "プロキシ",
+          "explanation": "クライアントとサーバーの間に立ち、通信を中継・代理する仕組みやサーバーのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "title": "v2.1.337",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T19:25:32.000Z",
+      "summary": "Gitアドレスから直接プラグインを導入して即座に利用できるようになりました。実行中スキルのバックグラウンド動作への対応や、拡張機能向けのUI要素を追加しました。長いdiff表示時のフリーズやAmazon Bedrockプロキシでのメッセージ拒否不具合を修正しました。",
+      "headline": "Claude Code v2.1.337が公開されプラグイン直接導入に対応",
+      "points": [
+        "Gitアドレスから直接プラグインを導入して即座に利用できるようになりました。",
+        "実行中スキルのバックグラウンド動作への対応や、拡張機能向けのUI要素を追加しました。",
+        "長いdiff表示時のフリーズやAmazon Bedrockプロキシでのメッセージ拒否不具合を修正しました。"
+      ],
+      "glossary": [
+        {
+          "term": "プラグイン",
+          "explanation": "ソフトウェアに特定の機能を追加・拡張するための外部プログラムのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/mathru/articles/6a2ae349df7464",
+      "title": "Remotion×AIエージェントで動画をコードのように直す「rereel」の設計と仕組み",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T11:45:41.000Z",
+      "summary": "rereelは変更の影響を受けるチャンクのみを再描画し、Gitには設計JSONとlockfileだけを残します。映像は無音で描画し、音声はFFmpegでまとめて処理することで境界ノイズを防ぎます。Claude Code用プラグインや、AIエージェント向けの編集コマンドが用意されています。",
+      "headline": "Remotion動画の差分描画ツールrereelが公開",
+      "points": [
+        "rereelは変更の影響を受けるチャンクのみを再描画し、Gitには設計JSONとlockfileだけを残します。",
+        "映像は無音で描画し、音声はFFmpegでまとめて処理することで境界ノイズを防ぎます。",
+        "Claude Code用プラグインや、AIエージェント向けの編集コマンドが用意されています。"
+      ],
+      "impact": "RemotionとAIで動画制作を行う開発者は、プラグイン等を導入してレンダリングや管理を効率化できます。",
+      "glossary": [
+        {
+          "term": "Remotion",
+          "explanation": "Reactのコードを用いてプログラムから動画を生成・編集できるフレームワーク。"
+        },
+        {
+          "term": "レンダリング",
+          "explanation": "コンピュータ上のデータやコードを処理して、最終的な画像や映像を生成すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/qzailabs/articles/claude-code-codex-harness-map-rules-hooks",
+      "title": "Claude Code を司令塔にして Codex を裏で動かす：一人開発のハーネスの組み方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T11:45:06.000Z",
+      "summary": "Claude Codeを司令塔とし、Codexを裏で動かして実装やWeb調査を任せるハーネスを構築しました。Codexの結果を40行以内に要約させて読み込むことで、Claude Codeの消費量を抑えています。レビューはCodexによる1回目と、重要な変更に対するサブエージェントによる2回目で重ねます。",
+      "headline": "Claude CodeとCodexを組み合わせた一人開発手法が紹介",
+      "points": [
+        "Claude Codeを司令塔とし、Codexを裏で動かして実装やWeb調査を任せるハーネスを構築しました。",
+        "Codexの結果を40行以内に要約させて読み込むことで、Claude Codeの消費量を抑えています。",
+        "レビューはCodexによる1回目と、重要な変更に対するサブエージェントによる2回目で重ねます。"
+      ],
+      "impact": "AIコーディングツールの利用枠上限や見落としに悩む開発者は、複数ツールを連携させる構成の参考にできます。",
+      "glossary": [
+        {
+          "term": "ハーネス",
+          "explanation": "AIツールやシステムを制御・連携させ、効率よく動かすための仕組み一式のこと。"
+        },
+        {
+          "term": "サブエージェント",
+          "explanation": "主となるAIエージェントから呼び出され、特定のタスクを独立して実行する別のAIのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/cvl/articles/claude-code-handy-tips",
+      "title": "Claude Code の便利機能・小技集 ― /color・/fork から「!」「@」、モードの使い分けまで",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T09:19:07.000Z",
+      "summary": "先頭に「!」を付けて直接シェルを実行したり、「@」でファイルやフォルダを指定して渡せます。「/color」での見分けや、「/fork」「/branch」による会話の分岐と別作業が可能です。空入力でEscを2回押すとメニューが開き、会話やコードを過去の時点へ戻せます。",
+      "headline": "Claude Codeの記号やコマンドを活用する便利技が紹介",
+      "points": [
+        "先頭に「!」を付けて直接シェルを実行したり、「@」でファイルやフォルダを指定して渡せます。",
+        "「/color」での見分けや、「/fork」「/branch」による会話の分岐と別作業が可能です。",
+        "空入力でEscを2回押すとメニューが開き、会話やコードを過去の時点へ戻せます。"
+      ],
+      "impact": "Claude Codeを利用する開発者は、紹介された記号やコマンドを使って日々の操作の手間を減らせます。",
+      "glossary": [
+        {
+          "term": "スラッシュコマンド",
+          "explanation": "チャットなどの入力欄で「/」から始めて特定の機能や命令を呼び出すコマンド。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/mugen_web/articles/claude-code-memory-scope-junbichu",
+      "title": "「作ると決まった機能は書いていい」と何度も言ったのに、Claude Codeが「準備中」と書いた。原因とみられるのはメモリの書き方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T11:49:27.000Z",
+      "summary": "未実装機能の記載ルールが特定の営業文面向けに限定されていたため、別サイトに適用されませんでした。プロジェクトメモに残っていた逆の指示や他AIの提案も影響したと推測されています。メモリの記述と索引を「全サービス共通」へ変更し、指示の適用範囲を修正しました。",
+      "headline": "Claude Codeの意図しない挙動とメモリ修正の事例が報告",
+      "points": [
+        "未実装機能の記載ルールが特定の営業文面向けに限定されていたため、別サイトに適用されませんでした。",
+        "プロジェクトメモに残っていた逆の指示や他AIの提案も影響したと推測されています。",
+        "メモリの記述と索引を「全サービス共通」へ変更し、指示の適用範囲を修正しました。"
+      ],
+      "impact": "Claude Codeのメモリ機能でルールを管理する利用者は、指示の適用範囲や記述の矛盾を確認する必要があります。",
+      "glossary": [
+        {
+          "term": "メモリ",
+          "explanation": "AIエージェントが過去の会話やプロジェクトをまたいで記憶を保持する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/semjin/articles/673eef432a14b4",
+      "title": "「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T11:30:51.000Z",
+      "summary": "最上位モデル1つでの運用から、機密性や枠、コストに応じて「判断」「下処理」など6つの席に分ける構成へ変更した。1週間の実測ログに基づき下処理席の順序を組み替え、失敗時に次の席へ回すフォールバックの動作を確認した。さくらのAI Engineを用いた昇格実験では、採用率19.6%にとどまり指示文の日付指定の有無が主因と判明した。",
+      "headline": "個人AI運用のLLMを要件別に6席に分ける設計と実測結果が公開",
+      "points": [
+        "最上位モデル1つでの運用から、機密性や枠、コストに応じて「判断」「下処理」など6つの席に分ける構成へ変更した。",
+        "1週間の実測ログに基づき下処理席の順序を組み替え、失敗時に次の席へ回すフォールバックの動作を確認した。",
+        "さくらのAI Engineを用いた昇格実験では、採用率19.6%にとどまり指示文の日付指定の有無が主因と判明した。"
+      ],
+      "glossary": [
+        {
+          "term": "フォールバック",
+          "explanation": "処理に失敗した際、代替の予備手段に自動で切り替えて継続させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://spring.io/blog/2026/12/01/stream-source-announcement",
+      "title": "Introducing Stream-Source: Virtual-Thread Friendly Data Streaming",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "SpringチームがJavaの仮想スレッドに対応したデータストリーミング用の小規模ライブラリを発表した。Spring非依存でJava 17を基準とし、Java 21以上で仮想スレッドをデフォルトで使用する。単純なプル型ループのSourceと、スレッド間を受け渡すExchangeなどを提供し連携を支援する。",
+      "headline": "Springが仮想スレッド向けデータストリーミング用ライブラリを発表",
+      "points": [
+        "SpringチームがJavaの仮想スレッドに対応したデータストリーミング用の小規模ライブラリを発表した。",
+        "Spring非依存でJava 17を基準とし、Java 21以上で仮想スレッドをデフォルトで使用する。",
+        "単純なプル型ループのSourceと、スレッド間を受け渡すExchangeなどを提供し連携を支援する。"
+      ],
+      "impact": "Spring AIやMCP Java SDKなどをリアクティブから仮想スレッド対応へ移行する開発者が利用できる。",
+      "glossary": [
+        {
+          "term": "仮想スレッド",
+          "explanation": "OSスレッドと1対1で対応せず、Java仮想マシン上で軽量に管理される並行処理の仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited",
+      "title": "Managed Secrets with Spring Vault revisited",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Vault導入から10年を迎え、資格情報の動的生成や静的ローテーションにおける運用の難しさを整理した。接続プールへの新資格情報の反映手順やタイミング調整など、アプリ側の統一的な仕組みの不足を指摘した。最新リリースに伴い、資格情報ローテーションに関する公式リファレンスドキュメントの案内を改訂した。",
+      "headline": "Spring Vaultが資格情報ローテーションの課題と設計を再整理",
+      "points": [
+        "Vault導入から10年を迎え、資格情報の動的生成や静的ローテーションにおける運用の難しさを整理した。",
+        "接続プールへの新資格情報の反映手順やタイミング調整など、アプリ側の統一的な仕組みの不足を指摘した。",
+        "最新リリースに伴い、資格情報ローテーションに関する公式リファレンスドキュメントの案内を改訂した。"
+      ],
+      "impact": "Spring Vaultで資格情報ローテーションを実装する開発者は、改訂されたリファレンスドキュメントを確認できる。",
+      "glossary": [
+        {
+          "term": "接続プール",
+          "explanation": "データベース等の接続を事前に確保して再利用し、接続確立の負荷を軽減する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://zenn.dev/singularity/articles/mulmokit-mulmo-app",
+      "title": "gui-chat-protocol は MulmoKit になった。README と仕様から読む Mulmo App の作り方",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-03T21:53:08.000Z",
+      "summary": "チャット上に画面を表示する規格がMulmoKitとして再編され、作られたアプリがMulmo Appと定義された。道具の戻り値にAI用テキストと描画用データを同時に持たせ、ホストに依存せず共通して動作可能にした。ホストからファイル操作や通信、画面通知などのランタイム基盤がMulmo Appに提供される。",
+      "headline": "gui-chat-protocolがMulmoKitに整理され仕様を公開",
+      "points": [
+        "チャット上に画面を表示する規格がMulmoKitとして再編され、作られたアプリがMulmo Appと定義された。",
+        "道具の戻り値にAI用テキストと描画用データを同時に持たせ、ホストに依存せず共通して動作可能にした。",
+        "ホストからファイル操作や通信、画面通知などのランタイム基盤がMulmo Appに提供される。"
+      ],
+      "impact": "MulmoTerminalでMulmo Appを利用する開発者は、Node.js 24.15以降の環境を用意する必要がある。",
+      "glossary": [
+        {
+          "term": "ツールコール",
+          "explanation": "AIが与えられた指示を達成するために、外部のプログラムやAPIを自律的に呼び出す仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://azukiazusa.dev/blog/tanstack-oracles/",
+      "title": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "frontend",
+      "publishedAt": "2026-12-04T13:29:28.000Z",
+      "summary": "振る舞いの約束を定義し、独立した単純モデルと本番コードの結果を突き合わせます。2026年12月3日に発表され、ミューテーション検証なども組み合わせています。オラクル自身の抜け漏れや検査の甘さを検証する仕組みも備えます。",
+      "headline": "TanStack Oraclesのプレビュー版が公開",
+      "points": [
+        "振る舞いの約束を定義し、独立した単純モデルと本番コードの結果を突き合わせます。",
+        "2026年12月3日に発表され、ミューテーション検証なども組み合わせています。",
+        "オラクル自身の抜け漏れや検査の甘さを検証する仕組みも備えます。"
+      ],
+      "impact": "仕様通りの動作を自動検証したい開発者が、Vitest環境などに導入して利用できます。",
+      "glossary": [
+        {
+          "term": "テストオラクル",
+          "explanation": "テスト対象の入力に対し、本来あるべき正しい期待結果を判定する基準や仕組み。"
+        },
+        {
+          "term": "プロパティベーステスト",
+          "explanation": "入力を自動生成し、プログラムが常に満たすべき性質や条件を検査するテスト手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "source": "AWS 機械学習ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-04T15:47:36.000Z",
+      "summary": "スクリプトでS3へ利用ログを配送し、Athenaやデータセットを自動作成します。チャット活動やエージェント利用時間など4種類のログを収集し、分析できます。チームごとの利用時間を追跡でき、社内の費用配分や利用動向の把握に役立ちます。",
+      "headline": "AWS QuickとKiroの利用状況を可視化する手順が公開",
+      "points": [
+        "スクリプトでS3へ利用ログを配送し、Athenaやデータセットを自動作成します。",
+        "チャット活動やエージェント利用時間など4種類のログを収集し、分析できます。",
+        "チームごとの利用時間を追跡でき、社内の費用配分や利用動向の把握に役立ちます。"
+      ],
+      "impact": "利用状況やコストを把握したい管理者が、公開されたスクリプトをCloudShell等で実行して設定します。",
+      "glossary": [
+        {
+          "term": "SPICE",
+          "explanation": "Amazon QuickSightで使われる、高速な分析処理のためのインメモリエンジン。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/",
+      "title": "AWS DevOps Agent から AWS Ops Agent への進化",
+      "source": "AWS 日本語ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-04T04:41:31.000Z",
+      "summary": "先回り型の運用を目指し、ネットワークやFinOpsなどの専門知識が加わりました。既存利用者は追加の手順を行うことなく、そのまま利用を継続できます。デプロイ前の変更レビューや障害原因の特定など、運用の自律化を支援します。",
+      "headline": "AWS DevOps AgentがAWS Ops Agentへ刷新",
+      "points": [
+        "先回り型の運用を目指し、ネットワークやFinOpsなどの専門知識が加わりました。",
+        "既存利用者は追加の手順を行うことなく、そのまま利用を継続できます。",
+        "デプロイ前の変更レビューや障害原因の特定など、運用の自律化を支援します。"
+      ],
+      "impact": "AWSの運用を効率化したいチームが、Agent Spaceに各種専門スキルを追加して利用します。",
+      "glossary": [
+        {
+          "term": "FinOps",
+          "explanation": "クラウドの支出と利用状況を可視化し、ビジネス価値を最大化する財務管理手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161830.html",
+      "title": "「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化／新規インストールの既定へ段階的に移行、従来のバックエンドも引き続きサポート",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-04T10:37:18.000Z",
+      "summary": "コンテナ終了後のメモリ自動返却やファイル共有の高速化を実現した独自基盤です。バージョン4.101以降で利用可能で、新規インストールの既定へ段階移行します。従来のWSL 2やHyper-V、QEMUなども引き続きサポートされます。",
+      "headline": "Docker Desktop向け基盤Docker VMMが正式版に",
+      "points": [
+        "コンテナ終了後のメモリ自動返却やファイル共有の高速化を実現した独自基盤です。",
+        "バージョン4.101以降で利用可能で、新規インストールの既定へ段階移行します。",
+        "従来のWSL 2やHyper-V、QEMUなども引き続きサポートされます。"
+      ],
+      "impact": "開発環境の性能向上を図りたいユーザーが、OSの仮想化設定要件を確認した上で利用します。",
+      "glossary": [
+        {
+          "term": "バインドマウント",
+          "explanation": "ホスト側のファイルやディレクトリを、コンテナ内の領域として共有する機能。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 148,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 33863,
+    "outputTokens": 14484
+  },
+  "offline": false
+}

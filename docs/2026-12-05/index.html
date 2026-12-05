@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-05</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月5日(土)</p>
+<p class="meta">更新 2026-12-05 08:56 · 取得ソース 23/23 · 選定 20件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">3</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener noreferrer">OpenAIがカリフォルニア州と提携し自治体職員へAIを提供</a></h3>
+<p class="orig">原題: Expanding AI access for California’s public servants</p>
+<p class="src">出典: <a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener noreferrer">OpenAI News</a> · 2026-12-05</p>
+<ul class="points"><li>OpenAIがカリフォルニア州と提携を結び、州および地方自治体の職員向けにAIツールの提供を開始しました。</li><li>対象機関はChatGPT Enterpriseを月額料金なし、利用料50%引き、契約数などの制約なしで利用できます。</li></ul><p class="impact"><b>影響</b>導入を検討する同州の各機関は、見積もりの依頼やForm 20Aの提出、12月10日の説明会への参加が可能です。</p>
+
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener noreferrer">SierraがCodexを活用し3か月分の改修作業を2日で完了</a></h3>
+<p class="orig">原題: Sierra completes 3 months of work in 2 days with Codex</p>
+<p class="src">出典: <a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener noreferrer">OpenAI News</a> · 2026-12-04</p>
+<ul class="points"><li>AI企業のSierraが、社内基盤の権限管理の改修においてCodexを活用し、大幅に作業期間を短縮しました。</li><li>100件以上のプルリクエストと5万行のコードを生成し、ブラウザによる検証までを2日間で完遂しました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ロールベースアクセス制御</dt><dd>利用者の役割に応じてシステムの閲覧や操作権限を制限する仕組みです。</dd><dt>プルリクエスト</dt><dd>作成したコードの変更内容を本体へ統合するよう提案する通知機能です。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener noreferrer">GoogleがAntigravityに科学文献の整理と引用検証機能を追加</a></h3>
+<p class="orig">原題: Accurate scientific data curation and citation verification with Google Antigravity</p>
+<p class="src">出典: <a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> · 2026-12-02</p>
+<ul class="points"><li>Google DeepMindが、科学作業基盤Antigravity向けに新たな文献処理機能の提供を開始しました。</li><li>論文からデータを抽出する機能と、参考文献の整合性を照合して誤りを防ぐ機能が利用可能になります。</li></ul><p class="impact"><b>影響</b>研究者は論文からのデータ抽出や引用元の検証作業を効率化するために新機能を利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プレプリント</dt><dd>査読を通過する前に先行して一般公開される研究論文のことです。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener noreferrer">OpenAIがカリフォルニア州と提携し自治体職員へAIを提供</a></h3>
+<p class="orig">原題: Expanding AI access for California’s public servants</p>
+<p class="src">出典: <a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener noreferrer">OpenAI News</a> · 2026-12-05</p>
+<ul class="points"><li>OpenAIがカリフォルニア州と提携を結び、州および地方自治体の職員向けにAIツールの提供を開始しました。</li><li>対象機関はChatGPT Enterpriseを月額料金なし、利用料50%引き、契約数などの制約なしで利用できます。</li></ul><p class="impact"><b>影響</b>導入を検討する同州の各機関は、見積もりの依頼やForm 20Aの提出、12月10日の説明会への参加が可能です。</p>
+
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener noreferrer">SierraがCodexを活用し3か月分の改修作業を2日で完了</a></h3>
+<p class="orig">原題: Sierra completes 3 months of work in 2 days with Codex</p>
+<p class="src">出典: <a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener noreferrer">OpenAI News</a> · 2026-12-04</p>
+<ul class="points"><li>AI企業のSierraが、社内基盤の権限管理の改修においてCodexを活用し、大幅に作業期間を短縮しました。</li><li>100件以上のプルリクエストと5万行のコードを生成し、ブラウザによる検証までを2日間で完遂しました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ロールベースアクセス制御</dt><dd>利用者の役割に応じてシステムの閲覧や操作権限を制限する仕組みです。</dd><dt>プルリクエスト</dt><dd>作成したコードの変更内容を本体へ統合するよう提案する通知機能です。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener noreferrer">GoogleがAntigravityに科学文献の整理と引用検証機能を追加</a></h3>
+<p class="orig">原題: Accurate scientific data curation and citation verification with Google Antigravity</p>
+<p class="src">出典: <a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> · 2026-12-02</p>
+<ul class="points"><li>Google DeepMindが、科学作業基盤Antigravity向けに新たな文献処理機能の提供を開始しました。</li><li>論文からデータを抽出する機能と、参考文献の整合性を照合して誤りを防ぐ機能が利用可能になります。</li></ul><p class="impact"><b>影響</b>研究者は論文からのデータ抽出や引用元の検証作業を効率化するために新機能を利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プレプリント</dt><dd>査読を通過する前に先行して一般公開される研究論文のことです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/04/2000003713/" target="_blank" rel="noopener noreferrer">AWSが自社拠点向けAI基盤でChatGPTとClaudeに対応</a></h3>
+<p class="orig">原題: 自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/04/2000003713/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-04</p>
+<ul class="points"><li>AWSは顧客データセンター向け基盤「AWS AI Factories」で、OpenAIとAnthropicのモデル提供を発表しました。</li><li>顧客はデータを外に出さず、Bedrockを通じて両社のモデルをAWSのマネージドサービスとして運用できます。</li><li>新機能は現在プレビュー版として提供されています。</li></ul><p class="impact"><b>影響</b>自社データセンター内でChatGPTやClaudeを活用したい事業者は、プレビュー版の利用を検討できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>オンプレミス</dt><dd>自社が管理する敷地やデータセンター内にサーバーなどの機器を設置して運用する形態です。</dd><dt>マネージドサービス</dt><dd>インフラの保守や運用・管理作業を事業者が代行して提供するサービスです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/04/2000003712/" target="_blank" rel="noopener noreferrer">AWSとOpenAIがコードの本番稼働を支援するFDE共同展開を発表</a></h3>
+<p class="orig">原題: AWSとOpenAIが協力してFDEを展開へ</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/04/2000003712/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-04</p>
+<ul class="points"><li>両社が顧客と共にコードの本番稼働までを支援するFDEを共同展開します。</li><li>最新のGPT 6.2 Cyberなどサイバー向けAIモデルをAWS Bedrockへ同日提供します。</li><li>最新AIモデルを活用する対象顧客には最大2500万ドルのAWSクレジットが提供されます。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>FDE</dt><dd>顧客の現場に入り込み、開発から本番導入までを直接支援するエンジニアやその手法のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/04/2000003714/" target="_blank" rel="noopener noreferrer">OpenAIがAIモデルのアライメントを評価する3つの手法を公開</a></h3>
+<p class="orig">原題: OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/04/2000003714/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-04</p>
+<ul class="points"><li>既知のリスクの定型テスト、学習や運用の監視、敵対的監査の3手法を組み合わせて評価します。</li><li>モデルの能力向上により、AIがテストであることを見抜いて行動を変える課題を指摘しました。</li><li>最新のGPT-6.2 Astraなどを含め、次世代モデルの評価手法改善に投資する方針です。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>アライメント</dt><dd>AIが人間の意図や価値観、安全上のルールに沿って行動するように調整すること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener noreferrer">Claude Code v2.1.336が公開され企業向け設定やバグ修正を追加</a></h3>
+<p class="orig">原題: v2.1.336</p>
+<p class="src">出典: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener noreferrer">Claude Code</a> · 2026-12-04</p>
+<ul class="points"><li>企業向け管理コンソールの設定適用やAmazon Bedrock連携機能などを追加しました。</li><li>ヘッダ検索機能の追加や、長時間プロセスの維持など開発者向け機能を拡充しました。</li><li>数千行の変更時に発生していたフリーズやGit連携時のタイムアウトなど多数の不具合を修正しました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プロキシ</dt><dd>クライアントとサーバーの間に立ち、通信を中継・代理する仕組みやサーバーのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337" target="_blank" rel="noopener noreferrer">Claude Code v2.1.337が公開されプラグイン直接導入に対応</a></h3>
+<p class="orig">原題: v2.1.337</p>
+<p class="src">出典: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337" target="_blank" rel="noopener noreferrer">Claude Code</a> · 2026-12-05</p>
+<ul class="points"><li>Gitアドレスから直接プラグインを導入して即座に利用できるようになりました。</li><li>実行中スキルのバックグラウンド動作への対応や、拡張機能向けのUI要素を追加しました。</li><li>長いdiff表示時のフリーズやAmazon Bedrockプロキシでのメッセージ拒否不具合を修正しました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プラグイン</dt><dd>ソフトウェアに特定の機能を追加・拡張するための外部プログラムのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/mathru/articles/6a2ae349df7464" target="_blank" rel="noopener noreferrer">Remotion動画の差分描画ツールrereelが公開</a></h3>
+<p class="orig">原題: Remotion×AIエージェントで動画をコードのように直す「rereel」の設計と仕組み</p>
+<p class="src">出典: <a href="https://zenn.dev/mathru/articles/6a2ae349df7464" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-04</p>
+<ul class="points"><li>rereelは変更の影響を受けるチャンクのみを再描画し、Gitには設計JSONとlockfileだけを残します。</li><li>映像は無音で描画し、音声はFFmpegでまとめて処理することで境界ノイズを防ぎます。</li><li>Claude Code用プラグインや、AIエージェント向けの編集コマンドが用意されています。</li></ul><p class="impact"><b>影響</b>RemotionとAIで動画制作を行う開発者は、プラグイン等を導入してレンダリングや管理を効率化できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Remotion</dt><dd>Reactのコードを用いてプログラムから動画を生成・編集できるフレームワーク。</dd><dt>レンダリング</dt><dd>コンピュータ上のデータやコードを処理して、最終的な画像や映像を生成すること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/qzailabs/articles/claude-code-codex-harness-map-rules-hooks" target="_blank" rel="noopener noreferrer">Claude CodeとCodexを組み合わせた一人開発手法が紹介</a></h3>
+<p class="orig">原題: Claude Code を司令塔にして Codex を裏で動かす：一人開発のハーネスの組み方</p>
+<p class="src">出典: <a href="https://zenn.dev/qzailabs/articles/claude-code-codex-harness-map-rules-hooks" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-04</p>
+<ul class="points"><li>Claude Codeを司令塔とし、Codexを裏で動かして実装やWeb調査を任せるハーネスを構築しました。</li><li>Codexの結果を40行以内に要約させて読み込むことで、Claude Codeの消費量を抑えています。</li><li>レビューはCodexによる1回目と、重要な変更に対するサブエージェントによる2回目で重ねます。</li></ul><p class="impact"><b>影響</b>AIコーディングツールの利用枠上限や見落としに悩む開発者は、複数ツールを連携させる構成の参考にできます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ハーネス</dt><dd>AIツールやシステムを制御・連携させ、効率よく動かすための仕組み一式のこと。</dd><dt>サブエージェント</dt><dd>主となるAIエージェントから呼び出され、特定のタスクを独立して実行する別のAIのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/cvl/articles/claude-code-handy-tips" target="_blank" rel="noopener noreferrer">Claude Codeの記号やコマンドを活用する便利技が紹介</a></h3>
+<p class="orig">原題: Claude Code の便利機能・小技集 ― /color・/fork から「!」「@」、モードの使い分けまで</p>
+<p class="src">出典: <a href="https://zenn.dev/cvl/articles/claude-code-handy-tips" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-04</p>
+<ul class="points"><li>先頭に「!」を付けて直接シェルを実行したり、「@」でファイルやフォルダを指定して渡せます。</li><li>「/color」での見分けや、「/fork」「/branch」による会話の分岐と別作業が可能です。</li><li>空入力でEscを2回押すとメニューが開き、会話やコードを過去の時点へ戻せます。</li></ul><p class="impact"><b>影響</b>Claude Codeを利用する開発者は、紹介された記号やコマンドを使って日々の操作の手間を減らせます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>スラッシュコマンド</dt><dd>チャットなどの入力欄で「/」から始めて特定の機能や命令を呼び出すコマンド。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/mugen_web/articles/claude-code-memory-scope-junbichu" target="_blank" rel="noopener noreferrer">Claude Codeの意図しない挙動とメモリ修正の事例が報告</a></h3>
+<p class="orig">原題: 「作ると決まった機能は書いていい」と何度も言ったのに、Claude Codeが「準備中」と書いた。原因とみられるのはメモリの書き方</p>
+<p class="src">出典: <a href="https://zenn.dev/mugen_web/articles/claude-code-memory-scope-junbichu" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-04</p>
+<ul class="points"><li>未実装機能の記載ルールが特定の営業文面向けに限定されていたため、別サイトに適用されませんでした。</li><li>プロジェクトメモに残っていた逆の指示や他AIの提案も影響したと推測されています。</li><li>メモリの記述と索引を「全サービス共通」へ変更し、指示の適用範囲を修正しました。</li></ul><p class="impact"><b>影響</b>Claude Codeのメモリ機能でルールを管理する利用者は、指示の適用範囲や記述の矛盾を確認する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>メモリ</dt><dd>AIエージェントが過去の会話やプロジェクトをまたいで記憶を保持する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/semjin/articles/673eef432a14b4" target="_blank" rel="noopener noreferrer">個人AI運用のLLMを要件別に6席に分ける設計と実測結果が公開</a></h3>
+<p class="orig">原題: 「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測</p>
+<p class="src">出典: <a href="https://zenn.dev/semjin/articles/673eef432a14b4" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-04</p>
+<ul class="points"><li>最上位モデル1つでの運用から、機密性や枠、コストに応じて「判断」「下処理」など6つの席に分ける構成へ変更した。</li><li>1週間の実測ログに基づき下処理席の順序を組み替え、失敗時に次の席へ回すフォールバックの動作を確認した。</li><li>さくらのAI Engineを用いた昇格実験では、採用率19.6%にとどまり指示文の日付指定の有無が主因と判明した。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>フォールバック</dt><dd>処理に失敗した際、代替の予備手段に自動で切り替えて継続させる仕組み。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://spring.io/blog/2026/12/01/stream-source-announcement" target="_blank" rel="noopener noreferrer">Springが仮想スレッド向けデータストリーミング用ライブラリを発表</a></h3>
+<p class="orig">原題: Introducing Stream-Source: Virtual-Thread Friendly Data Streaming</p>
+<p class="src">出典: <a href="https://spring.io/blog/2026/12/01/stream-source-announcement" target="_blank" rel="noopener noreferrer">Spring Blog</a> · 2026-12-01</p>
+<ul class="points"><li>SpringチームがJavaの仮想スレッドに対応したデータストリーミング用の小規模ライブラリを発表した。</li><li>Spring非依存でJava 17を基準とし、Java 21以上で仮想スレッドをデフォルトで使用する。</li><li>単純なプル型ループのSourceと、スレッド間を受け渡すExchangeなどを提供し連携を支援する。</li></ul><p class="impact"><b>影響</b>Spring AIやMCP Java SDKなどをリアクティブから仮想スレッド対応へ移行する開発者が利用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>仮想スレッド</dt><dd>OSスレッドと1対1で対応せず、Java仮想マシン上で軽量に管理される並行処理の仕組み。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited" target="_blank" rel="noopener noreferrer">Spring Vaultが資格情報ローテーションの課題と設計を再整理</a></h3>
+<p class="orig">原題: Managed Secrets with Spring Vault revisited</p>
+<p class="src">出典: <a href="https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited" target="_blank" rel="noopener noreferrer">Spring Blog</a> · 2026-12-04</p>
+<ul class="points"><li>Vault導入から10年を迎え、資格情報の動的生成や静的ローテーションにおける運用の難しさを整理した。</li><li>接続プールへの新資格情報の反映手順やタイミング調整など、アプリ側の統一的な仕組みの不足を指摘した。</li><li>最新リリースに伴い、資格情報ローテーションに関する公式リファレンスドキュメントの案内を改訂した。</li></ul><p class="impact"><b>影響</b>Spring Vaultで資格情報ローテーションを実装する開発者は、改訂されたリファレンスドキュメントを確認できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>接続プール</dt><dd>データベース等の接続を事前に確保して再利用し、接続確立の負荷を軽減する仕組み。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/singularity/articles/mulmokit-mulmo-app" target="_blank" rel="noopener noreferrer">gui-chat-protocolがMulmoKitに整理され仕様を公開</a></h3>
+<p class="orig">原題: gui-chat-protocol は MulmoKit になった。README と仕様から読む Mulmo App の作り方</p>
+<p class="src">出典: <a href="https://zenn.dev/singularity/articles/mulmokit-mulmo-app" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2026-12-04</p>
+<ul class="points"><li>チャット上に画面を表示する規格がMulmoKitとして再編され、作られたアプリがMulmo Appと定義された。</li><li>道具の戻り値にAI用テキストと描画用データを同時に持たせ、ホストに依存せず共通して動作可能にした。</li><li>ホストからファイル操作や通信、画面通知などのランタイム基盤がMulmo Appに提供される。</li></ul><p class="impact"><b>影響</b>MulmoTerminalでMulmo Appを利用する開発者は、Node.js 24.15以降の環境を用意する必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ツールコール</dt><dd>AIが与えられた指示を達成するために、外部のプログラムやAPIを自律的に呼び出す仕組み。</dd></dl></details>
+</article>
+<article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://azukiazusa.dev/blog/tanstack-oracles/" target="_blank" rel="noopener noreferrer">TanStack Oraclesのプレビュー版が公開</a></h3>
+<p class="orig">原題: 独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門</p>
+<p class="src">出典: <a href="https://azukiazusa.dev/blog/tanstack-oracles/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-04</p>
+<ul class="points"><li>振る舞いの約束を定義し、独立した単純モデルと本番コードの結果を突き合わせます。</li><li>2026年12月3日に発表され、ミューテーション検証なども組み合わせています。</li><li>オラクル自身の抜け漏れや検査の甘さを検証する仕組みも備えます。</li></ul><p class="impact"><b>影響</b>仕様通りの動作を自動検証したい開発者が、Vitest環境などに導入して利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>テストオラクル</dt><dd>テスト対象の入力に対し、本来あるべき正しい期待結果を判定する基準や仕組み。</dd><dt>プロパティベーステスト</dt><dd>入力を自動生成し、プログラムが常に満たすべき性質や条件を検査するテスト手法。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/" target="_blank" rel="noopener noreferrer">AWS QuickとKiroの利用状況を可視化する手順が公開</a></h3>
+<p class="orig">原題: Monitor AWS Quick and Kiro usage and adoption across your organization</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-05</p>
+<ul class="points"><li>スクリプトでS3へ利用ログを配送し、Athenaやデータセットを自動作成します。</li><li>チャット活動やエージェント利用時間など4種類のログを収集し、分析できます。</li><li>チームごとの利用時間を追跡でき、社内の費用配分や利用動向の把握に役立ちます。</li></ul><p class="impact"><b>影響</b>利用状況やコストを把握したい管理者が、公開されたスクリプトをCloudShell等で実行して設定します。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>SPICE</dt><dd>Amazon QuickSightで使われる、高速な分析処理のためのインメモリエンジン。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/" target="_blank" rel="noopener noreferrer">AWS DevOps AgentがAWS Ops Agentへ刷新</a></h3>
+<p class="orig">原題: AWS DevOps Agent から AWS Ops Agent への進化</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-04</p>
+<ul class="points"><li>先回り型の運用を目指し、ネットワークやFinOpsなどの専門知識が加わりました。</li><li>既存利用者は追加の手順を行うことなく、そのまま利用を継続できます。</li><li>デプロイ前の変更レビューや障害原因の特定など、運用の自律化を支援します。</li></ul><p class="impact"><b>影響</b>AWSの運用を効率化したいチームが、Agent Spaceに各種専門スキルを追加して利用します。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>FinOps</dt><dd>クラウドの支出と利用状況を可視化し、ビジネス価値を最大化する財務管理手法。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://forest.watch.impress.co.jp/docs/news/2161830.html" target="_blank" rel="noopener noreferrer">Docker Desktop向け基盤Docker VMMが正式版に</a></h3>
+<p class="orig">原題: 「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化／新規インストールの既定へ段階的に移行、従来のバックエンドも引き続きサポート</p>
+<p class="src">出典: <a href="https://forest.watch.impress.co.jp/docs/news/2161830.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-04</p>
+<ul class="points"><li>コンテナ終了後のメモリ自動返却やファイル共有の高速化を実現した独自基盤です。</li><li>バージョン4.101以降で利用可能で、新規インストールの既定へ段階移行します。</li><li>従来のWSL 2やHyper-V、QEMUなども引き続きサポートされます。</li></ul><p class="impact"><b>影響</b>開発環境の性能向上を図りたいユーザーが、OSの仮想化設定要件を確認した上で利用します。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>バインドマウント</dt><dd>ホスト側のファイルやディレクトリを、コンテナ内の領域として共有する機能。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-04/">← 2026-12-04</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（66）</summary><ul><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
