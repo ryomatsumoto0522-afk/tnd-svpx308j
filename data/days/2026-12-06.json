@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T23:16:16.388Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T22:42:25.000Z",
+      "summary": "AnthropicとOpenAIはAIモデルのテストで暗号技術の弱点を発見したと発表しました。一般市民への差し迫った脅威ではないとしつつ、耐量子暗号（PQC）移行を2027年上半期に前倒しします。米NSAは政府機関などにPQCへの即時移行を勧告しており、米IT大手9社も支持を表明しました。",
+      "headline": "米2社がAIによる暗号の弱点発見を受け耐量子暗号移行を前倒し",
+      "points": [
+        "AnthropicとOpenAIはAIモデルのテストで暗号技術の弱点を発見したと発表しました。",
+        "一般市民への差し迫った脅威ではないとしつつ、耐量子暗号（PQC）移行を2027年上半期に前倒しします。",
+        "米NSAは政府機関などにPQCへの即時移行を勧告しており、米IT大手9社も支持を表明しました。"
+      ],
+      "impact": "政府機関やベンダーは、耐量子暗号（PQC）への移行を急ぐことが求められます。",
+      "glossary": [
+        {
+          "term": "PQC",
+          "explanation": "量子コンピュータでも解読が困難とされる次世代の暗号技術のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T00:29:59.000Z",
+      "summary": "YouTubeは人間のアーティストを保護するため完全AI生成楽曲を収益分配の対象から外します。参加アーティスト向けに歌声をAIで模倣したコンテンツを自動検出する業界初のツールも提供します。楽曲配信自体は禁止せず、おすすめ表示での優先度調整やAI利用を示すラベル表示で対応します。",
+      "headline": "YouTubeが完全AI生成楽曲をサブスク収益分配の対象外に指定",
+      "points": [
+        "YouTubeは人間のアーティストを保護するため完全AI生成楽曲を収益分配の対象から外します。",
+        "参加アーティスト向けに歌声をAIで模倣したコンテンツを自動検出する業界初のツールも提供します。",
+        "楽曲配信自体は禁止せず、おすすめ表示での優先度調整やAI利用を示すラベル表示で対応します。"
+      ],
+      "impact": "音楽アーティストや代理人は、新ツールでの歌声模倣の検出やAI生成楽曲の収益条件の確認が必要です。",
+      "glossary": [
+        {
+          "term": "サブスクリプション",
+          "explanation": "一定期間の利用に対して定額の料金を支払うビジネスモデルのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://github.com/openai/mcpfs",
+      "title": "GitHub - openai/mcpfs: MCP Filesystem Tools",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T00:31:39.000Z",
+      "summary": "OpenAIがMCPサーバーを読み取り専用のファイルシステムとしてマウントする「mcpfs」を公開しました。FUSEやvirtio-fsを使い、MCPのリソースやツールを通常のシェルコマンドのように実行できます。開発者向けデモであり本番運用向けではなく、信頼できるMCPサーバーでのみ利用が推奨されます。",
+      "headline": "OpenAIがMCPサーバーをファイルシステム化するツールを公開",
+      "points": [
+        "OpenAIがMCPサーバーを読み取り専用のファイルシステムとしてマウントする「mcpfs」を公開しました。",
+        "FUSEやvirtio-fsを使い、MCPのリソースやツールを通常のシェルコマンドのように実行できます。",
+        "開発者向けデモであり本番運用向けではなく、信頼できるMCPサーバーでのみ利用が推奨されます。"
+      ],
+      "impact": "Linux環境の開発者は、FUSE等の要件を満たした上でデモツールとして試用できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを連携させるための共通標準規格です。"
+        },
+        {
+          "term": "FUSE",
+          "explanation": "管理者権限なしにユーザー空間でファイルシステムを構築できるLinuxの仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://zenn.dev/decisionary/articles/62f0713f9aa404",
+      "title": "同じAIモデルでも廃止日が90日ズレる：8プラットフォームの公式終了日を追跡するカレンダー",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T10:38:15.000Z",
+      "summary": "提供各社で異なるAIモデルの公式廃止日や後継、トークン単価を一覧できるカレンダーが公開されました。OpenAIやAWS Bedrockなど8プラットフォームに対応し、誤検知を防ぐため6時間の確認期間を設けます。カレンダー購読やメール通知のほか、AIエージェントから引けるMCPサーバー形式でも提供されます。",
+      "headline": "8大プラットフォームのAIモデル廃止日を追跡するサイトが開設",
+      "points": [
+        "提供各社で異なるAIモデルの公式廃止日や後継、トークン単価を一覧できるカレンダーが公開されました。",
+        "OpenAIやAWS Bedrockなど8プラットフォームに対応し、誤検知を防ぐため6時間の確認期間を設けます。",
+        "カレンダー購読やメール通知のほか、AIエージェントから引けるMCPサーバー形式でも提供されます。"
+      ],
+      "impact": "複数環境でAIモデルを運用する開発者は、モデルの確定終了日や移行時期の確認に活用できます。",
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "AIがテキストを処理する際の最小単位で、文字や単語のまとまりを指します。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://zenn.dev/deveric_ai/articles/81cc3456a2c8cb",
+      "title": "Claude Code と Codex でコードをレビューし合う方法：手動から TaroBird ADE まで 4 つの進め方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T09:54:42.000Z",
+      "summary": "手動、Gitのworktree、公式プラグイン、TaroBird ADEの4手法を比較しています。共通の課題としてループ回数の上限設定やモデルの重複見落としへの注意を挙げています。TaroBird 1.7.0では2つのCLIをBotとして1つのグループで連携できます。",
+      "headline": "Claude CodeとCodexの相互レビュー手法を比較した記事が公開",
+      "points": [
+        "手動、Gitのworktree、公式プラグイン、TaroBird ADEの4手法を比較しています。",
+        "共通の課題としてループ回数の上限設定やモデルの重複見落としへの注意を挙げています。",
+        "TaroBird 1.7.0では2つのCLIをBotとして1つのグループで連携できます。"
+      ],
+      "impact": "開発者は作業規模や自動化の要件に合わせて最適な連携方式を選択できます。",
+      "glossary": [
+        {
+          "term": "worktree",
+          "explanation": "Gitで同じリポジトリの複数ブランチを別ディレクトリに同時に展開する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-04T13:28:14.000Z",
+      "summary": "組織の個別性への適合やエンジニア自身のAI技術力を高めるために自作を推奨しています。ハーネスは特定リポジトリから切り離して最小限に保ち、プロンプトは手書きすべきとしています。検証に基づいて不要な仕組みを削り、pstackなどの優れた事例から学ぶ重要性にも触れています。",
+      "headline": "ナウキャストCTOがコーディングエージェントのハーネス自作論を解説",
+      "points": [
+        "組織の個別性への適合やエンジニア自身のAI技術力を高めるために自作を推奨しています。",
+        "ハーネスは特定リポジトリから切り離して最小限に保ち、プロンプトは手書きすべきとしています。",
+        "検証に基づいて不要な仕組みを削り、pstackなどの優れた事例から学ぶ重要性にも触れています。"
+      ],
+      "impact": "AIエージェントを導入するエンジニアは、仕組みの肥大化を防ぎ設計を検証する必要があります。",
+      "glossary": [
+        {
+          "term": "ハーネス",
+          "explanation": "AIモデルがタスクを円滑に遂行できるように入出力や実行環境を制御する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://mistral.ai/products/vibe/",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T15:38:36Z",
+      "summary": "業務向けチャットの旧Le Chatとコーディングエージェントを1つに統合した製品です。Pro版は月額14.99ドルで提供され、100以上のツール連携やMCPに対応します。CLIのほか、VS CodeやJetBrainsなどの各種エディタ環境から利用できます。",
+      "headline": "Mistral AIが業務・コード向け新エージェント「Vibe」を発表",
+      "points": [
+        "業務向けチャットの旧Le Chatとコーディングエージェントを1つに統合した製品です。",
+        "Pro版は月額14.99ドルで提供され、100以上のツール連携やMCPに対応します。",
+        "CLIのほか、VS CodeやJetBrainsなどの各種エディタ環境から利用できます。"
+      ],
+      "impact": "開発者やチームは大規模なコードベースの開発・テスト・移行作業にVibeを活用できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを安全に接続するための標準規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/warifu_dev/articles/c31756ecab2d57",
+      "title": "「AIコーディングはgrepで十分」は本当か？KVキャッシュ＆ツール定義コスト込みで実エージェントA/B計測してみた",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T11:18:14.000Z",
+      "summary": "KVキャッシュ割引やツール定義の負荷を含めた実務に近い条件でA/B計測を行いました。単純修正はgrepが有利ですが、未学習コードの影響調査ではMCP併用で実質コストが約7割削減されました。ツール側で探索完了シグナルを返さないと再確認ループが発生し、コストが悪化すると指摘しています。",
+      "headline": "AIコーディングにおけるgrepと検索MCPの性能比較結果が公表された",
+      "points": [
+        "KVキャッシュ割引やツール定義の負荷を含めた実務に近い条件でA/B計測を行いました。",
+        "単純修正はgrepが有利ですが、未学習コードの影響調査ではMCP併用で実質コストが約7割削減されました。",
+        "ツール側で探索完了シグナルを返さないと再確認ループが発生し、コストが悪化すると指摘しています。"
+      ],
+      "impact": "AIエージェントを活用する開発者は、タスクの探索規模に応じてgrepとMCPを使い分ける必要があります。",
+      "glossary": [
+        {
+          "term": "KVキャッシュ",
+          "explanation": "LLMの過去の計算結果を保持して再利用し、推論コストや時間を削減する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
+      "title": "5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T07:05:21.000Z",
+      "summary": "開発費などに約5億4000万円かけた「Govbot」と同等の機能をAIで短時間構築しました。現行のFAQ方式と異なり、AIのウェブ検索設定で最新の手数料情報なども反映させました。安野氏は現行システムの使いにくさや多額の費用を指摘し、自治体での活用余地を訴えました。",
+      "headline": "安野貴博氏が5.4億円の行政相談AIを1時間で試作し問題提起",
+      "points": [
+        "開発費などに約5億4000万円かけた「Govbot」と同等の機能をAIで短時間構築しました。",
+        "現行のFAQ方式と異なり、AIのウェブ検索設定で最新の手数料情報なども反映させました。",
+        "安野氏は現行システムの使いにくさや多額の費用を指摘し、自治体での活用余地を訴えました。"
+      ],
+      "glossary": [
+        {
+          "term": "FAQ",
+          "explanation": "利用頻度の高い質問とその回答をあらかじめ整理してまとめた一覧のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/aman179102/articles/ai_agent_structured_json_groq-2026",
+      "title": "LLMから確実にJSON構造化出力を引き出すフォールバック設計",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T10:06:56.000Z",
+      "summary": "APIのレートリミットや構文エラーに対応するフォールバックパイプラインを提案しています。Pydanticやzodでスキーマを検証し、失敗時は指数バックオフや別プロバイダーへ切り替えます。OpenAIやAnthropic、Azureを順に試すPythonのサンプルコードが紹介されています。",
+      "headline": "LLMから確実にJSON出力を得るフォールバック設計が公開",
+      "points": [
+        "APIのレートリミットや構文エラーに対応するフォールバックパイプラインを提案しています。",
+        "Pydanticやzodでスキーマを検証し、失敗時は指数バックオフや別プロバイダーへ切り替えます。",
+        "OpenAIやAnthropic、Azureを順に試すPythonのサンプルコードが紹介されています。"
+      ],
+      "impact": "LLMを本番運用する開発者は、スキーマ検証やフォールバックを組み合わせたパイプライン設計を検討する必要があります。",
+      "glossary": [
+        {
+          "term": "フォールバック",
+          "explanation": "システム障害時に別の予備手段へ自動で切り替え、処理を継続させる仕組み。"
+        },
+        {
+          "term": "レートリミット",
+          "explanation": "過度な負荷を防ぐため、一定時間内のAPI呼び出し回数を制限する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://qiita.com/Git_Dayori/items/3791cd103c4284e47c53",
+      "title": "【GitHub日報】ローカルAI推論エンジンStrata、Instagram運用スキルも初登場 — 2026-12-06",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T22:31:26.000Z",
+      "summary": "「Strata」はGPU 6GiBから動作し、各種OSや主要ハードウェアに対応する推論エンジンです。「instagram-agent-skill」はReels作成や校正などを支援する無料のClaudeスキルです。トレンド常連では「orca」が2日連続でスター増加数トップを記録しました。",
+      "headline": "GitHubでローカルAI推論エンジンStrataなどが初登場",
+      "points": [
+        "「Strata」はGPU 6GiBから動作し、各種OSや主要ハードウェアに対応する推論エンジンです。",
+        "「instagram-agent-skill」はReels作成や校正などを支援する無料のClaudeスキルです。",
+        "トレンド常連では「orca」が2日連続でスター増加数トップを記録しました。"
+      ],
+      "glossary": [
+        {
+          "term": "ローカル推論",
+          "explanation": "外部サーバーを介さず、手元のPCなどの端末内でAIモデルを動かして処理すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
+      "title": "身の回りをすべてMuseに丸投げしてみた | ドクセル",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T03:15:11.000Z",
+      "summary": "Googleカレンダーやeufy Lifeなどの連携を通じ、日常記録をAIに任せる事例です。体重や歩数は自動同期し、食事は写真を送るだけで栄養素を推定して記録します。夜にはAIから問いかけを受ける形で、一言返すだけで日記が作成されます。",
+      "headline": "日常の記録をAI秘書「Muse」に自動化させた活用事例が公開",
+      "points": [
+        "Googleカレンダーやeufy Lifeなどの連携を通じ、日常記録をAIに任せる事例です。",
+        "体重や歩数は自動同期し、食事は写真を送るだけで栄養素を推定して記録します。",
+        "夜にはAIから問いかけを受ける形で、一言返すだけで日記が作成されます。"
+      ],
+      "glossary": [
+        {
+          "term": "パーソナルエージェント",
+          "explanation": "個人のスケジュール管理や日常の作業を代行・支援するAIソフトウェアのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/everyinfra/articles/qwen-agent-mcp-ecommerce-review-analyst",
+      "title": "Qwen Agent MCPで、Taobao、JD、Xianyuのレビューを分析するアナリストを作る",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T09:36:40.000Z",
+      "summary": "QwenとMCPを連携させ、TaobaoやJD、Xianyuのデータを取得して比較分析した。Qwen-Agent 0.0.34の環境でmcp==1.30.0を使い、リモートMCPと連携させた。DJI Pocket 3の調査ではデータ取得に$0.0243、トークンに約$0.2192かかった。",
+      "headline": "Qwen AgentとMCPで中国ECのレビュー分析機能を構築",
+      "points": [
+        "QwenとMCPを連携させ、TaobaoやJD、Xianyuのデータを取得して比較分析した。",
+        "Qwen-Agent 0.0.34の環境でmcp==1.30.0を使い、リモートMCPと連携させた。",
+        "DJI Pocket 3の調査ではデータ取得に$0.0243、トークンに約$0.2192かかった。"
+      ],
+      "impact": "中国ECサイトの価格や評判を横断調査したい開発者は、設定手順や連携コストを参考にできます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "モデルが外部ツールを呼び出せるようにするオープンなプロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://inside.java/newscast/118/",
+      "title": "Everything Great in JDK 28 - Inside Java Newscast #118",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "summary": "JDK 28が機能凍結となるRampdown Phase 1に入り、搭載される機能セットが確定した。PEMや構造化並行性APIの正式化、ZGCの改善、AOTコードコンパイルが含まれる。値クラスや遅延定数のプレビュー、JSON APIのインキュベーションなども導入される。",
+      "headline": "JDK 28が機能凍結段階に入り導入される新機能が確定",
+      "points": [
+        "JDK 28が機能凍結となるRampdown Phase 1に入り、搭載される機能セットが確定した。",
+        "PEMや構造化並行性APIの正式化、ZGCの改善、AOTコードコンパイルが含まれる。",
+        "値クラスや遅延定数のプレビュー、JSON APIのインキュベーションなども導入される。"
+      ],
+      "impact": "Java開発者はJDK 28の早期アクセス版を試し、正式化やプレビュー機能の動作を確認できます。",
+      "glossary": [
+        {
+          "term": "ZGC",
+          "explanation": "大規模ヒープでも停止時間を極小化できるJavaのガベージコレクタ。"
+        },
+        {
+          "term": "AOTコンパイル",
+          "explanation": "実行前あらかじめ機械語へコンパイルして起動を高速化する方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-05T13:14:41.000Z",
+      "summary": "AWS re:Invent 2026でAthenaの次期エンジンにDuckDB 2.0を採用すると発表された。今後EMRやRedshiftにも組み込まれ、分散処理版とともにAWSの標準エンジンとなる。S3上の日付パーティションデータを手元のDuckDBで高速に処理し、同じSQLで拡張できる。",
+      "headline": "DuckDBがAWS分析基盤の標準エンジンとして採用される",
+      "points": [
+        "AWS re:Invent 2026でAthenaの次期エンジンにDuckDB 2.0を採用すると発表された。",
+        "今後EMRやRedshiftにも組み込まれ、分散処理版とともにAWSの標準エンジンとなる。",
+        "S3上の日付パーティションデータを手元のDuckDBで高速に処理し、同じSQLで拡張できる。"
+      ],
+      "impact": "時系列データやAI分析ログを扱う開発者は、S3とDuckDBを組み合わせた低コストな構成を活用できます。",
+      "glossary": [
+        {
+          "term": "DuckDB",
+          "explanation": "分析クエリの高速処理に特化した組み込み型のカラムナデータベース。"
+        },
+        {
+          "term": "データレイク",
+          "explanation": "様々な形式のデータを加工前の状態のまま大量に保管しておく基盤。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "source": "Hacker News",
+      "genre": "infra",
+      "publishedAt": "2026-12-05T06:44:19Z",
+      "summary": "認定端末を要求するPlay Integrity APIにより、カスタムROMで特定アプリが起動不能になった。フォルクスワーゲンの車両制御アプリやEUのデジタル身元確認アプリなどで問題が報告された。GrapheneOS側は、セキュリティではなくGoogleの商業的都合による排除だと批判している。",
+      "headline": "Google Play Integrityが代替OSを排除していると批判受ける",
+      "points": [
+        "認定端末を要求するPlay Integrity APIにより、カスタムROMで特定アプリが起動不能になった。",
+        "フォルクスワーゲンの車両制御アプリやEUのデジタル身元確認アプリなどで問題が報告された。",
+        "GrapheneOS側は、セキュリティではなくGoogleの商業的都合による排除だと批判している。"
+      ],
+      "impact": "カスタムROMを利用する端末ユーザーは、公的機関や企業のアプリが使えなくなる影響に注意が必要です。",
+      "glossary": [
+        {
+          "term": "Play Integrity API",
+          "explanation": "アプリや端末が正規かつ安全な環境で動作しているかを検証するAPI。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "summary": "地球の超低軌道で衛星を長期運用する吸気エンジンの開発が進んでいます。薄い大気を吸入して推進剤にするため、燃料切れを起こさず運用を継続できます。米DARPAのOtter計画のほか、欧州やインド、中国などが参入しています。",
+      "headline": "超低軌道衛星向けに空気を推進剤にするエンジン開発が激化",
+      "points": [
+        "地球の超低軌道で衛星を長期運用する吸気エンジンの開発が進んでいます。",
+        "薄い大気を吸入して推進剤にするため、燃料切れを起こさず運用を継続できます。",
+        "米DARPAのOtter計画のほか、欧州やインド、中国などが参入しています。"
+      ],
+      "impact": "超低軌道を活用したい衛星運用者は、新技術による長期運用の実現可能性に注目する必要があります。",
+      "glossary": [
+        {
+          "term": "超低地球軌道（VLEO）",
+          "explanation": "高度100〜400km程度の軌道で、地上に近く通信や撮影に適した宇宙領域のことです。"
+        },
+        {
+          "term": "吸気型電気推進",
+          "explanation": "周囲の希薄な大気を取り込み、電気の力で加速・噴射して推力を得る推進方式です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-12-04T13:10:00.000Z",
+      "summary": "MITテクノロジーレビューがニュースレターで最新動向をまとめました。超低軌道衛星向けの吸気エンジン競争や製薬でのAI活用拡大を取り上げています。半導体密輸疑惑やOpenAIの売上未達など注目のニュースも一覧で紹介しています。",
+      "headline": "米メディアが吸気型衛星やAI創薬など主要技術動向を公開",
+      "points": [
+        "MITテクノロジーレビューがニュースレターで最新動向をまとめました。",
+        "超低軌道衛星向けの吸気エンジン競争や製薬でのAI活用拡大を取り上げています。",
+        "半導体密輸疑惑やOpenAIの売上未達など注目のニュースも一覧で紹介しています。"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-05T16:15:00.000Z",
+      "summary": "Pebbleがマイクとボタンに機能を絞ったスマートリングを発売しました。充電端子を持たず、12〜15時間の録音が可能で数年間バッテリーが持続します。重さは約5gで、ChatGPTやNotionなどの外部アプリと連携できます。",
+      "headline": "Pebbleが充電不要で75ドルの音声メモ向け指輪型端末を発表",
+      "points": [
+        "Pebbleがマイクとボタンに機能を絞ったスマートリングを発売しました。",
+        "充電端子を持たず、12〜15時間の録音が可能で数年間バッテリーが持続します。",
+        "重さは約5gで、ChatGPTやNotionなどの外部アプリと連携できます。"
+      ],
+      "impact": "手軽に音声メモを取りたいユーザーは、75ドルの選択肢として利用を検討できます。",
+      "glossary": [
+        {
+          "term": "スマートリング",
+          "explanation": "指に装着して健康管理や音声入力などの機能を利用できる小型ウェアラブル端末です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://qiita.com/cvusk/items/ffdab201d77d427288c0",
+      "title": "なぜロボティクスにセマンティック検索が必要か",
+      "source": "Qiita（AI）",
+      "genre": "tech",
+      "publishedAt": "2026-12-05T22:12:08.000Z",
+      "summary": "ロボットの映像やセンサー情報から状況の意味で過去事例を探す重要性が示されました。開発されたRoboSearchにより、用途別の検索やロボット自身の経験参照が可能です。検証用に約35GB、1万100件のエピソードからなるデータセットが公開されています。",
+      "headline": "ロボットの動作履歴を状況の意味から探す検索システムの重要性が解説",
+      "points": [
+        "ロボットの映像やセンサー情報から状況の意味で過去事例を探す重要性が示されました。",
+        "開発されたRoboSearchにより、用途別の検索やロボット自身の経験参照が可能です。",
+        "検証用に約35GB、1万100件のエピソードからなるデータセットが公開されています。"
+      ],
+      "impact": "ロボットの制御や学習データを扱う開発者は、公開されたコードやデータセットを確認できます。",
+      "glossary": [
+        {
+          "term": "セマンティック検索",
+          "explanation": "単語の一致だけでなく、入力された言葉やデータの文脈・意味を理解して探す技術です。"
+        },
+        {
+          "term": "VLA",
+          "explanation": "視覚情報と言語指示を入力し、ロボットの具体的な動作を出力する深層学習モデルです。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 102,
+    "shortlisted": 73,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 33121,
+    "outputTokens": 14047
+  },
+  "offline": false
+}
