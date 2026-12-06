@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-07</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月7日(月)</p>
+<p class="meta">更新 2026-12-07 08:24 · 取得ソース 23/23 · 選定 20件（候補 74件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">3</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">AnthropicとOpenAIが暗号の弱点を発見し自社の耐量子移行を前倒し</a></h3>
+<p class="orig">原題: Joint statement from Anthropic and OpenAI on recent advances in cryptography</p>
+<p class="src">出典: <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic News</a> · 2026-12-05</p>
+<ul class="points"><li>未公開AIモデルの検証中に既存暗号の数学的弱点をそれぞれ発見しました</li><li>NIST耐量子暗号標準には影響せず差し迫った脅威ではないとしています</li><li>自社システムの耐量子暗号移行の完了目標を2027年上半期に前倒しします</li></ul><p class="impact"><b>影響</b>各組織はNSAが提示した指針に沿って耐量子暗号への移行を進める必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>耐量子暗号</dt><dd>量子コンピューターでも効率的に解読されないよう設計された次世代の暗号技術。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://piyolog.hatenadiary.jp/entry/2026/12/06/182337" target="_blank" rel="noopener noreferrer">AI企業の暗号弱点発見を受け耐量子暗号への移行や規制の動きが加速</a></h3>
+<p class="orig">原題: AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog</p>
+<p class="src">出典: <a href="https://piyolog.hatenadiary.jp/entry/2026/12/06/182337" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>米AI企業が既存暗号の弱点を開示しNSAが耐量子暗号移行の加速を勧告しました</li><li>Chromeは2027年3月15日にECDSA P-256を使うCA鍵を非信頼化します</li><li>IT大手各社が米政府の方針を支持しシステムの暗号移行の前倒しを表明しました</li></ul><p class="impact"><b>影響</b>Webサイト運営者はP-256を使うCAを確認し、期日までに証明書を置き換える必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ECDSA</dt><dd>楕円曲線暗号を利用してデータの完全性や真正性を検証する電子署名技術。</dd><dt>認証局 (CA)</dt><dd>Webサイト運営者の身元などを審査し、電子証明書を発行する第三者機関。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><span class="num">3</span><a href="https://www.itmedia.co.jp/news/article/2612/07/2000003755/" target="_blank" rel="noopener noreferrer">GoogleとMozillaが耐量子暗号移行を加速しP-256を順次廃止へ</a></h3>
+<p class="orig">原題: GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/07/2000003755/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-07</p>
+<ul class="points"><li>Chromeは2027年3月15日以降にP-256採用CAの証明書を信頼対象外にします</li><li>FirefoxはPQCが使えない場合にP-256より安全なP-384を優先します</li><li>両社はWebサイト認証のPQC化に向けて新技術MTCの導入を進めています</li></ul><p class="impact"><b>影響</b>Webサイト運営者は期限までにP-256を使わない新しい電子証明書を取得して入れ替える必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>P-256</dt><dd>NISTが標準化した256ビットの鍵長を持つ代表的な楕円曲線暗号の規格。</dd><dt>Merkle Tree Certificates</dt><dd>量子計算に対応したWebサイト認証を実現するための新しい証明書仕様。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">AnthropicとOpenAIが暗号の弱点を発見し自社の耐量子移行を前倒し</a></h3>
+<p class="orig">原題: Joint statement from Anthropic and OpenAI on recent advances in cryptography</p>
+<p class="src">出典: <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic News</a> · 2026-12-05</p>
+<ul class="points"><li>未公開AIモデルの検証中に既存暗号の数学的弱点をそれぞれ発見しました</li><li>NIST耐量子暗号標準には影響せず差し迫った脅威ではないとしています</li><li>自社システムの耐量子暗号移行の完了目標を2027年上半期に前倒しします</li></ul><p class="impact"><b>影響</b>各組織はNSAが提示した指針に沿って耐量子暗号への移行を進める必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>耐量子暗号</dt><dd>量子コンピューターでも効率的に解読されないよう設計された次世代の暗号技術。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://piyolog.hatenadiary.jp/entry/2026/12/06/182337" target="_blank" rel="noopener noreferrer">AI企業の暗号弱点発見を受け耐量子暗号への移行や規制の動きが加速</a></h3>
+<p class="orig">原題: AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog</p>
+<p class="src">出典: <a href="https://piyolog.hatenadiary.jp/entry/2026/12/06/182337" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>米AI企業が既存暗号の弱点を開示しNSAが耐量子暗号移行の加速を勧告しました</li><li>Chromeは2027年3月15日にECDSA P-256を使うCA鍵を非信頼化します</li><li>IT大手各社が米政府の方針を支持しシステムの暗号移行の前倒しを表明しました</li></ul><p class="impact"><b>影響</b>Webサイト運営者はP-256を使うCAを確認し、期日までに証明書を置き換える必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ECDSA</dt><dd>楕円曲線暗号を利用してデータの完全性や真正性を検証する電子署名技術。</dd><dt>認証局 (CA)</dt><dd>Webサイト運営者の身元などを審査し、電子証明書を発行する第三者機関。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" target="_blank" rel="noopener noreferrer">GitHubがAI時代に対応したセキュリティ検証手法を提案</a></h3>
+<p class="orig">原題: How do you build securely when AI is writing more of the code?</p>
+<p class="src">出典: <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-03</p>
+<ul class="points"><li>AI生成コードの普及に伴い、GitHubでの脆弱性検知数が前年比100％増の2億件以上に達した。</li><li>PR前のローカルレビューとPR時のCodeQLやAIスキャンを組み合わせる手法を提示した。</li><li>AIスキャンはCodeQLの対象外言語やビジネスロジックの脆弱性調査を補完できる。</li></ul><p class="impact"><b>影響</b>開発者はPR作成前にローカルで/security-reviewを実行し脆弱性を修正できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>CodeQL</dt><dd>ソースコードをデータベース化してクエリで脆弱性を探す解析エンジン。</dd><dt>SQLインジェクション</dt><dd>入力値に悪意のあるSQLを含ませてデータベースを不正操作する攻撃手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/laiken/articles/20261207-tech-watch" target="_blank" rel="noopener noreferrer">AIエージェントの実行権限や状態管理に関する最新動向が整理された</a></h3>
+<p class="orig">原題: Tech Watch 2026-12-07: エージェントの境界と測定</p>
+<p class="src">出典: <a href="https://zenn.dev/laiken/articles/20261207-tech-watch" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-07</p>
+<ul class="points"><li>Claude Code v2.1.337では実行中のスキルを背後で動かす操作などが追加された。</li><li>OpenAIのdotsは進行中の仕事を確認する画面などを整え提供プランを拡大した。</li><li>外部教材などをもとにエージェントの実行権限や記憶を適切に分離する重要性が論じられた。</li></ul><p class="impact"><b>影響</b>エージェント開発者はツールの権限制限や実行状態の管理設計を見直す必要がある。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIモデルと外部のツールやデータソースを安全に接続するための共通規格。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener noreferrer">SQLiteデータを分析するDatasette Agentの紹介動画が公開</a></h3>
+<p class="orig">原題: Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</p>
+<p class="src">出典: <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener noreferrer">Simon Willison</a> · 2026-12-06</p>
+<ul class="points"><li>Datasette AgentはSQLiteデータベース内のデータ探索を支援するAIアシスタントである。</li><li>Datasette Chartsと連携してグラフの空白部分への注釈作成などを依頼できる。</li><li>プレビュー環境が公開されており、GitHub認証を行うことで試用できる。</li></ul><p class="impact"><b>影響</b>SQLiteデータを分析したいユーザーはagent.datasette.ioで試用できる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Datasette</dt><dd>SQLiteデータベースのデータを素早く閲覧・探索・公開するためのツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/zundamon_tools/articles/storybook-ai-skills-claude-code-stories" target="_blank" rel="noopener noreferrer">Storybook 11 betaでClaude Codeの画面・テスト作成連携が強化</a></h3>
+<p class="orig">原題: Storybook 11 beta のスキルと AGENTS.md で、Claude Code が作った画面にストーリーとテストまで書かせる</p>
+<p class="src">出典: <a href="https://zenn.dev/zundamon_tools/articles/storybook-ai-skills-claude-code-stories" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-07</p>
+<ul class="points"><li>Storybook 11 betaにAI向けスキル7本とAGENTS.mdの設定が追加された。</li><li>Claude Codeが既存部品の説明を参照し画面作成からストーリーとテスト作成まで行う。</li><li>automigrate skillsコマンドなどで設定がAGENTS.md等に追記される。</li></ul><p class="impact"><b>影響</b>開発者はStorybook 11 betaのスキルを導入することでUI開発の自動化を試せる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Storybook</dt><dd>UIコンポーネントを独立した環境で開発・テスト・カタログ化するツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener noreferrer">エージェントの記憶にはログ検索が有効とする検証結果が公開</a></h3>
+<p class="orig">原題: The bitter lesson for agent memory</p>
+<p class="src">出典: <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-06</p>
+<ul class="points"><li>イベントログへのSQL実行と検索が特化型記憶と同等以上の性能を示した。</li><li>既存システムは取り込み時の圧縮で有益な情報を失うと指摘している。</li><li>不変ログ上の派生ビューを活用しクエリ時に圧縮を遅らせる設計を提案。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>agentic search</dt><dd>自律型AIエージェントが自らツールを使って行う情報検索のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/meshu/articles/1fcb85d8d0b332" target="_blank" rel="noopener noreferrer">中国AIが既出27案と重複しないB2B活用案の創出に成功</a></h3>
+<p class="orig">原題: 欧米5大AIが27案を出し尽くした後、中国2大AI（Z.ai・Qwen）に「既出と被るな」でリレー続行した結果が脅威だった</p>
+<p class="src">出典: <a href="https://zenn.dev/meshu/articles/1fcb85d8d0b332" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-07</p>
+<ul class="points"><li>欧米AIが出した27案に続きZ.aiとQwenに新規活用案を提案させた。</li><li>Z.aiは財務や教育、Qwenは商流改善など各3案を重複なく提示した。</li><li>両AIともRead-Only制約を遵守し高い実務解像度を示した。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIが外部ツールやデータソースと接続するための標準プロトコル。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://note.com/seasonedegg/n/n9e159a56c1df" target="_blank" rel="noopener noreferrer">AIツールMuseに調査スキルimozuruを導入する手法が公開</a></h3>
+<p class="orig">原題: ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵</p>
+<p class="src">出典: <a href="https://note.com/seasonedegg/n/n9e159a56c1df" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>原典や一次資料を芋づる式に辿る調査スキルをMuseに追加した。</li><li>指示を出すだけでAIが安全性を確認し導入まで自動実行できた。</li><li>過去情報の誤りを正すなど通常検索より深い事実確認が可能になった。</li></ul><p class="impact"><b>影響</b>Muse利用者は指示文にスクリプト確認の一言を添えて導入を試せる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Claude Code</dt><dd>ターミナル上で動作するAnthropicの開発支援ツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://tech.speee.jp/entry/solve-once-never-again" target="_blank" rel="noopener noreferrer">SpeeeがAI向け手順書を導入し開発投資の割合を約6割に拡大</a></h3>
+<p class="orig">原題: 業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG</p>
+<p class="src">出典: <a href="https://tech.speee.jp/entry/solve-once-never-again" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>依頼対応をClaude Code経由で行い手順をSkill化した。</li><li>設計と確認方法を詰めてAI自律実行を促す運用フローを確立した。</li><li>定常業務の負担を減らし開発投資の時間を約4割から6割弱へ増やした。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>AI Ready</dt><dd>AIが指示を誤認せず自律的に作業を進められるように整った状態。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://nyosegawa.com/posts/recent-writing-and-development/" target="_blank" rel="noopener noreferrer">AIを用いた文章執筆や開発で過度な仕組み化を避ける手法が共有された</a></h3>
+<p class="orig">原題: さいきんの文章の書き方や開発方法について</p>
+<p class="src">出典: <a href="https://nyosegawa.com/posts/recent-writing-and-development/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>文章作成では下書きをAIに任せつつ、ルールを固定化せず都度手動でリライトしている。</li><li>開発では自動化の仕組みを作り込むのをやめ、Claudeアプリを中心に使用している。</li><li>調査時は自らの知識や方針を書き出してAIに渡し、サブエージェントで並列調査させている。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Coding Agent</dt><dd>コードの生成や修正、調査などの開発作業を自律的に行うAI機能。</dd><dt>ハーネス</dt><dd>ソフトウェアやAIの動作を制御し、実行や検証を支援する枠組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9" target="_blank" rel="noopener noreferrer">AIによる機能開発で初回実装のチェックリスト一致率97.6％を達成</a></h3>
+<p class="orig">原題: AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス</p>
+<p class="src">出典: <a href="https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>Web SaaSの大規模機能開発をAIエージェントに分担させる4段階の開発プロセスを整備し、運用結果を公開した。</li><li>設計をGemini 4 Neon、実装をClaudeが担当し、初回実装のチェックリスト一致率は97.6%に達した。</li><li>4つの子Issueで検証を行い、動作確認後の修正PR数はいずれも各2本に抑えられた。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Epic</dt><dd>アジャイル開発において、複数のタスクにまたがる規模の大きな機能単位のこと。</dd><dt>PR</dt><dd>変更したソースコードを本体コードへ取り込んでもらうよう開発元に依頼する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/mediba/articles/8ac621d40b67da" target="_blank" rel="noopener noreferrer">wikiの仕様書をMarkdown化しAIの探索精度を高める設計が公開</a></h3>
+<p class="orig">原題: 仕様書を、AI が読める形にした：取得・整形・振り分けの設計</p>
+<p class="src">出典: <a href="https://zenn.dev/mediba/articles/8ac621d40b67da" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>社内wikiの仕様書をAPIで取り込み、表や目次を整形したMarkdownとしてローカルに保存した。</li><li>AGENTS.mdで質問に応じた探索順や推測の禁止を定義し、Claude Code等で扱えるようにした。</li><li>各ファイルのfrontmatterにページIDを記録し、回答の根拠を人が元ページで確認可能にした。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AGENTS.md</dt><dd>AIエージェントにプロジェクトの前提や作業指示を伝えるためのファイル形式。</dd><dt>frontmatter</dt><dd>Markdownファイルの先頭に付与する、タイトルや日付などのメタデータを書く領域。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://gigazine.net/news/20261206-anything-frontend-art-direction/" target="_blank" rel="noopener noreferrer">AI向けデザインスキル「Anything Frontend Art Direction」が公開</a></h3>
+<p class="orig">原題: 無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録</p>
+<p class="src">出典: <a href="https://gigazine.net/news/20261206-anything-frontend-art-direction/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>配色や書体、構図などを題材に合わせて決められる、AIコーディングエージェント向けの無料スキルです。</li><li>247作品の書体調査データや12分野・1464項目の索引、単体HTMLで動作する作例などを収録しています。</li><li>SKILL.mdに対応したエージェントで利用可能で、制作物はMITライセンスで配布されています。</li></ul><p class="impact"><b>影響</b>SKILL.md形式に対応したAIエージェントの利用者は、本スキルを導入して商用利用や改変を行うことができます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIコーディングエージェント</dt><dd>人間の指示をもとにプログラムの記述や検証を自動で行うAIツールのことです。</dd><dt>MITライセンス</dt><dd>著作権表示を残せば商用利用や改変、再配布などを自由に行える代表的なソフトウェア許諾条件です。</dd></dl></details>
+</article>
+<article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://developer.mozilla.org/ja/docs/Web/API/TrustedHTML" target="_blank" rel="noopener noreferrer">Web APIのTrustedHTMLが主要ブラウザーで利用可能に</a></h3>
+<p class="orig">原題: TrustedHTML - Web API | MDN</p>
+<p class="src">出典: <a href="https://developer.mozilla.org/ja/docs/Web/API/TrustedHTML" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-06</p>
+<ul class="points"><li>TrustedHTMLは安全にHTMLを挿入するための信頼型APIのインターフェイスです。</li><li>2026年2月以降の最新バージョン端末やブラウザーでBaselineとして動作します。</li><li>ポリシー関数経由でのみ生成され、値の改変を防ぎXSS脆弱性を防止します。</li></ul><p class="impact"><b>影響</b>Web開発者は、DOMベースのクロスサイトスクリプティング（XSS）を防ぐ実装手法として確認できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Trusted Types</dt><dd>DOMベースのXSSを防ぐため、安全性を検証した型付きオブジェクトを要求するWeb標準技術。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/07/2000003755/" target="_blank" rel="noopener noreferrer">GoogleとMozillaが耐量子暗号移行を加速しP-256を順次廃止へ</a></h3>
+<p class="orig">原題: GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/07/2000003755/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-07</p>
+<ul class="points"><li>Chromeは2027年3月15日以降にP-256採用CAの証明書を信頼対象外にします</li><li>FirefoxはPQCが使えない場合にP-256より安全なP-384を優先します</li><li>両社はWebサイト認証のPQC化に向けて新技術MTCの導入を進めています</li></ul><p class="impact"><b>影響</b>Webサイト運営者は期限までにP-256を使わない新しい電子証明書を取得して入れ替える必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>P-256</dt><dd>NISTが標準化した256ビットの鍵長を持つ代表的な楕円曲線暗号の規格。</dd><dt>Merkle Tree Certificates</dt><dd>量子計算に対応したWebサイト認証を実現するための新しい証明書仕様。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" target="_blank" rel="noopener noreferrer">OpenSSHがML-DSA 87とECDSA P-384の複合鍵に対応</a></h3>
+<p class="orig">原題: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</p>
+<p class="src">出典: <a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-06</p>
+<ul class="points"><li>OpenSSHにML-DSA 87とECDSA P-384の複合鍵サポートが追加されました</li><li>ホスト鍵やクライアント認証鍵のパス設定に新しい鍵方式が追加されています</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ML-DSA</dt><dd>NISTが標準化した格子理論に基づいた耐量子デジタル署名アルゴリズム。</dd><dt>OpenSSH</dt><dd>ネットワーク経由で安全にリモート接続や通信を行うためのオープンソースツール。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener noreferrer">ファイザーがAIを創薬プロセス全体に導入し効率化を進める</a></h3>
+<p class="orig">原題: Here’s how AI is hijacking the drug industry from the inside</p>
+<p class="src">出典: <a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> · 2026-12-04</p>
+<ul class="points"><li>ファイザーは文書作成や安全性報告の要約など、業務のあらゆる工程でAIを活用しています。</li><li>独自モデル「FLOWR」などを導入し、後期治験に進む有望な薬の数を倍増させる計画です。</li><li>人体試験など省略できない工程があるため、AIによる変革は漸進的に進められています。</li></ul><p class="impact"><b>影響</b>製薬企業やAI創薬に携わる開発者は、業務全般への漸進的なAI組み込みとその効果に注目する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>創薬</dt><dd>新しい医薬品を探索・設計し、有効性や安全性を確認して実用化を目指す一連の研究開発活動。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener noreferrer">米Anythingが評価額1億ドル到達から約1年でアプリ構築AIを停止へ</a></h3>
+<p class="orig">原題: Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-07</p>
+<ul class="points"><li>12月11日にエディターを停止し、2027年1月4日にホスティング提供を終了します。</li><li>ユーザー資産は2027年3月4日に完全削除され、競合Replit等への移行が推奨されています。</li><li>AIエージェント基盤「Skydive」も終了し、未使用クレジットは1月4日までに返金されます。</li></ul><p class="impact"><b>影響</b>利用者は、2027年3月4日の完全削除期日までにプロジェクトのエクスポートや移行作業を行う必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>バイブコーディング</dt><dd>自然言語（英語など）で指示を出し、AIにコードを書かせてアプリを作る新しい開発手法。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/" target="_blank" rel="noopener noreferrer">米人気番組SNLがエヌビディアCEOの公聴会をパロディ化</a></h3>
+<p class="orig">原題: SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-07</p>
+<ul class="points"><li>米番組「サタデー・ナイト・ライブ」が、ジェンスン・フアンCEOの米上院公聴会をコントにしました。</li><li>ボーエン・ヤンがフアン氏を演じ、ケイト・マッキノンがウォーレン上院議員役として出演しました。</li><li>番組では今季、ダリオ・アモデイ氏やイーロン・マスク氏などIT業界の著名人を相次ぎ風刺しています。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>サタデー・ナイト・ライブ</dt><dd>米国NBC系列で長年放送されている、時事問題や有名人の風刺を特徴とする人気深夜コメディ番組。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-06/">← 2026-12-06</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（68）</summary><ul><li><a href="../2026-12-07/">2026-12-07</a></li><li><a href="../2026-12-06/">2026-12-06</a></li><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T23:24:44.839Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Anthropic News",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "summary": "未公開AIモデルの検証中に既存暗号の数学的弱点をそれぞれ発見しましたNIST耐量子暗号標準には影響せず差し迫った脅威ではないとしています自社システムの耐量子暗号移行の完了目標を2027年上半期に前倒しします",
+      "headline": "AnthropicとOpenAIが暗号の弱点を発見し自社の耐量子移行を前倒し",
+      "points": [
+        "未公開AIモデルの検証中に既存暗号の数学的弱点をそれぞれ発見しました",
+        "NIST耐量子暗号標準には影響せず差し迫った脅威ではないとしています",
+        "自社システムの耐量子暗号移行の完了目標を2027年上半期に前倒しします"
+      ],
+      "impact": "各組織はNSAが提示した指針に沿って耐量子暗号への移行を進める必要があります。",
+      "glossary": [
+        {
+          "term": "耐量子暗号",
+          "explanation": "量子コンピューターでも効率的に解読されないよう設計された次世代の暗号技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
+      "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T10:14:53.000Z",
+      "summary": "米AI企業が既存暗号の弱点を開示しNSAが耐量子暗号移行の加速を勧告しましたChromeは2027年3月15日にECDSA P-256を使うCA鍵を非信頼化しますIT大手各社が米政府の方針を支持しシステムの暗号移行の前倒しを表明しました",
+      "headline": "AI企業の暗号弱点発見を受け耐量子暗号への移行や規制の動きが加速",
+      "points": [
+        "米AI企業が既存暗号の弱点を開示しNSAが耐量子暗号移行の加速を勧告しました",
+        "Chromeは2027年3月15日にECDSA P-256を使うCA鍵を非信頼化します",
+        "IT大手各社が米政府の方針を支持しシステムの暗号移行の前倒しを表明しました"
+      ],
+      "impact": "Webサイト運営者はP-256を使うCAを確認し、期日までに証明書を置き換える必要があります。",
+      "glossary": [
+        {
+          "term": "ECDSA",
+          "explanation": "楕円曲線暗号を利用してデータの完全性や真正性を検証する電子署名技術。"
+        },
+        {
+          "term": "認証局 (CA)",
+          "explanation": "Webサイト運営者の身元などを審査し、電子証明書を発行する第三者機関。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+      "source": "ITmedia NEWS",
+      "genre": "infra",
+      "publishedAt": "2026-12-06T22:56:22.000Z",
+      "summary": "Chromeは2027年3月15日以降にP-256採用CAの証明書を信頼対象外にしますFirefoxはPQCが使えない場合にP-256より安全なP-384を優先します両社はWebサイト認証のPQC化に向けて新技術MTCの導入を進めています",
+      "headline": "GoogleとMozillaが耐量子暗号移行を加速しP-256を順次廃止へ",
+      "points": [
+        "Chromeは2027年3月15日以降にP-256採用CAの証明書を信頼対象外にします",
+        "FirefoxはPQCが使えない場合にP-256より安全なP-384を優先します",
+        "両社はWebサイト認証のPQC化に向けて新技術MTCの導入を進めています"
+      ],
+      "impact": "Webサイト運営者は期限までにP-256を使わない新しい電子証明書を取得して入れ替える必要があります。",
+      "glossary": [
+        {
+          "term": "P-256",
+          "explanation": "NISTが標準化した256ビットの鍵長を持つ代表的な楕円曲線暗号の規格。"
+        },
+        {
+          "term": "Merkle Tree Certificates",
+          "explanation": "量子計算に対応したWebサイト認証を実現するための新しい証明書仕様。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "source": "Hacker News",
+      "genre": "infra",
+      "publishedAt": "2026-12-06T05:37:18Z",
+      "summary": "OpenSSHにML-DSA 87とECDSA P-384の複合鍵サポートが追加されましたホスト鍵やクライアント認証鍵のパス設定に新しい鍵方式が追加されています",
+      "headline": "OpenSSHがML-DSA 87とECDSA P-384の複合鍵に対応",
+      "points": [
+        "OpenSSHにML-DSA 87とECDSA P-384の複合鍵サポートが追加されました",
+        "ホスト鍵やクライアント認証鍵のパス設定に新しい鍵方式が追加されています"
+      ],
+      "glossary": [
+        {
+          "term": "ML-DSA",
+          "explanation": "NISTが標準化した格子理論に基づいた耐量子デジタル署名アルゴリズム。"
+        },
+        {
+          "term": "OpenSSH",
+          "explanation": "ネットワーク経由で安全にリモート接続や通信を行うためのオープンソースツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "source": "GitHub Blog（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "summary": "AI生成コードの普及に伴い、GitHubでの脆弱性検知数が前年比100％増の2億件以上に達した。PR前のローカルレビューとPR時のCodeQLやAIスキャンを組み合わせる手法を提示した。AIスキャンはCodeQLの対象外言語やビジネスロジックの脆弱性調査を補完できる。",
+      "headline": "GitHubがAI時代に対応したセキュリティ検証手法を提案",
+      "points": [
+        "AI生成コードの普及に伴い、GitHubでの脆弱性検知数が前年比100％増の2億件以上に達した。",
+        "PR前のローカルレビューとPR時のCodeQLやAIスキャンを組み合わせる手法を提示した。",
+        "AIスキャンはCodeQLの対象外言語やビジネスロジックの脆弱性調査を補完できる。"
+      ],
+      "impact": "開発者はPR作成前にローカルで/security-reviewを実行し脆弱性を修正できる。",
+      "glossary": [
+        {
+          "term": "CodeQL",
+          "explanation": "ソースコードをデータベース化してクエリで脆弱性を探す解析エンジン。"
+        },
+        {
+          "term": "SQLインジェクション",
+          "explanation": "入力値に悪意のあるSQLを含ませてデータベースを不正操作する攻撃手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/laiken/articles/20261207-tech-watch",
+      "title": "Tech Watch 2026-12-07: エージェントの境界と測定",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T21:10:15.000Z",
+      "summary": "Claude Code v2.1.337では実行中のスキルを背後で動かす操作などが追加された。OpenAIのdotsは進行中の仕事を確認する画面などを整え提供プランを拡大した。外部教材などをもとにエージェントの実行権限や記憶を適切に分離する重要性が論じられた。",
+      "headline": "AIエージェントの実行権限や状態管理に関する最新動向が整理された",
+      "points": [
+        "Claude Code v2.1.337では実行中のスキルを背後で動かす操作などが追加された。",
+        "OpenAIのdotsは進行中の仕事を確認する画面などを整え提供プランを拡大した。",
+        "外部教材などをもとにエージェントの実行権限や記憶を適切に分離する重要性が論じられた。"
+      ],
+      "impact": "エージェント開発者はツールの権限制限や実行状態の管理設計を見直す必要がある。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを安全に接続するための共通規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "source": "Simon Willison",
+      "genre": "ai",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "summary": "Datasette AgentはSQLiteデータベース内のデータ探索を支援するAIアシスタントである。Datasette Chartsと連携してグラフの空白部分への注釈作成などを依頼できる。プレビュー環境が公開されており、GitHub認証を行うことで試用できる。",
+      "headline": "SQLiteデータを分析するDatasette Agentの紹介動画が公開",
+      "points": [
+        "Datasette AgentはSQLiteデータベース内のデータ探索を支援するAIアシスタントである。",
+        "Datasette Chartsと連携してグラフの空白部分への注釈作成などを依頼できる。",
+        "プレビュー環境が公開されており、GitHub認証を行うことで試用できる。"
+      ],
+      "impact": "SQLiteデータを分析したいユーザーはagent.datasette.ioで試用できる。",
+      "glossary": [
+        {
+          "term": "Datasette",
+          "explanation": "SQLiteデータベースのデータを素早く閲覧・探索・公開するためのツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/zundamon_tools/articles/storybook-ai-skills-claude-code-stories",
+      "title": "Storybook 11 beta のスキルと AGENTS.md で、Claude Code が作った画面にストーリーとテストまで書かせる",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T21:59:04.000Z",
+      "summary": "Storybook 11 betaにAI向けスキル7本とAGENTS.mdの設定が追加された。Claude Codeが既存部品の説明を参照し画面作成からストーリーとテスト作成まで行う。automigrate skillsコマンドなどで設定がAGENTS.md等に追記される。",
+      "headline": "Storybook 11 betaでClaude Codeの画面・テスト作成連携が強化",
+      "points": [
+        "Storybook 11 betaにAI向けスキル7本とAGENTS.mdの設定が追加された。",
+        "Claude Codeが既存部品の説明を参照し画面作成からストーリーとテスト作成まで行う。",
+        "automigrate skillsコマンドなどで設定がAGENTS.md等に追記される。"
+      ],
+      "impact": "開発者はStorybook 11 betaのスキルを導入することでUI開発の自動化を試せる。",
+      "glossary": [
+        {
+          "term": "Storybook",
+          "explanation": "UIコンポーネントを独立した環境で開発・テスト・カタログ化するツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "The bitter lesson for agent memory",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T00:06:28Z",
+      "summary": "イベントログへのSQL実行と検索が特化型記憶と同等以上の性能を示した。既存システムは取り込み時の圧縮で有益な情報を失うと指摘している。不変ログ上の派生ビューを活用しクエリ時に圧縮を遅らせる設計を提案。",
+      "headline": "エージェントの記憶にはログ検索が有効とする検証結果が公開",
+      "points": [
+        "イベントログへのSQL実行と検索が特化型記憶と同等以上の性能を示した。",
+        "既存システムは取り込み時の圧縮で有益な情報を失うと指摘している。",
+        "不変ログ上の派生ビューを活用しクエリ時に圧縮を遅らせる設計を提案。"
+      ],
+      "glossary": [
+        {
+          "term": "agentic search",
+          "explanation": "自律型AIエージェントが自らツールを使って行う情報検索のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/meshu/articles/1fcb85d8d0b332",
+      "title": "欧米5大AIが27案を出し尽くした後、中国2大AI（Z.ai・Qwen）に「既出と被るな」でリレー続行した結果が脅威だった",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T21:42:20.000Z",
+      "summary": "欧米AIが出した27案に続きZ.aiとQwenに新規活用案を提案させた。Z.aiは財務や教育、Qwenは商流改善など各3案を重複なく提示した。両AIともRead-Only制約を遵守し高い実務解像度を示した。",
+      "headline": "中国AIが既出27案と重複しないB2B活用案の創出に成功",
+      "points": [
+        "欧米AIが出した27案に続きZ.aiとQwenに新規活用案を提案させた。",
+        "Z.aiは財務や教育、Qwenは商流改善など各3案を重複なく提示した。",
+        "両AIともRead-Only制約を遵守し高い実務解像度を示した。"
+      ],
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIが外部ツールやデータソースと接続するための標準プロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://note.com/seasonedegg/n/n9e159a56c1df",
+      "title": "ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T04:34:05.000Z",
+      "summary": "原典や一次資料を芋づる式に辿る調査スキルをMuseに追加した。指示を出すだけでAIが安全性を確認し導入まで自動実行できた。過去情報の誤りを正すなど通常検索より深い事実確認が可能になった。",
+      "headline": "AIツールMuseに調査スキルimozuruを導入する手法が公開",
+      "points": [
+        "原典や一次資料を芋づる式に辿る調査スキルをMuseに追加した。",
+        "指示を出すだけでAIが安全性を確認し導入まで自動実行できた。",
+        "過去情報の誤りを正すなど通常検索より深い事実確認が可能になった。"
+      ],
+      "impact": "Muse利用者は指示文にスクリプト確認の一言を添えて導入を試せる。",
+      "glossary": [
+        {
+          "term": "Claude Code",
+          "explanation": "ターミナル上で動作するAnthropicの開発支援ツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://tech.speee.jp/entry/solve-once-never-again",
+      "title": "業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T02:31:23.000Z",
+      "summary": "依頼対応をClaude Code経由で行い手順をSkill化した。設計と確認方法を詰めてAI自律実行を促す運用フローを確立した。定常業務の負担を減らし開発投資の時間を約4割から6割弱へ増やした。",
+      "headline": "SpeeeがAI向け手順書を導入し開発投資の割合を約6割に拡大",
+      "points": [
+        "依頼対応をClaude Code経由で行い手順をSkill化した。",
+        "設計と確認方法を詰めてAI自律実行を促す運用フローを確立した。",
+        "定常業務の負担を減らし開発投資の時間を約4割から6割弱へ増やした。"
+      ],
+      "glossary": [
+        {
+          "term": "AI Ready",
+          "explanation": "AIが指示を誤認せず自律的に作業を進められるように整った状態。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://nyosegawa.com/posts/recent-writing-and-development/",
+      "title": "さいきんの文章の書き方や開発方法について",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T13:07:19.000Z",
+      "summary": "文章作成では下書きをAIに任せつつ、ルールを固定化せず都度手動でリライトしている。開発では自動化の仕組みを作り込むのをやめ、Claudeアプリを中心に使用している。調査時は自らの知識や方針を書き出してAIに渡し、サブエージェントで並列調査させている。",
+      "headline": "AIを用いた文章執筆や開発で過度な仕組み化を避ける手法が共有された",
+      "points": [
+        "文章作成では下書きをAIに任せつつ、ルールを固定化せず都度手動でリライトしている。",
+        "開発では自動化の仕組みを作り込むのをやめ、Claudeアプリを中心に使用している。",
+        "調査時は自らの知識や方針を書き出してAIに渡し、サブエージェントで並列調査させている。"
+      ],
+      "glossary": [
+        {
+          "term": "Coding Agent",
+          "explanation": "コードの生成や修正、調査などの開発作業を自律的に行うAI機能。"
+        },
+        {
+          "term": "ハーネス",
+          "explanation": "ソフトウェアやAIの動作を制御し、実行や検証を支援する枠組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
+      "title": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T04:59:58.000Z",
+      "summary": "Web SaaSの大規模機能開発をAIエージェントに分担させる4段階の開発プロセスを整備し、運用結果を公開した。設計をGemini 4 Neon、実装をClaudeが担当し、初回実装のチェックリスト一致率は97.6%に達した。4つの子Issueで検証を行い、動作確認後の修正PR数はいずれも各2本に抑えられた。",
+      "headline": "AIによる機能開発で初回実装のチェックリスト一致率97.6％を達成",
+      "points": [
+        "Web SaaSの大規模機能開発をAIエージェントに分担させる4段階の開発プロセスを整備し、運用結果を公開した。",
+        "設計をGemini 4 Neon、実装をClaudeが担当し、初回実装のチェックリスト一致率は97.6%に達した。",
+        "4つの子Issueで検証を行い、動作確認後の修正PR数はいずれも各2本に抑えられた。"
+      ],
+      "glossary": [
+        {
+          "term": "Epic",
+          "explanation": "アジャイル開発において、複数のタスクにまたがる規模の大きな機能単位のこと。"
+        },
+        {
+          "term": "PR",
+          "explanation": "変更したソースコードを本体コードへ取り込んでもらうよう開発元に依頼する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-06T04:59:44.000Z",
+      "summary": "社内wikiの仕様書をAPIで取り込み、表や目次を整形したMarkdownとしてローカルに保存した。AGENTS.mdで質問に応じた探索順や推測の禁止を定義し、Claude Code等で扱えるようにした。各ファイルのfrontmatterにページIDを記録し、回答の根拠を人が元ページで確認可能にした。",
+      "headline": "wikiの仕様書をMarkdown化しAIの探索精度を高める設計が公開",
+      "points": [
+        "社内wikiの仕様書をAPIで取り込み、表や目次を整形したMarkdownとしてローカルに保存した。",
+        "AGENTS.mdで質問に応じた探索順や推測の禁止を定義し、Claude Code等で扱えるようにした。",
+        "各ファイルのfrontmatterにページIDを記録し、回答の根拠を人が元ページで確認可能にした。"
+      ],
+      "glossary": [
+        {
+          "term": "AGENTS.md",
+          "explanation": "AIエージェントにプロジェクトの前提や作業指示を伝えるためのファイル形式。"
+        },
+        {
+          "term": "frontmatter",
+          "explanation": "Markdownファイルの先頭に付与する、タイトルや日付などのメタデータを書く領域。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://gigazine.net/news/20261206-anything-frontend-art-direction/",
+      "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "frontend",
+      "publishedAt": "2026-12-06T09:06:52.000Z",
+      "summary": "配色や書体、構図などを題材に合わせて決められる、AIコーディングエージェント向けの無料スキルです。247作品の書体調査データや12分野・1464項目の索引、単体HTMLで動作する作例などを収録しています。SKILL.mdに対応したエージェントで利用可能で、制作物はMITライセンスで配布されています。",
+      "headline": "AI向けデザインスキル「Anything Frontend Art Direction」が公開",
+      "points": [
+        "配色や書体、構図などを題材に合わせて決められる、AIコーディングエージェント向けの無料スキルです。",
+        "247作品の書体調査データや12分野・1464項目の索引、単体HTMLで動作する作例などを収録しています。",
+        "SKILL.mdに対応したエージェントで利用可能で、制作物はMITライセンスで配布されています。"
+      ],
+      "impact": "SKILL.md形式に対応したAIエージェントの利用者は、本スキルを導入して商用利用や改変を行うことができます。",
+      "glossary": [
+        {
+          "term": "AIコーディングエージェント",
+          "explanation": "人間の指示をもとにプログラムの記述や検証を自動で行うAIツールのことです。"
+        },
+        {
+          "term": "MITライセンス",
+          "explanation": "著作権表示を残せば商用利用や改変、再配布などを自由に行える代表的なソフトウェア許諾条件です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://developer.mozilla.org/ja/docs/Web/API/TrustedHTML",
+      "title": "TrustedHTML - Web API | MDN",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "frontend",
+      "publishedAt": "2026-12-06T09:15:27.000Z",
+      "summary": "TrustedHTMLは安全にHTMLを挿入するための信頼型APIのインターフェイスです。2026年2月以降の最新バージョン端末やブラウザーでBaselineとして動作します。ポリシー関数経由でのみ生成され、値の改変を防ぎXSS脆弱性を防止します。",
+      "headline": "Web APIのTrustedHTMLが主要ブラウザーで利用可能に",
+      "points": [
+        "TrustedHTMLは安全にHTMLを挿入するための信頼型APIのインターフェイスです。",
+        "2026年2月以降の最新バージョン端末やブラウザーでBaselineとして動作します。",
+        "ポリシー関数経由でのみ生成され、値の改変を防ぎXSS脆弱性を防止します。"
+      ],
+      "impact": "Web開発者は、DOMベースのクロスサイトスクリプティング（XSS）を防ぐ実装手法として確認できます。",
+      "glossary": [
+        {
+          "term": "Trusted Types",
+          "explanation": "DOMベースのXSSを防ぐため、安全性を検証した型付きオブジェクトを要求するWeb標準技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 25,
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "summary": "ファイザーは文書作成や安全性報告の要約など、業務のあらゆる工程でAIを活用しています。独自モデル「FLOWR」などを導入し、後期治験に進む有望な薬の数を倍増させる計画です。人体試験など省略できない工程があるため、AIによる変革は漸進的に進められています。",
+      "headline": "ファイザーがAIを創薬プロセス全体に導入し効率化を進める",
+      "points": [
+        "ファイザーは文書作成や安全性報告の要約など、業務のあらゆる工程でAIを活用しています。",
+        "独自モデル「FLOWR」などを導入し、後期治験に進む有望な薬の数を倍増させる計画です。",
+        "人体試験など省略できない工程があるため、AIによる変革は漸進的に進められています。"
+      ],
+      "impact": "製薬企業やAI創薬に携わる開発者は、業務全般への漸進的なAI組み込みとその効果に注目する必要があります。",
+      "glossary": [
+        {
+          "term": "創薬",
+          "explanation": "新しい医薬品を探索・設計し、有効性や安全性を確認して実用化を目指す一連の研究開発活動。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 26,
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "summary": "12月11日にエディターを停止し、2027年1月4日にホスティング提供を終了します。ユーザー資産は2027年3月4日に完全削除され、競合Replit等への移行が推奨されています。AIエージェント基盤「Skydive」も終了し、未使用クレジットは1月4日までに返金されます。",
+      "headline": "米Anythingが評価額1億ドル到達から約1年でアプリ構築AIを停止へ",
+      "points": [
+        "12月11日にエディターを停止し、2027年1月4日にホスティング提供を終了します。",
+        "ユーザー資産は2027年3月4日に完全削除され、競合Replit等への移行が推奨されています。",
+        "AIエージェント基盤「Skydive」も終了し、未使用クレジットは1月4日までに返金されます。"
+      ],
+      "impact": "利用者は、2027年3月4日の完全削除期日までにプロジェクトのエクスポートや移行作業を行う必要があります。",
+      "glossary": [
+        {
+          "term": "バイブコーディング",
+          "explanation": "自然言語（英語など）で指示を出し、AIにコードを書かせてアプリを作る新しい開発手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 27,
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "summary": "米番組「サタデー・ナイト・ライブ」が、ジェンスン・フアンCEOの米上院公聴会をコントにしました。ボーエン・ヤンがフアン氏を演じ、ケイト・マッキノンがウォーレン上院議員役として出演しました。番組では今季、ダリオ・アモデイ氏やイーロン・マスク氏などIT業界の著名人を相次ぎ風刺しています。",
+      "headline": "米人気番組SNLがエヌビディアCEOの公聴会をパロディ化",
+      "points": [
+        "米番組「サタデー・ナイト・ライブ」が、ジェンスン・フアンCEOの米上院公聴会をコントにしました。",
+        "ボーエン・ヤンがフアン氏を演じ、ケイト・マッキノンがウォーレン上院議員役として出演しました。",
+        "番組では今季、ダリオ・アモデイ氏やイーロン・マスク氏などIT業界の著名人を相次ぎ風刺しています。"
+      ],
+      "glossary": [
+        {
+          "term": "サタデー・ナイト・ライブ",
+          "explanation": "米国NBC系列で長年放送されている、時事問題や有名人の風刺を特徴とする人気深夜コメディ番組。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 93,
+    "shortlisted": 74,
+    "bodyFailures": 3,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 38914,
+    "outputTokens": 16578
+  },
+  "offline": false
+}
