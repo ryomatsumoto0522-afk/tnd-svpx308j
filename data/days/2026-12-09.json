@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T02:40:04.148Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+      "title": "Anthropic、「Claude」での暗号解読を禁止",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T22:32:55.000Z",
+      "summary": "暗号を破る手法の開発や安全性の前提となる数学問題の解決を禁止した。保護措置はClaude Opus 5.5などですでに稼働し全顧客に適用される。整数論などの研究が誤って遮断される場合があり改善を続けるとしている。",
+      "headline": "AnthropicがClaudeでの暗号解読や関連研究の利用を禁止した",
+      "points": [
+        "暗号を破る手法の開発や安全性の前提となる数学問題の解決を禁止した。",
+        "保護措置はClaude Opus 5.5などですでに稼働し全顧客に適用される。",
+        "整数論などの研究が誤って遮断される場合があり改善を続けるとしている。"
+      ],
+      "impact": "暗号の設計や数学研究を行うユーザーは、正規の作業が誤って遮断される可能性に注意が必要です。",
+      "glossary": [
+        {
+          "term": "耐量子暗号",
+          "explanation": "量子コンピューターでも解読が困難な、次世代の暗号技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T23:45:00.000Z",
+      "summary": "生成画像の要素ごとの精密な編集やレイヤー分割補完に対応した。Geminiアプリで無料プランを含む18歳以上の全利用者が使える。最大8Kまでのアップスケーリングや透明背景の生成にも対応する。",
+      "headline": "Googleが画像生成AI「Nano Banana 3」を発表した",
+      "points": [
+        "生成画像の要素ごとの精密な編集やレイヤー分割補完に対応した。",
+        "Geminiアプリで無料プランを含む18歳以上の全利用者が使える。",
+        "最大8Kまでのアップスケーリングや透明背景の生成にも対応する。"
+      ],
+      "impact": "GeminiやGoogle検索の利用者は、無料枠を含む各ツールで新しい画像生成・編集機能を利用できます。",
+      "glossary": [
+        {
+          "term": "アップスケーリング",
+          "explanation": "低解像度の画像を、AIなどを用いて高解像度に変換する技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+      "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T07:40:08.000Z",
+      "summary": "アプリ「ワンバンク」で最大10万円まで入金して利用できる。利用上限設定や即時通知、再発行により意図しない支払いを防ぐ。カード発行は月3回まで無料で、4回目以降は1枚300円かかる。",
+      "headline": "スマートバンクがAIエージェント専用プリペイドカードを提供開始",
+      "points": [
+        "アプリ「ワンバンク」で最大10万円まで入金して利用できる。",
+        "利用上限設定や即時通知、再発行により意図しない支払いを防ぐ。",
+        "カード発行は月3回まで無料で、4回目以降は1枚300円かかる。"
+      ],
+      "impact": "AIエージェントに買い物を任せたいユーザーは、事前に残高や利用上限を設定した専用カードを発行して利用します。",
+      "glossary": [
+        {
+          "term": "バーチャルカード",
+          "explanation": "プラスチックカードを発行せず、番号情報のみをデジタルで提供する決済カード。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://aws.amazon.com/jp/blogs/news/workflow-context-for-ai-agents-with-smartsheet-mcp-on-aws/",
+      "title": "AWS 上の Smartsheet MCP で AI エージェントにワークフローのコンテキストを提供する",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T07:45:47.000Z",
+      "summary": "AIが自然言語でSmartsheetのデータを読み書き・管理できる。AWS QuickやKiro IDEなどのMCPクライアントから接続して利用する。シートや行などを操作するツールを40種類以上提供している。",
+      "headline": "SmartsheetがAIエージェント連携用のMCPサーバーを公開",
+      "points": [
+        "AIが自然言語でSmartsheetのデータを読み書き・管理できる。",
+        "AWS QuickやKiro IDEなどのMCPクライアントから接続して利用する。",
+        "シートや行などを操作するツールを40種類以上提供している。"
+      ],
+      "impact": "Smartsheetの対象プランやAWSを利用するチームは、QuickやKiroと連携してタスク管理を自動化できます。",
+      "glossary": [
+        {
+          "term": "Model Context Protocol",
+          "explanation": "AIモデルが外部のデータやツールと安全に連携するための共通規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/",
+      "title": "AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T07:45:37.000Z",
+      "summary": "検索時のACL事前絞り込みとデータ元へのリアルタイム検証を組み合わせました。ユーザーの代理認証で元のデータソースに直接問い合わせて権限を確認します。権限変更が即座に回答へ反映され、同期の遅れによる情報漏洩を防ぎます。",
+      "headline": "AWSがRAG検索で権限をリアルタイム検証する仕組みを導入",
+      "points": [
+        "検索時のACL事前絞り込みとデータ元へのリアルタイム検証を組み合わせました。",
+        "ユーザーの代理認証で元のデータソースに直接問い合わせて権限を確認します。",
+        "権限変更が即座に回答へ反映され、同期の遅れによる情報漏洩を防ぎます。"
+      ],
+      "impact": "機密文書を扱うRAGを運用する管理者は、対応データソースでのリアルタイム検証の活用を検討できます。",
+      "glossary": [
+        {
+          "term": "RAG",
+          "explanation": "外部の文書データを検索して最新知識をAIの回答に活用する手法。"
+        },
+        {
+          "term": "ACL",
+          "explanation": "ドキュメントやファイルごとに閲覧や編集の権限を定めた一覧表。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-07T16:54:18.000Z",
+      "summary": "AgentCore Gatewayが認証トークンの保管や自動更新、リクエスト署名を代行します。ユーザーOAuth、マシン間OAuth、IAMロール署名の3方式に対応します。利用にはMCPプロトコルバージョン2025-11-25のゲートウェイが必要です。",
+      "headline": "AWSがAIエージェント向け認証一元化ゲートウェイを提供",
+      "points": [
+        "AgentCore Gatewayが認証トークンの保管や自動更新、リクエスト署名を代行します。",
+        "ユーザーOAuth、マシン間OAuth、IAMロール署名の3方式に対応します。",
+        "利用にはMCPプロトコルバージョン2025-11-25のゲートウェイが必要です。"
+      ],
+      "impact": "複数サービスと連携するAIエージェントを開発するエンジニアは、ゲートウェイのバージョンや認証設定の確認が必要です。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIエージェントが外部ツールやデータソースを呼び出すための標準規格。"
+        },
+        {
+          "term": "OAuth",
+          "explanation": "パスワードを渡さずに別サービスへのアクセス権限を安全に委託する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-101/",
+      "title": "株式会社ワン・オー・ワン様の Amazon Bedrock AgentCore Runtime 活用事例「人事データの権限設計を崩さずにスキルナビを MCP 対応」",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T03:54:57.000Z",
+      "summary": "スキルナビのMCPサーバーをAgentCore Runtimeで稼働させ外部AIと連携しました。AI専用の権限は作らず、既存APIとCognitoで権限管理を統一しました。AWS Fargate移行なども進め、プロトタイプ作成期間が数か月から1週間に短縮されました。",
+      "headline": "ワン・オー・ワンが権限を維持したまま人事SaaSをMCP対応",
+      "points": [
+        "スキルナビのMCPサーバーをAgentCore Runtimeで稼働させ外部AIと連携しました。",
+        "AI専用の権限は作らず、既存APIとCognitoで権限管理を統一しました。",
+        "AWS Fargate移行なども進め、プロトタイプ作成期間が数か月から1週間に短縮されました。"
+      ],
+      "impact": "既存の厳格な権限モデルを保ちつつSaaSのMCP対応を進めたい開発者は、API側に認可を集約する設計を参考にできます。",
+      "glossary": [
+        {
+          "term": "AWS Fargate",
+          "explanation": "サーバー管理やパッチ適用を行わずにコンテナを実行できるサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-07T16:15:32.000Z",
+      "summary": "AgentCoreの強化学習ツールキットを用い、特化型データベースエージェントを学習させました。評価用質問138件での精度が47.8%から73.2%に向上しました。学習済みエージェントをMCPツール化し、上位モデルのトークン消費量を75%削減しました。",
+      "headline": "AWSが強化学習で生物医学DBエージェントの精度を向上",
+      "points": [
+        "AgentCoreの強化学習ツールキットを用い、特化型データベースエージェントを学習させました。",
+        "評価用質問138件での精度が47.8%から73.2%に向上しました。",
+        "学習済みエージェントをMCPツール化し、上位モデルのトークン消費量を75%削減しました。"
+      ],
+      "impact": "生物医学データを扱うAIシステム開発者は、公開されたMCPツールや学習レシピを自社エージェントに組み込んで利用できます。",
+      "glossary": [
+        {
+          "term": "強化学習",
+          "explanation": "AIが試行錯誤を通じて望ましい行動パターンを自律的に学習する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "title": "Unhobbling agent harnesses / claude.dev Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T19:20:05.000Z",
+      "summary": "高性能なモデルでは過去のベストプラクティスがコスト増加を招くアンチパターンになると指摘しています。検証指示の付与でコストが約23%、全ツール呼び出しのレビューで約89%増加した事例が示されました。問題の検出と修正を支援するharness-auditなどの監査コマンドが提供されています。",
+      "headline": "Claudeの進化に伴い不要な指示構造を省く指針が公開",
+      "points": [
+        "高性能なモデルでは過去のベストプラクティスがコスト増加を招くアンチパターンになると指摘しています。",
+        "検証指示の付与でコストが約23%、全ツール呼び出しのレビューで約89%増加した事例が示されました。",
+        "問題の検出と修正を支援するharness-auditなどの監査コマンドが提供されています。"
+      ],
+      "impact": "Claudeを用いたエージェント開発者は、既存の過剰な検証プロンプトや中間レビューを見直す必要があります。",
+      "glossary": [
+        {
+          "term": "agent harness",
+          "explanation": "AIエージェントに指示や制約を与えて動作を制御・補助する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/naozi/articles/41fbc388e15e1d",
+      "title": "AI エージェントの提案を 100 件さばいた。止まったのは「ルール」より「権限設定」だった",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T22:55:05.000Z",
+      "summary": "Claude Codeで個人開発を運用し、決裁書100件中92件を承認、5件を却下した実績が振り返られました。行動を実際に制御したのは指示文ではなくツールの権限設定であり、設定とのずれが露呈しました。決裁者がボトルネック化することを防ぐため、一部の発信業務などを包括承認に切り替えています。",
+      "headline": "AI運用の100件決裁を通じ権限設定の重要性が共有",
+      "points": [
+        "Claude Codeで個人開発を運用し、決裁書100件中92件を承認、5件を却下した実績が振り返られました。",
+        "行動を実際に制御したのは指示文ではなくツールの権限設定であり、設定とのずれが露呈しました。",
+        "決裁者がボトルネック化することを防ぐため、一部の発信業務などを包括承認に切り替えています。"
+      ],
+      "impact": "自律型AIエージェントを長期運用する開発者は、自然言語の指示だけでなく実行権限の制御を設定する必要があります。",
+      "glossary": [
+        {
+          "term": "Claude Code",
+          "explanation": "ターミナル上で自律的にコード編集やコマンド実行を行うAI開発支援ツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/soratotent/articles/ai-guardrails-claude-md",
+      "title": "コードを読めない人が、AIに「決めたこと」を守らせる仕組み — CLAUDE.md・テスト・push の止め方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T22:21:49.000Z",
+      "summary": "CLAUDE.md、テスト、Gitフックと設定、CIの4段階でAIの逸脱を防ぐ構成が解説されました。正しさの判定が難しい非エンジニアでも、「出してはいけない値が出ないか」のテストで検証できます。mainブランチへの直接pushを防ぐため、Gitフックに加えてAIツールの拒否設定を併用しています。",
+      "headline": "非エンジニアがAIに規約を守らせる4段階の仕組みを公開",
+      "points": [
+        "CLAUDE.md、テスト、Gitフックと設定、CIの4段階でAIの逸脱を防ぐ構成が解説されました。",
+        "正しさの判定が難しい非エンジニアでも、「出してはいけない値が出ないか」のテストで検証できます。",
+        "mainブランチへの直接pushを防ぐため、Gitフックに加えてAIツールの拒否設定を併用しています。"
+      ],
+      "impact": "コードが読めない非エンジニアの開発者は、AIの勝手な変更を防ぐためにテストや実行制限の多重化を検討できます。",
+      "glossary": [
+        {
+          "term": "CI",
+          "explanation": "ソースコードの変更時にテストやビルドを自動実行して品質を保つ仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/ryasabi/articles/c176bf718a51e4",
+      "title": "監査知識ゼロの私が、AIエージェントに「入れる前に監査」させている話",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T20:34:36.000Z",
+      "summary": "外部skillやMCPサーバーの導入前に、エージェント自身にコードを実行せず読ませて監査させます。通信先や認証情報、同梱の指示文などをチェックし、条件付きOKなど3段階で判定します。5段階の監査手順をテンプレート化した「muse-audit-first」が公開されました。",
+      "headline": "AIツール導入前にエージェント自身で監査する運用が公開",
+      "points": [
+        "外部skillやMCPサーバーの導入前に、エージェント自身にコードを実行せず読ませて監査させます。",
+        "通信先や認証情報、同梱の指示文などをチェックし、条件付きOKなど3段階で判定します。",
+        "5段階の監査手順をテンプレート化した「muse-audit-first」が公開されました。"
+      ],
+      "impact": "外部のエージェント用ツールやskillを導入する利用者は、実行前に静的チェックを挟む運用を適用できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを接続するための統一的な通信規約。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://qiita.com/wqtfdmscd/items/bc1a6ec5a45deafd48cc",
+      "title": "MiniMax H3 Lite（海螺 3）動画生成 API の料金実測と実装ガイド：480P $0.01/秒・768P $0.02/秒（公式比 50〜60% 低）",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-09T01:46:35.000Z",
+      "summary": "MiniMax H3 Liteの主要APIプラットフォームにおける実料金や特徴が比較されました。APIMODELSでは480Pが1秒0.01ドル、768Pが0.02ドルで、参照画像追加課金がありません。1つのエンドポイントでテキスト生成やリップシンクなど4つのモードに自動切替できます。",
+      "headline": "MiniMax H3 Lite動画生成APIの料金比較と実装例が公開",
+      "points": [
+        "MiniMax H3 Liteの主要APIプラットフォームにおける実料金や特徴が比較されました。",
+        "APIMODELSでは480Pが1秒0.01ドル、768Pが0.02ドルで、参照画像追加課金がありません。",
+        "1つのエンドポイントでテキスト生成やリップシンクなど4つのモードに自動切替できます。"
+      ],
+      "impact": "MiniMax H3 LiteのAPIを利用する開発者は、用途やコストに応じて提供元を検討できます。",
+      "glossary": [
+        {
+          "term": "リップシンク",
+          "explanation": "音声に合わせて映像内の人物などの唇の動きを一致させる技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-08T20:25:16.000Z",
+      "summary": "新規および既存の全Cloudflareプロジェクトで推奨となるCLI「cf」1.0が公開されました。2,900以上のコマンドを備え、APIスキーマから生成された構造化JSONを出力します。TypeScriptによる設定ファイルに対応し、ViteやRolldownを標準で統合しています。",
+      "headline": "Cloudflareの公式CLIツール「cf」1.0が正式公開",
+      "points": [
+        "新規および既存の全Cloudflareプロジェクトで推奨となるCLI「cf」1.0が公開されました。",
+        "2,900以上のコマンドを備え、APIスキーマから生成された構造化JSONを出力します。",
+        "TypeScriptによる設定ファイルに対応し、ViteやRolldownを標準で統合しています。"
+      ],
+      "impact": "Cloudflareを利用する開発者は、npm経由でcf 1.0を導入し設定や開発フローに活用できます。",
+      "glossary": [
+        {
+          "term": "CLI",
+          "explanation": "コマンドラインインターフェースの略で、キーボード入力で操作するツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "写真やセンサーデータから現実世界の正確な3Dマップを高速作成するAIモデルVegaが発表されました。1分の360度動画からの再現が従来より約25倍高速化し、テキストによる物体検索も可能です。作成されたマップは、産業インフラの監視やロボットのナビゲーションに活用できます。",
+      "headline": "Niantic Spatialが現実世界を3D再現するAIモデルVegaを発表",
+      "points": [
+        "写真やセンサーデータから現実世界の正確な3Dマップを高速作成するAIモデルVegaが発表されました。",
+        "1分の360度動画からの再現が従来より約25倍高速化し、テキストによる物体検索も可能です。",
+        "作成されたマップは、産業インフラの監視やロボットのナビゲーションに活用できます。"
+      ],
+      "glossary": [
+        {
+          "term": "グラウンドトゥルース",
+          "explanation": "機械学習などで正解データとされる、現実に即した客観的真実のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-08T16:41:00.000Z",
+      "summary": "AI時代のアクセス制御を手がけるスタートアップFormalが、シリーズAで約3500万ドルを調達しました。プログラマブルプロキシにより、ネットワーク層で最小特権の原則を動的に適用する技術を提供します。AIエージェントがトラフィックを監視して自動でポリシーを生成し、過剰な権限行使を防ぎます。",
+      "headline": "セキュリティ企業のFormalがa16zらから約3500万ドルを調達",
+      "points": [
+        "AI時代のアクセス制御を手がけるスタートアップFormalが、シリーズAで約3500万ドルを調達しました。",
+        "プログラマブルプロキシにより、ネットワーク層で最小特権の原則を動的に適用する技術を提供します。",
+        "AIエージェントがトラフィックを監視して自動でポリシーを生成し、過剰な権限行使を防ぎます。"
+      ],
+      "glossary": [
+        {
+          "term": "最小特権の原則",
+          "explanation": "システムの利用者やプロセスに必要な最小限の権限のみを与えるセキュリティ原則。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "summary": "マイクロソフトはAIが人間の制御を逃れる懸念から法的規制を提唱しました。モデルが自らを改善する技術の目前にあり独自言語で連携を始めていると警告します。フロンティアモデルの政府評価やクラウド事業者への利用者確認の義務付けを求めました。",
+      "headline": "マイクロソフトが危険なAIモデルの開発や利用の法的規制を提唱",
+      "points": [
+        "マイクロソフトはAIが人間の制御を逃れる懸念から法的規制を提唱しました。",
+        "モデルが自らを改善する技術の目前にあり独自言語で連携を始めていると警告します。",
+        "フロンティアモデルの政府評価やクラウド事業者への利用者確認の義務付けを求めました。"
+      ],
+      "impact": "AI企業やクラウド事業者は、今後求められる安全規制や利用者確認への対応に注意する必要があります。",
+      "glossary": [
+        {
+          "term": "再帰的自己改善",
+          "explanation": "AIが自らのモデルを自律的に改良し、能力を急速に向上させ続ける仕組みのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "State of AI, 2026",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-08T17:00:16Z",
+      "summary": "OpenRouterの週あたり処理トークン数が5.4兆から250兆に急増しました。エージェント由来のトークン割合が19%から79%へ急拡大しました。オープンウェイトモデルが78%を占める一方、支出の約4分の3は商用モデルです。",
+      "headline": "OpenRouterで自律エージェントによるトークン利用が急増",
+      "points": [
+        "OpenRouterの週あたり処理トークン数が5.4兆から250兆に急増しました。",
+        "エージェント由来のトークン割合が19%から79%へ急拡大しました。",
+        "オープンウェイトモデルが78%を占める一方、支出の約4分の3は商用モデルです。"
+      ],
+      "impact": "AIを利用する開発者は、キャッシュの活用やモデル選定によるコスト管理が重要になります。",
+      "glossary": [
+        {
+          "term": "オープンウェイトモデル",
+          "explanation": "パラメータ（重み）が一般に公開されており、開発者が自由に実行や調整を行えるモデルのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 24,
+      "url": "https://inside.java/2026/12/08/quality-heads-up/",
+      "title": "JDK 28: Discontinued Primitive Pattern Preview - Quality Outreach Heads-up",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "JDK 23から提供されていた基本型パターンのプレビューがJDK 28で中止されました。2026年12月4日リリースのビルド27以降では該当機能を含むコードはコンパイルできません。Project Valhallaの進展状況に応じて将来的に再開される可能性があります。",
+      "headline": "JDK 28で基本型パターンのプレビュー提供が中止",
+      "points": [
+        "JDK 23から提供されていた基本型パターンのプレビューがJDK 28で中止されました。",
+        "2026年12月4日リリースのビルド27以降では該当機能を含むコードはコンパイルできません。",
+        "Project Valhallaの進展状況に応じて将来的に再開される可能性があります。"
+      ],
+      "impact": "該当のプレビュー機能を利用していた開発者は、コードのリファクタリングや再ビルドが必要です。",
+      "glossary": [
+        {
+          "term": "プレビュー機能",
+          "explanation": "正式採用前に開発者からフィードバックを得るため、JDKに試験的に導入される機能のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 25,
+      "url": "https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32",
+      "title": "Spring Office Hours Podcast: S5E32 - Discover Spring AI Agent with Sébastien Deleuze",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "ポッドキャスト「Spring Office Hours」の第5期第32回が案内されました。本文には記事詳細がなく著作権や商標に関する告知のみが記載されています。",
+      "headline": "Spring AI Agentに関するポッドキャストが公開",
+      "points": [
+        "ポッドキャスト「Spring Office Hours」の第5期第32回が案内されました。",
+        "本文には記事詳細がなく著作権や商標に関する告知のみが記載されています。"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 169,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 33144,
+    "outputTokens": 14825
+  },
+  "offline": false
+}
