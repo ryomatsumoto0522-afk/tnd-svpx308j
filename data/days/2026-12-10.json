@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T06:54:35.265Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T00:05:07.000Z",
+      "summary": "細かな指示なしで一連の業務をこなすAIエージェントの提供対象を拡大しました特定業務を担当するAI「minis」のプレビュー提供も開始し、他社モデルも選べますGoogle Workspaceの対象プランへ順次提供し、国内中小向け割引も実施します",
+      "headline": "Googleが企業向けGeminiエージェントを日本含む世界で本格展開",
+      "points": [
+        "細かな指示なしで一連の業務をこなすAIエージェントの提供対象を拡大しました",
+        "特定業務を担当するAI「minis」のプレビュー提供も開始し、他社モデルも選べます",
+        "Google Workspaceの対象プランへ順次提供し、国内中小向け割引も実施します"
+      ],
+      "impact": "対象プランの契約企業は、自社の業務連携や管理コンソールでの権限・コスト設定を確認して利用できます。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "指示された目標に対し、状況を判断して自律的に一連の作業を進める仕組みのことです。"
+        },
+        {
+          "term": "従量課金",
+          "explanation": "サービスの利用量に応じて料金が加算される課金形態のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
+      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T02:58:04.000Z",
+      "summary": "無人運転のライドシェア車両「D2」をUberネットワーク専用として2028年に投入します車載AIアシスタントには米Anthropicの「Claude」や「GPT-Live」が順次統合されますハンズフリー運転機能「Point to Point」の早期アクセスも一部で開始します",
+      "headline": "米RivianがUber専用の無人ロボタクシーを2028年に投入へ",
+      "points": [
+        "無人運転のライドシェア車両「D2」をUberネットワーク専用として2028年に投入します",
+        "車載AIアシスタントには米Anthropicの「Claude」や「GPT-Live」が順次統合されます",
+        "ハンズフリー運転機能「Point to Point」の早期アクセスも一部で開始します"
+      ],
+      "impact": "対象車両の「Autonomy+」契約者は、提供地域で監視付きのハンズフリー運転機能を試すことができます。",
+      "glossary": [
+        {
+          "term": "ロボタクシー",
+          "explanation": "運転手を乗せずに自動運転で乗客を運ぶタクシーサービスのことです。"
+        },
+        {
+          "term": "ライドシェア",
+          "explanation": "アプリなどを通じて一般の車両と移動したい乗客を仲介・配車する仕組みのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "source": "Google AI Blog",
+      "genre": "ai",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "summary": "個人のUltra契約者がAmpやHermes Agentなどの外部ツールでGemini 4を使えるパイロットを開始しました2027年1月9日まで、既存の利用枠とは別枠の月間利用枠が提供されます連携は推論のみの権限で、GmailやDriveなどの個人データにはアクセスしません",
+      "headline": "GoogleがAI Ultra契約者向けに外部コーディング環境連携を試験提供",
+      "points": [
+        "個人のUltra契約者がAmpやHermes Agentなどの外部ツールでGemini 4を使えるパイロットを開始しました",
+        "2027年1月9日まで、既存の利用枠とは別枠の月間利用枠が提供されます",
+        "連携は推論のみの権限で、GmailやDriveなどの個人データにはアクセスしません"
+      ],
+      "impact": "個人のGoogle AI Ultra契約者は、対象のコーディングツール設定から連携してGemini 4モデルを利用できます。",
+      "glossary": [
+        {
+          "term": "パイロット",
+          "explanation": "本格運用の前に、規模や期間を限定して試験的にサービスを提供することです。"
+        },
+        {
+          "term": "推論",
+          "explanation": "学習済みのAIモデルにデータを入力し、結果や予測を出力させる処理のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://gigazine.net/news/20261210-gemini-third-party-coding-agents/",
+      "title": "ついにGeminiがHermes AgentやOpenClawのAIモデルとして使用可能に、これまでは規約の問題でBANの危険があったが公式サポートされる",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T03:15:39.000Z",
+      "summary": "GoogleのAI「Gemini」が複数の外部コーディングエージェントで利用可能になりました「Google AI Ultra」プラン向けに別枠の月間利用上限が適用されます",
+      "headline": "GeminiがHermes Agentなどの外部AIツールで公式利用可能に",
+      "points": [
+        "GoogleのAI「Gemini」が複数の外部コーディングエージェントで利用可能になりました",
+        "「Google AI Ultra」プラン向けに別枠の月間利用上限が適用されます"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-12-09T21:50:25Z",
+      "summary": "Claudeで作成した成果物（artifact）を共有したり、複製してカスタマイズしたりできる新機能です。TeamおよびEnterpriseプラン向けに専用ページが用意され、一般向けの公開ページも提供されます。Webとデスクトップのベータ版として提供され、EUと英国では公開ページが利用できません。",
+      "headline": "Anthropicが成果物を共有・再利用できるExploreページを公開",
+      "points": [
+        "Claudeで作成した成果物（artifact）を共有したり、複製してカスタマイズしたりできる新機能です。",
+        "TeamおよびEnterpriseプラン向けに専用ページが用意され、一般向けの公開ページも提供されます。",
+        "Webとデスクトップのベータ版として提供され、EUと英国では公開ページが利用できません。"
+      ],
+      "impact": "自社組織で共有したい場合は「Show on Explore」を有効にし、共有元のデータ内容を確認する必要があります。",
+      "glossary": [
+        {
+          "term": "Artifact",
+          "explanation": "指示文から生成される文書やアプリなどの独立した成果物です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "summary": "同僚がClaudeで作ったツールやアプリを発見し、各自の用途に合わせて複製・再利用できる機能です。Teamプランは標準で有効ですが、Enterpriseプランでは管理者が手動で有効化する必要があります。Webおよびデスクトップのベータ版として提供され、モバイル版やEU、英国、HIPAA対応組織は対象外です。",
+      "headline": "Anthropicが社内の成果物を探して活用できるExploreページを公開",
+      "points": [
+        "同僚がClaudeで作ったツールやアプリを発見し、各自の用途に合わせて複製・再利用できる機能です。",
+        "Teamプランは標準で有効ですが、Enterpriseプランでは管理者が手動で有効化する必要があります。",
+        "Webおよびデスクトップのベータ版として提供され、モバイル版やEU、英国、HIPAA対応組織は対象外です。"
+      ],
+      "impact": "Enterpriseプランの管理者は、機能の有効化や目立たせたい成果物のピン留め対応を検討する必要があります。",
+      "glossary": [
+        {
+          "term": "HIPAA",
+          "explanation": "米国の医療情報保護に関する法律で、厳格な情報管理が求められます。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "source": "Google DeepMind",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "画像内の特定オブジェクトだけを背景を崩さずに編集できる、高精度な最新画像生成モデルです。画像を背景や文字などのレイヤーに分割でき、透明背景の出力やカラーコード指定での色変更に対応します。Geminiアプリ、Gemini API、Google Flowなどで順次利用可能です。",
+      "headline": "Google DeepMindが高精度な画像編集モデルNano Banana 3を発表",
+      "points": [
+        "画像内の特定オブジェクトだけを背景を崩さずに編集できる、高精度な最新画像生成モデルです。",
+        "画像を背景や文字などのレイヤーに分割でき、透明背景の出力やカラーコード指定での色変更に対応します。",
+        "Geminiアプリ、Gemini API、Google Flowなどで順次利用可能です。"
+      ],
+      "impact": "画像の特定部分の修正や透明背景素材を作りたいクリエイターは、Gemini等の対応ツールで利用できます。",
+      "glossary": [
+        {
+          "term": "SVG",
+          "explanation": "拡大縮小しても画質が劣化しない、ベクター形式の画像規格です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://qiita.com/matsutomato/items/ffae9348dcf1c60caa2e",
+      "title": "Claude Code × Blender MCPで点群からIsaacSim向け当たり判定空間をモデリングしてみた",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T06:52:52.000Z",
+      "summary": "Claude CodeとBlenderを連携させ、360度動画の点群データからロボット検証用の3Dモデルを生成しました。約580平米の施設を対象に、約1万円と作業4日、約70回の指示で壁のずれ中央値約4cmの精度を達成しました。壁の傾き補正やノイズ除去、図面との照合には人による確認と指示が必要だったと報告されています。",
+      "headline": "点群データとAIでIsaac Sim用当たり判定モデルを作成した事例が公開",
+      "points": [
+        "Claude CodeとBlenderを連携させ、360度動画の点群データからロボット検証用の3Dモデルを生成しました。",
+        "約580平米の施設を対象に、約1万円と作業4日、約70回の指示で壁のずれ中央値約4cmの精度を達成しました。",
+        "壁の傾き補正やノイズ除去、図面との照合には人による確認と指示が必要だったと報告されています。"
+      ],
+      "impact": "ロボットシミュレーション環境を構築する開発者は、点群とLLMを用いたモデル作成手法として参考にできます。",
+      "glossary": [
+        {
+          "term": "点群",
+          "explanation": "3次元空間内の位置情報を持つ点の集まりで、形状を表現します。"
+        },
+        {
+          "term": "Isaac Sim",
+          "explanation": "NVIDIAが提供するロボット検証向けの3Dシミュレーターです。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータを安全に接続するための規格です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/genhiroko/articles/llms-txt-tell-ai-agents-what-to-read",
+      "title": "AI エージェントが古いページを読んでしまうとき——llms.txt と作業中のコマンドで「読む場所」を伝える",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T02:46:20.000Z",
+      "summary": "AIエージェントに読ませる文書を示す方法として、サイト側のllms.txtとツール側の指示コマンドが整理されました。llms.txtは非標準かつアクセス制御用ではないため、必須のH1やリンク形式を守りつつrobots.txtと区別します。Claude CodeやGemini CLIでは、初期化コマンドやコンテキスト整理機能で参照先を管理します。",
+      "headline": "AIへ参照先を伝えるllms.txtと作業コマンドの使い分けが整理された",
+      "points": [
+        "AIエージェントに読ませる文書を示す方法として、サイト側のllms.txtとツール側の指示コマンドが整理されました。",
+        "llms.txtは非標準かつアクセス制御用ではないため、必須のH1やリンク形式を守りつつrobots.txtと区別します。",
+        "Claude CodeやGemini CLIでは、初期化コマンドやコンテキスト整理機能で参照先を管理します。"
+      ],
+      "impact": "AIエージェントに正しく文書を参照させたい開発者は、サイトのllms.txt整備やツールの指示方法を確認できます。",
+      "glossary": [
+        {
+          "term": "llms.txt",
+          "explanation": "Webサイトの重要情報や参照先をAI向けに要約して伝えるためのMarkdownファイル。"
+        },
+        {
+          "term": "robots.txt",
+          "explanation": "Webサイトのどのページを検索エンジンのクローラーが巡回してよいかを指定するファイル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/dannya/articles/58ba1681911388",
+      "title": "入社手続きアシスタント：AI エージェントによる抽出・検証・制約適用のワークフロー設計",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T03:26:22.000Z",
+      "summary": "多彩な入社資料から労務システム用の下書きを作る「入社手続きアシスタント」の設計が公開されました。曖昧さの処理をLLMに限定し、名寄せやスキーマ検証、登録などの確定的な処理はコード側が担当します。従業員の並列処理によって処理時間を短縮し、Live Testingを開発サイクルの中核に据えています。",
+      "headline": "LLMとコードの責務を分離した入社手続きワークフローが公開された",
+      "points": [
+        "多彩な入社資料から労務システム用の下書きを作る「入社手続きアシスタント」の設計が公開されました。",
+        "曖昧さの処理をLLMに限定し、名寄せやスキーマ検証、登録などの確定的な処理はコード側が担当します。",
+        "従業員の並列処理によって処理時間を短縮し、Live Testingを開発サイクルの中核に据えています。"
+      ],
+      "impact": "入社手続きを自動化したい事業者は、LLMとコードを組み合わせた下書き作成や検証の仕組みを活用できます。",
+      "glossary": [
+        {
+          "term": "ガードレール",
+          "explanation": "AIシステムが意図しない出力や不正な操作を行わないよう制限・検査する仕組み。"
+        },
+        {
+          "term": "スキーマ",
+          "explanation": "データの構造や型、必須項目などの仕様を定義したルールのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://singularitysociety.org/articles/tech-blog/2026-11-26-pstack-guide/",
+      "title": "pstack 完全ガイド — 「速く進みたければ、まず深く」。AIエージェントに自分の仕事を証明させるスキル集の中身と使い方",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-09T16:09:36.000Z",
+      "summary": "CursorやClaude Code向けに、エージェント自身に出力を検証させるスキル集pstackの仕組みが解説されました。22個の手順書や24個の原則を持ち、コンパイル成功ではなく実際の動作結果をもとに作業の完了を判断します。下請けエージェントや複数モデルでのレビューを多用するため、消費されるトークン数は増大します。",
+      "headline": "AIの作業を自律検証させるエージェント用スキル集pstackが解説された",
+      "points": [
+        "CursorやClaude Code向けに、エージェント自身に出力を検証させるスキル集pstackの仕組みが解説されました。",
+        "22個の手順書や24個の原則を持ち、コンパイル成功ではなく実際の動作結果をもとに作業の完了を判断します。",
+        "下請けエージェントや複数モデルでのレビューを多用するため、消費されるトークン数は増大します。"
+      ],
+      "impact": "CursorなどでAIエージェントにコード作成を任せる開発者は、自動検証スキルを導入して手作業の確認を減らせます。",
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "言語モデルが文章を処理・生成する際に扱う、単語や文字などの最小単位。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/shacikku3/articles/ai-side-business-office-five-failures",
+      "title": "Claude Codeに副業を約2か月回させたら、手取り1,302円だった ― AIオフィスの5つのやらかし",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T05:02:03.000Z",
+      "summary": "Claude Codeを定期実行して部署ごとの業務を自動化したところ、約2か月の手取りは1,302円にとどまりました。安全フックの不発や承認ボタンの不具合、文字数超過によるデプロイ停止など5つのトラブルが発生しました。自動化では注意を促すのではなく、機械による検査や毎朝の履歴確認など仕組み側で防ぐ重要性が示されました。",
+      "headline": "Claude Codeを用いた約2か月の副業自動化の失敗談が公開された",
+      "points": [
+        "Claude Codeを定期実行して部署ごとの業務を自動化したところ、約2か月の手取りは1,302円にとどまりました。",
+        "安全フックの不発や承認ボタンの不具合、文字数超過によるデプロイ停止など5つのトラブルが発生しました。",
+        "自動化では注意を促すのではなく、機械による検査や毎朝の履歴確認など仕組み側で防ぐ重要性が示されました。"
+      ],
+      "impact": "AIエージェントで業務自動化を試みる人は、設定の穴を防ぐ機械的な検査や確認プロセスの設計に留意する必要があります。",
+      "glossary": [
+        {
+          "term": "デプロイ",
+          "explanation": "開発したプログラムやWebサイトのデータを本番環境に配置し、利用可能な状態にすること。"
+        },
+        {
+          "term": "フック",
+          "explanation": "特定の処理が実行される直前や直後に、別の処理を割り込ませて実行する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163025.html",
+      "title": "「Googleスプレッドシート」が自然な日本語だけで独自のミニアプリを作成できるように／Geminiが表データをもとにアプリを生成する［Sheets canvas］の対応言語が拡大",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-09T23:03:58.000Z",
+      "summary": "Geminiを使い自然言語の指示だけでミニアプリを作成できるSheets canvasが、日本語を含む28言語に対応した。生成されたアプリとシートのデータはリアルタイムに同期し、既存の共有設定もそのまま引き継がれる。利用には言語設定のほか、Workspaceのスマート機能の有効化や対象プランの契約が必要となる。",
+      "headline": "Googleスプレッドシートのミニアプリ生成機能が日本語に対応した",
+      "points": [
+        "Geminiを使い自然言語の指示だけでミニアプリを作成できるSheets canvasが、日本語を含む28言語に対応した。",
+        "生成されたアプリとシートのデータはリアルタイムに同期し、既存の共有設定もそのまま引き継がれる。",
+        "利用には言語設定のほか、Workspaceのスマート機能の有効化や対象プランの契約が必要となる。"
+      ],
+      "impact": "対象プランの利用者は、言語設定やスマート機能の有効性を確認すれば日本語でアプリを作成できる。",
+      "glossary": [
+        {
+          "term": "Gemini",
+          "explanation": "Googleが開発した対話型の生成AIモデル。"
+        },
+        {
+          "term": "カンバンボード",
+          "explanation": "タスクの進捗状況をカード形式で列ごとに視覚化して管理する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "title": "Spring Tools 5.5.0 released",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Visual Studio CodeやEclipse向けに、機能追加や脆弱性修正を含む5.5.0がリリースされた。構造ビューでの依存関係要素の表示や、Claude CodeなどAIエージェント対応の強化が行われた。リモートコード実行の脆弱性CVE-2026-123885の修正やパフォーマンス改善も含まれる。",
+      "headline": "開発環境向け拡張機能のSpring Tools 5.5.0が公開された",
+      "points": [
+        "Visual Studio CodeやEclipse向けに、機能追加や脆弱性修正を含む5.5.0がリリースされた。",
+        "構造ビューでの依存関係要素の表示や、Claude CodeなどAIエージェント対応の強化が行われた。",
+        "リモートコード実行の脆弱性CVE-2026-123885の修正やパフォーマンス改善も含まれる。"
+      ],
+      "impact": "該当ツールを利用中の開発者は、脆弱性対処や機能改善のため最新バージョンへの更新が推奨される。",
+      "glossary": [
+        {
+          "term": "CVE",
+          "explanation": "既知のソフトウェア脆弱性に割り当てられる共通の識別番号。"
+        },
+        {
+          "term": "リモートコード実行",
+          "explanation": "遠隔から攻撃者が任意のプログラムを不正に実行できてしまう脆弱性。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/litalico/articles/5e5ee73ec2815d",
+      "title": "仕様書なしのVue 2→3移行で、AIにリグレッションテストまで作ってもらった話",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-09T15:00:06.000Z",
+      "summary": "共通部品をVue 2のまま残しつつ、画面本体をVue 3とNuxt 4へ段階的に移行した事例が紹介された。Vue.observableを活用してVue 3とVue 2間の状態連携を行い、仕様を変えずに移行を進めた。定型コードの書き換えをAIに任せ、方針や前提をMarkdownで文書化して作業の再現性を高めた。",
+      "headline": "Vue 2から3への移行をAIと文書化で効率化した事例が公開された",
+      "points": [
+        "共通部品をVue 2のまま残しつつ、画面本体をVue 3とNuxt 4へ段階的に移行した事例が紹介された。",
+        "Vue.observableを活用してVue 3とVue 2間の状態連携を行い、仕様を変えずに移行を進めた。",
+        "定型コードの書き換えをAIに任せ、方針や前提をMarkdownで文書化して作業の再現性を高めた。"
+      ],
+      "impact": "Vue 2からの移行課題を抱えるエンジニアは、資産を残した段階的な移行やAIの活用法を参考にできる。",
+      "glossary": [
+        {
+          "term": "リグレッションテスト",
+          "explanation": "修正や機能追加によって以前動いていた機能が壊れていないか確認するテスト。"
+        },
+        {
+          "term": "UMD",
+          "explanation": "様々なJavaScript環境で共通して読み込めるモジュール形式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+      "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "summary": "AWS Workload Credentials ProviderにSecrets Managerのリージョンフェイルオーバー機能が追加された。プライマリリージョンで障害やスロットリングが発生した際、自動的に代替リージョンから値を取得する。利用には両リージョンに同名・同値のシークレットが必要で、マルチリージョンシークレットで自動化できる。",
+      "headline": "AWS認証プロバイダがSecrets Managerのリージョン障害対策に対応",
+      "points": [
+        "AWS Workload Credentials ProviderにSecrets Managerのリージョンフェイルオーバー機能が追加された。",
+        "プライマリリージョンで障害やスロットリングが発生した際、自動的に代替リージョンから値を取得する。",
+        "利用には両リージョンに同名・同値のシークレットが必要で、マルチリージョンシークレットで自動化できる。"
+      ],
+      "impact": "Secrets Managerを使う開発者は、代替リージョンを設定することで障害時の可用性を向上させられる。",
+      "glossary": [
+        {
+          "term": "フェイルオーバー",
+          "explanation": "システム障害時に自動的に待機系や別拠点の環境へ処理を引き継ぐ仕組み。"
+        },
+        {
+          "term": "スロットリング",
+          "explanation": "システムへの過度な負荷を防ぐため、リクエストの処理頻度を一時的に制限すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "source": "Hacker News",
+      "genre": "infra",
+      "publishedAt": "2026-12-09T17:01:47Z",
+      "summary": "HCP Terraform環境で不正アクセスが確認され、サービス停止を含む封じ込め措置が取られました。自己管理型製品や公開済み製品リリースに侵害の痕跡はなく、署名鍵の流出も確認されていません。AWSやAzure、GCP向けのTerraform Providerの整合性も確認されています。",
+      "headline": "HashiCorpがHCP Terraformで不正アクセスを確認しサービスを一時停止",
+      "points": [
+        "HCP Terraform環境で不正アクセスが確認され、サービス停止を含む封じ込め措置が取られました。",
+        "自己管理型製品や公開済み製品リリースに侵害の痕跡はなく、署名鍵の流出も確認されていません。",
+        "AWSやAzure、GCP向けのTerraform Providerの整合性も確認されています。"
+      ],
+      "impact": "HCP Terraformの利用者は今後の復旧状況の更新やHashiCorpからの個別の影響通知を確認する必要があります。",
+      "glossary": [
+        {
+          "term": "HCP Terraform",
+          "explanation": "HashiCorpがクラウド上で提供するTerraformのマネージドサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://tech.andpad.co.jp/entry/2026/12/10/100000",
+      "title": "Terraform共通モジュールをバージョン管理できるようにして、みんなで育てられるようにした話 - ANDPAD Tech Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-10T01:05:39.000Z",
+      "summary": "相対パス参照だったTerraform共通モジュールをGitタグ参照へ切り替え、バージョン管理を導入しました。各モジュールに配置したmodule.yamlでバージョンを宣言的に管理する運用ルールを定めました。GitHub Actionsでの検証とタグ自動発行に加え、差分判定を行うスキルを整備しました。",
+      "headline": "アンドパッドがTerraform共通モジュールのタグ参照管理を導入",
+      "points": [
+        "相対パス参照だったTerraform共通モジュールをGitタグ参照へ切り替え、バージョン管理を導入しました。",
+        "各モジュールに配置したmodule.yamlでバージョンを宣言的に管理する運用ルールを定めました。",
+        "GitHub Actionsでの検証とタグ自動発行に加え、差分判定を行うスキルを整備しました。"
+      ],
+      "impact": "Terraformモジュールを複数プロジェクトで共有する開発者は、タグ参照による個別更新運用の参考にできます。",
+      "glossary": [
+        {
+          "term": "モノレポ",
+          "explanation": "複数のプロジェクトやモジュールのコードを単一のリポジトリで管理する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "source": "ITmedia NEWS",
+      "genre": "tech",
+      "publishedAt": "2026-12-09T03:00:00.000Z",
+      "summary": "655社の履歴分析により、生成AI導入でコード量は増加する一方レビュー負担が増すと判明しました。AIエージェント導入後、コード提出から承認・統合までの日数は平均3.56日から約2日間延びています。レビュー生産性もAIで同様に向上した場合、2031年にエンジニア雇用が最大76.2%減ると試算されました。",
+      "headline": "AIのレビュー能力向上で2031年にエンジニア雇用が最大76%減と米大学が試算",
+      "points": [
+        "655社の履歴分析により、生成AI導入でコード量は増加する一方レビュー負担が増すと判明しました。",
+        "AIエージェント導入後、コード提出から承認・統合までの日数は平均3.56日から約2日間延びています。",
+        "レビュー生産性もAIで同様に向上した場合、2031年にエンジニア雇用が最大76.2%減ると試算されました。"
+      ],
+      "impact": "ソフトウェア開発組織の管理者は、AI導入に伴うコードレビューの負担増や業務配分の変化を考慮する必要があります。",
+      "glossary": [
+        {
+          "term": "コードレビュー",
+          "explanation": "作成されたプログラムのソースコードを別の開発者が検証して品質を高める作業。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "source": "ITmedia NEWS",
+      "genre": "tech",
+      "publishedAt": "2026-12-09T21:50:24.000Z",
+      "summary": "ASP.NETの実行時コンパイル処理に任意のコードを実行される恐れがあるCVSS 9.8の緊急脆弱性が修正されました。脆弱性の発見と暫定防御策の検証には、OpenAIのCodexなどのAIツールが活用されました。本脆弱性はExchange ServerやSharePoint Serverなどの環境にも影響する可能性があります。",
+      "headline": "Microsoftが.NET Frameworkの緊急脆弱性を修正する更新を公開",
+      "points": [
+        "ASP.NETの実行時コンパイル処理に任意のコードを実行される恐れがあるCVSS 9.8の緊急脆弱性が修正されました。",
+        "脆弱性の発見と暫定防御策の検証には、OpenAIのCodexなどのAIツールが活用されました。",
+        "本脆弱性はExchange ServerやSharePoint Serverなどの環境にも影響する可能性があります。"
+      ],
+      "impact": "影響を受けるWindowsやWindows Serverの管理者は、速やかにセキュリティ更新プログラムを適用し再起動する必要があります。",
+      "glossary": [
+        {
+          "term": "CVSS",
+          "explanation": "共通脆弱性評価システムと呼ばれ、セキュリティ脆弱性の深刻度を数値で評価する指標。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 179,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 32114,
+    "outputTokens": 12086
+  },
+  "offline": false
+}
