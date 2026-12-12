@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:46:58.717Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI News",
+      "genre": "ai",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "summary": "コーディングや視覚デザイン、専門業務に強い旗艦モデルです。Terminal-Bench 4.1で他社競合を上回り最高得点を記録しました。ChatGPT有料プランの利用枠を従来の3倍に拡大しました。",
+      "headline": "OpenAIが最上位AI「GPT-6.3 Astra」を発表",
+      "points": [
+        "コーディングや視覚デザイン、専門業務に強い旗艦モデルです。",
+        "Terminal-Bench 4.1で他社競合を上回り最高得点を記録しました。",
+        "ChatGPT有料プランの利用枠を従来の3倍に拡大しました。"
+      ],
+      "impact": "ChatGPT有料会員やAPI開発者は、新モデルを高速かつ低コストで業務に活用できます。",
+      "glossary": [
+        {
+          "term": "シェーダー",
+          "explanation": "3Dグラフィックスで光の反射や陰影、質感を描画するためのプログラム。"
+        },
+        {
+          "term": "API",
+          "explanation": "異なるソフトウェア同士がデータや機能を自動で連携するための規約。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-12T00:26:31.000Z",
+      "summary": "GPT-6.3 Astraを公開し、動画や音声を直接理解可能にしました。ChatGPT有料プランでは同料金で前モデルの約3倍利用できます。最大1日以上自律作業するPersistent modeを導入します。",
+      "headline": "OpenAIが動画や音声を直接処理する新AIを発表",
+      "points": [
+        "GPT-6.3 Astraを公開し、動画や音声を直接理解可能にしました。",
+        "ChatGPT有料プランでは同料金で前モデルの約3倍利用できます。",
+        "最大1日以上自律作業するPersistent modeを導入します。"
+      ],
+      "impact": "ChatGPT有料会員やAPI利用者は、動画・音声の分析や長時間作業モードを利用できます。",
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "AIが文章やデータを読み取って処理する際の最小の単位。"
+        },
+        {
+          "term": "ジェイルブレイク",
+          "explanation": "AIに設定された安全性や倫理規定などの制限を回避させる行為。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+      "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供 日本でも利用可能",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-11T06:31:27.000Z",
+      "summary": "指示を待たず自律的に業務を進めるAIを150カ国以上で提供開始しました。クラウド上に専用環境を備え、ユーザーの離席中も作業を継続できます。ProやMaxなどのプラン向けにWebやスマホアプリで展開します。",
+      "headline": "Anthropicが自律型AI「Claude Duet」を一般提供",
+      "points": [
+        "指示を待たず自律的に業務を進めるAIを150カ国以上で提供開始しました。",
+        "クラウド上に専用環境を備え、ユーザーの離席中も作業を継続できます。",
+        "ProやMaxなどのプラン向けにWebやスマホアプリで展開します。"
+      ],
+      "impact": "対象プランのユーザーは、メール作成や資料作成などの自律処理を各種アプリで利用できます。",
+      "glossary": [
+        {
+          "term": "プラグイン",
+          "explanation": "既存のソフトウェアに外部の機能やサービスを後から追加する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://ascii.jp/elem/000/004/460/4460024/",
+      "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-11T02:14:21.000Z",
+      "summary": "12月8日公開のNano Banana 3を使った多様な制作事例が報告されています。漫画の仕上げや1枚絵からのアバター生成、動画の元画像作成に活用されています。深度マップ生成や4方向図による3Dモデル化などにも応用されています。",
+      "headline": "Googleの新画像生成AIを活用した事例が多数報告",
+      "points": [
+        "12月8日公開のNano Banana 3を使った多様な制作事例が報告されています。",
+        "漫画の仕上げや1枚絵からのアバター生成、動画の元画像作成に活用されています。",
+        "深度マップ生成や4方向図による3Dモデル化などにも応用されています。"
+      ],
+      "glossary": [
+        {
+          "term": "リギング",
+          "explanation": "キャラクターの画像や3Dモデルに骨組みを設定し、動かせるようにする作業。"
+        },
+        {
+          "term": "セグメンテーション",
+          "explanation": "画像内のどのピクセルがどの物体や領域に該当するかを識別して分類する技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-11T16:12:47.000Z",
+      "summary": "エージェントのループ処理やセッション状態管理をAWS側がマネージドサービスとして運用します。ツール実行は利用者のAWS環境内で行われ、IAMによるアクセス制御やPrivateLink接続に対応します。アプリケーションはClaude APIに準拠したAPIをAWS認証情報で呼び出して利用できます。",
+      "headline": "AWSがBedrock向けClaude Managed Agentsを提供開始",
+      "points": [
+        "エージェントのループ処理やセッション状態管理をAWS側がマネージドサービスとして運用します。",
+        "ツール実行は利用者のAWS環境内で行われ、IAMによるアクセス制御やPrivateLink接続に対応します。",
+        "アプリケーションはClaude APIに準拠したAPIをAWS認証情報で呼び出して利用できます。"
+      ],
+      "impact": "Bedrock利用者は複雑なインフラ構築なしでClaudeを用いた長時間稼働の自律エージェントを構築・実行できます。",
+      "glossary": [
+        {
+          "term": "エージェントループ",
+          "explanation": "AIが目標を達成するまで、状況判断とツール呼び出しを反復して実行する一連の処理の流れ。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T22:29:27.000Z",
+      "summary": "自然言語の問い合わせに対し、既存APIを介して適切なアクセス権限のもと根拠付きで即座に回答します。実行環境にAmazon Bedrock AgentCore、推論にClaude、連携にStrands Agents SDKを採用しています。一般提供の開始後、アシスタントの週間利用量は約3倍に拡大しました。",
+      "headline": "JamfがBedrock AgentCoreで端末管理のAI支援機能を構築",
+      "points": [
+        "自然言語の問い合わせに対し、既存APIを介して適切なアクセス権限のもと根拠付きで即座に回答します。",
+        "実行環境にAmazon Bedrock AgentCore、推論にClaude、連携にStrands Agents SDKを採用しています。",
+        "一般提供の開始後、アシスタントの週間利用量は約3倍に拡大しました。"
+      ],
+      "impact": "Jamf製品を利用するIT管理者は、複雑な管理APIの調査に時間をかけず、自然言語で端末情報を確認できます。",
+      "glossary": [
+        {
+          "term": "Amazon Bedrock AgentCore",
+          "explanation": "様々なフレームワークやモデルを用いたAIエージェントの大規模な構築・実行・最適化を行うプラットフォーム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T17:02:23.000Z",
+      "summary": "承認者や権限を署名した「パスポート」を発行し、エージェント実行時とツール呼び出し時の2箇所で検証します。エージェントコードの外部で検証を行うため、動作の逸脱や不正な変更を防ぎ、一時停止や無効化も可能です。開発者以外の承認や変更履歴の記録など、顧客ニーズに基づく11の検証項目をすべて満たしました。",
+      "headline": "HylandとAWSがAgentCoreを活用したAIガバナンス機構を開発",
+      "points": [
+        "承認者や権限を署名した「パスポート」を発行し、エージェント実行時とツール呼び出し時の2箇所で検証します。",
+        "エージェントコードの外部で検証を行うため、動作の逸脱や不正な変更を防ぎ、一時停止や無効化も可能です。",
+        "開発者以外の承認や変更履歴の記録など、顧客ニーズに基づく11の検証項目をすべて満たしました。"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T21:29:28.000Z",
+      "summary": "Amazon IVSにより最短80ミリ秒の低遅延なWebRTC通信基盤をフルマネージドで利用できます。Linux向けSDKとGo言語を使い、利用者の音声とNova 2.5 Sonicの応答を双方向で中継します。パケット損失時も通信が滞りにくいWebRTCの特性を生かし、不安定な通信環境でも円滑に対話できます。",
+      "headline": "Amazon IVSとNovaでWebRTC対応の音声対話AIを構築可能に",
+      "points": [
+        "Amazon IVSにより最短80ミリ秒の低遅延なWebRTC通信基盤をフルマネージドで利用できます。",
+        "Linux向けSDKとGo言語を使い、利用者の音声とNova 2.5 Sonicの応答を双方向で中継します。",
+        "パケット損失時も通信が滞りにくいWebRTCの特性を生かし、不安定な通信環境でも円滑に対話できます。"
+      ],
+      "impact": "リアルタイム音声AIを開発するエンジニアは、大規模な通信基盤を自作せずに低遅延な音声対話を実現できます。",
+      "glossary": [
+        {
+          "term": "WebRTC",
+          "explanation": "ウェブブラウザやアプリ間で、プラグインなしでリアルタイムの音声・映像データを送受信できるオープン標準技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "title": "v2.1.346",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-12-11T19:54:56.000Z",
+      "summary": "macOS向けにサンドボックス内でgitリポジトリ作成を許可する設定が追加されました。OpenTelemetryトレースが拡充され、失敗したターンがerrorステータスになりました。/rewind時の会話欠落やセッション削除時の作業ツリー削除など、多数の不具合が修正されました。",
+      "headline": "Claude Code v2.1.346が公開され設定追加や不具合が修正",
+      "points": [
+        "macOS向けにサンドボックス内でgitリポジトリ作成を許可する設定が追加されました。",
+        "OpenTelemetryトレースが拡充され、失敗したターンがerrorステータスになりました。",
+        "/rewind時の会話欠落やセッション削除時の作業ツリー削除など、多数の不具合が修正されました。"
+      ],
+      "impact": "OpenTelemetryで失敗数を監視している管理者は、ダッシュボードやアラートの確認が必要です。",
+      "glossary": [
+        {
+          "term": "OpenTelemetry",
+          "explanation": "システムのログや処理の流れなどを収集・監視するための標準規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/nurutto_ai/articles/20261210-wp-mcp-server-typescript",
+      "title": "セルフホスト版 WordPress 向け MCP サーバーを TypeScript で自作｜誤爆防止ガード〜実サイト検証ログ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-11T22:26:36.000Z",
+      "summary": "記事の下書き作成やメディア登録などの運用作業をAIから自動化するMCPサーバーが実装されました。誤操作を防ぐため、サイト指定の必須化や投稿ステータス制限など4層の物理ガードが設計されています。コンテキスト消費を抑えるため削除系ツールは除外され、実運用に必要な9ツールに絞られています。",
+      "headline": "セルフホスト版WordPress向けMCPサーバーが自作される",
+      "points": [
+        "記事の下書き作成やメディア登録などの運用作業をAIから自動化するMCPサーバーが実装されました。",
+        "誤操作を防ぐため、サイト指定の必須化や投稿ステータス制限など4層の物理ガードが設計されています。",
+        "コンテキスト消費を抑えるため削除系ツールは除外され、実運用に必要な9ツールに絞られています。"
+      ],
+      "impact": "WordPress運用の自動化を検討する開発者は、誤爆を防ぐガード設計や実装構成を参考にできます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIと外部ツールやデータを安全に連携させるための共通通信規格。"
+        },
+        {
+          "term": "REST API",
+          "explanation": "Webの標準プロトコルを利用して外部から機能やデータを呼び出す仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/dairab001/articles/sdd-harness-03-hook-over-prompt",
+      "title": "注意書きは17回破られた。AIへの禁止をhookで止めるまで",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-11T23:30:09.000Z",
+      "summary": "複数AIによる並行作業中、未コミット変更を巻き込むgit stashを注意書きで防げず17回破られました。PreToolUseフックを導入し、禁止コマンドを終了コード2で物理的に実行阻止する仕組みに改めました。遮断メッセージに安全な代替手段を提示することで、AIが自律的に正しい方法へ切り替えられるようにしました。",
+      "headline": "Claude CodeのhookでAIの危険なgit操作を強制阻止",
+      "points": [
+        "複数AIによる並行作業中、未コミット変更を巻き込むgit stashを注意書きで防げず17回破られました。",
+        "PreToolUseフックを導入し、禁止コマンドを終了コード2で物理的に実行阻止する仕組みに改めました。",
+        "遮断メッセージに安全な代替手段を提示することで、AIが自律的に正しい方法へ切り替えられるようにしました。"
+      ],
+      "impact": "複数セッションでClaude Codeを同時実行する開発者は、フックによる操作制限が有効です。",
+      "glossary": [
+        {
+          "term": "git stash",
+          "explanation": "作業ツリーにあるコミット前の変更内容を一時的に退避させるGit機能。"
+        },
+        {
+          "term": "フック",
+          "explanation": "特定の処理の実行前後に、あらかじめ指定した独自の処理を割り込ませる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/sneakyblog/articles/dbda1ab3e25565",
+      "title": "ブログ記事を公開前に採点するClaude Codeスキルを作ったら、100点の記事に「30日で最低6PV」と言われた話",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-12T00:05:33.000Z",
+      "summary": "WordPress記事の公開前に、機密情報混入や品質をAIに点検・採点させるClaude Codeスキルが作られました。スクリプトによる停止基準の機械判定と、別サブエージェントによる二択評価を組み合わせて採点します。満点まで修正した記事でも、同じスキルによる公開後30日の最低PV見積もりは6にとどまりました。",
+      "headline": "ブログ記事の公開前自動点検・採点スキルが作成される",
+      "points": [
+        "WordPress記事の公開前に、機密情報混入や品質をAIに点検・採点させるClaude Codeスキルが作られました。",
+        "スクリプトによる停止基準の機械判定と、別サブエージェントによる二択評価を組み合わせて採点します。",
+        "満点まで修正した記事でも、同じスキルによる公開後30日の最低PV見積もりは6にとどまりました。"
+      ],
+      "impact": "AIによる記事レビューの自動化を検討しているブログ運営者は、検査フローを参考にできます。",
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://qiita.com/nogataka/items/b33809ce10fd5af60cac",
+      "title": "AIエージェントの「ハーネス」を本当に理解するなら、作りながら学ぶのが近道――だれでも簡単に作れる、たった190行からはじめるミニハーネス入門",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-12T08:11:58.000Z",
+      "summary": "AIエージェントの外部制御を学ぶ「ハーネスを学ぶ」が公開された。約190行のPythonで承認や検査ゲートなどの部品を順に作成する。練習用の偽エージェントを用いるためAI利用料をかけずに試せる。",
+      "headline": "DevHarness公式サイトでAI向けハーネス自作の学習ページが公開",
+      "points": [
+        "AIエージェントの外部制御を学ぶ「ハーネスを学ぶ」が公開された。",
+        "約190行のPythonで承認や検査ゲートなどの部品を順に作成する。",
+        "練習用の偽エージェントを用いるためAI利用料をかけずに試せる。"
+      ],
+      "impact": "AIエージェントの制御や判定の仕組みを学びたい開発者が利用できる。",
+      "glossary": [
+        {
+          "term": "ハーネス",
+          "explanation": "AIエージェントの外部から実行結果や安全性を制御・判定する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 26,
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "title": "What's new in TensorFlow 2.22- Google Developers Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "backend",
+      "publishedAt": "2026-12-10T09:56:40.000Z",
+      "summary": "TensorFlow 2.22が公開され、Python 3.14などに対応した。今後は重大なバグ修正や依存関係の更新へリソースを集中させる。オンデバイス向けにはTensorFlow LiteからLiteRTへの移行を推奨する。",
+      "headline": "TensorFlow 2.22公開と新機能開発から保守への注力方針を発表",
+      "points": [
+        "TensorFlow 2.22が公開され、Python 3.14などに対応した。",
+        "今後は重大なバグ修正や依存関係の更新へリソースを集中させる。",
+        "オンデバイス向けにはTensorFlow LiteからLiteRTへの移行を推奨する。"
+      ],
+      "impact": "開発者は新機能用途でKeras 3等を検討し、LiteRTへの移行が推奨される。",
+      "glossary": [
+        {
+          "term": "cuDNN",
+          "explanation": "NVIDIA製GPU向けに深層学習の処理を高速化する専用ライブラリ。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 27,
+      "url": "https://zenn.dev/comm_vue_nuxt/articles/vue-router-create-navigation-history",
+      "title": "Vue RouterのNavigation APIサポートと最近のフレームワーク対応状況",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-12T03:00:00.000Z",
+      "summary": "Vue Router 5.7.0にcreateNavigationHistoryが実験的に導入された。従来のHistory APIをNavigation APIで置き換えて履歴を扱う。APIの仕様変更の余地があるため、現時点での本番環境の利用は控えるべきとされる。",
+      "headline": "Vue Router 5.7.0にNavigation API履歴機能が実験追加",
+      "points": [
+        "Vue Router 5.7.0にcreateNavigationHistoryが実験的に導入された。",
+        "従来のHistory APIをNavigation APIで置き換えて履歴を扱う。",
+        "APIの仕様変更の余地があるため、現時点での本番環境の利用は控えるべきとされる。"
+      ],
+      "impact": "利用者は本番利用を避けつつ、vue-router/experimental経由で検証できる。",
+      "glossary": [
+        {
+          "term": "Navigation API",
+          "explanation": "Webブラウザのページ遷移や履歴操作をSPA向けに扱いやすくするWeb API。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 28,
+      "url": "https://zenn.dev/kkeeth/articles/riot-composables-background",
+      "title": "Riot.js 向けのリアクティブなライブラリ riot-composables を作ったまとめ",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-11T13:32:18.000Z",
+      "summary": "Riot.jsでVue 3風に状態管理を切り出すriot-composablesが公開された。onBeforeMountで1度呼び出し、Proxyで変更を自動検知して更新する。依存ライブラリはRiot.jsのみで、TypeScriptの型定義も同梱される。",
+      "headline": "Riot.js向けロジック再利用ライブラリriot-composablesが公開",
+      "points": [
+        "Riot.jsでVue 3風に状態管理を切り出すriot-composablesが公開された。",
+        "onBeforeMountで1度呼び出し、Proxyで変更を自動検知して更新する。",
+        "依存ライブラリはRiot.jsのみで、TypeScriptの型定義も同梱される。"
+      ],
+      "impact": "Riot.jsで共通ロジックを切り出して再利用したい開発者が導入できる。",
+      "glossary": [
+        {
+          "term": "Composables",
+          "explanation": "状態と関連するライフサイクル処理を関数にまとめて再利用する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 29,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-11T16:56:00.000Z",
+      "summary": "Aurora DSQLのCDCストリームをコードで管理できるようになりました。新規リソースAWS::DSQL::StreamでKinesisへの配信を設定できます。マルチリージョン構成でも1リージョンのストリームで全変更を収集します。",
+      "headline": "Aurora DSQLのCDC配信設定がCloudFormationに対応",
+      "points": [
+        "Aurora DSQLのCDCストリームをコードで管理できるようになりました。",
+        "新規リソースAWS::DSQL::StreamでKinesisへの配信を設定できます。",
+        "マルチリージョン構成でも1リージョンのストリームで全変更を収集します。"
+      ],
+      "impact": "CloudFormationでAurora DSQLを構築・運用する利用者は設定をIaC化できます。",
+      "glossary": [
+        {
+          "term": "CDC",
+          "explanation": "データベースの更新内容を検出し、他システムへ連携する手法です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 30,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+      "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "NLBがQUIC接続IDに含まれるルーティング情報の暗号化に対応しました。外部による接続追跡やバックエンド構成の把握を防ぎます。暗号鍵はSecrets Managerで管理され、標準で7日ごとに自動更新されます。",
+      "headline": "AWSのNLBがQUIC接続IDの暗号化に対応",
+      "points": [
+        "NLBがQUIC接続IDに含まれるルーティング情報の暗号化に対応しました。",
+        "外部による接続追跡やバックエンド構成の把握を防ぎます。",
+        "暗号鍵はSecrets Managerで管理され、標準で7日ごとに自動更新されます。"
+      ],
+      "impact": "NLBでQUICを利用する管理者は、ターゲットグループ作成時に暗号化を有効化できます。",
+      "glossary": [
+        {
+          "term": "QUIC",
+          "explanation": "UDP上で高速かつ安全な通信を実現するトランスポート層プロトコルです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 31,
+      "url": "https://note.com/hiromu0228/n/n5a8035a86245",
+      "title": "【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-11T01:56:47.000Z",
+      "summary": "Cloudflareの役割や全体像を体系的に解説する教材記事が公開されました。リバースプロキシやCDN、Workersなどの仕組みと背景を説明しています。初心者からクラウド利用者までを対象に、適切な技術を選べる状態を目指します。",
+      "headline": "Cloudflareを用いた現代のWeb開発を体系的に解説する記事が公開",
+      "points": [
+        "Cloudflareの役割や全体像を体系的に解説する教材記事が公開されました。",
+        "リバースプロキシやCDN、Workersなどの仕組みと背景を説明しています。",
+        "初心者からクラウド利用者までを対象に、適切な技術を選べる状態を目指します。"
+      ],
+      "glossary": [
+        {
+          "term": "リバースプロキシ",
+          "explanation": "サーバーの手前に配置され、通信の中継や保護を行う仕組みです。"
+        },
+        {
+          "term": "CDN",
+          "explanation": "世界中に分散配置したサーバーからWebコンテンツを高速配信する仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 32,
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "summary": "SpaceXがColossusデータセンター向け発電施設の周りに防音壁を建設します。高さ64フィートの壁により、住民から出ている騒音苦情の低減を図ります。壁は1月末までに完成予定ですが、大気汚染問題の抑制効果は薄いとされています。",
+      "headline": "SpaceXがデータセンター電源施設周囲に高さ約20mの壁を建設へ",
+      "points": [
+        "SpaceXがColossusデータセンター向け発電施設の周りに防音壁を建設します。",
+        "高さ64フィートの壁により、住民から出ている騒音苦情の低減を図ります。",
+        "壁は1月末までに完成予定ですが、大気汚染問題の抑制効果は薄いとされています。"
+      ],
+      "glossary": [
+        {
+          "term": "データセンター",
+          "explanation": "サーバーやネットワーク機器などを集約して安全に運用する専用施設です。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 139,
+    "shortlisted": 80,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 31335,
+    "outputTokens": 11958
+  },
+  "offline": false
+}
