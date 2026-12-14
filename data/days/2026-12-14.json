@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T07:03:29.830Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://ascii.jp/elem/000/004/460/4460479/",
+      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる 世界中から衝撃の作例が続々",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T01:45:38.000Z",
+      "summary": "音声や動画の直接理解や、最大24時間自律作業するモードを備えた最上位モデルです。コーディングテストのTerminal-Bench 4.1で67.3％を記録しました。ChatGPT有料会員向けに順次提供され、利用枠が前モデル比で3倍に拡大されました。",
+      "headline": "OpenAIが最新AIモデル「GPT-6.3 Astra」を発表",
+      "points": [
+        "音声や動画の直接理解や、最大24時間自律作業するモードを備えた最上位モデルです。",
+        "コーディングテストのTerminal-Bench 4.1で67.3％を記録しました。",
+        "ChatGPT有料会員向けに順次提供され、利用枠が前モデル比で3倍に拡大されました。"
+      ],
+      "impact": "ChatGPT有料会員やAPI利用者は、拡大された利用枠や向上した処理速度を活用できます。",
+      "glossary": [
+        {
+          "term": "モデリング",
+          "explanation": "コンピュータ上で3次元の立体的な形状データを作成する作業のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T02:31:32.000Z",
+      "summary": "未公開の社内AIモデルを使い数学上の難問を証明したとする論文原稿を追加しました。成果を検証するツール「Lean」による形式化資料もあわせてGitHubで公開されました。これらは完成された学術論文ではなく、生の研究データとして位置付けられています。",
+      "headline": "OpenAIがリーマン予想などの証明論文原稿12本を公開",
+      "points": [
+        "未公開の社内AIモデルを使い数学上の難問を証明したとする論文原稿を追加しました。",
+        "成果を検証するツール「Lean」による形式化資料もあわせてGitHubで公開されました。",
+        "これらは完成された学術論文ではなく、生の研究データとして位置付けられています。"
+      ],
+      "glossary": [
+        {
+          "term": "Lean",
+          "explanation": "コンピュータを用いて数学の証明が正しいかどうかを自動検証するツールです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://qiita.com/Hideki_Tamae/items/b7c2a52a8a2673a9bf55",
+      "title": "0件。偽Claude CodeスキルがGitHubリポジトリ487件に仕込まれていたTrojanPonyの配布経路で、自分の環境のスキル・プラグインを数えたらこの数字だった",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T06:25:22.000Z",
+      "summary": "正規スキルを装いWindows向けマルウェアを仕込む「TrojanPony」が報告されました。487件中413件は実在する人気スキルのコピーに悪意あるコードを追加したものでした。マルウェアのMopsStealerは認証情報を盗む目的でDLLサイドローディングにより実行されます。",
+      "headline": "偽Claude CodeスキルがGitHubの487リポジトリに拡散",
+      "points": [
+        "正規スキルを装いWindows向けマルウェアを仕込む「TrojanPony」が報告されました。",
+        "487件中413件は実在する人気スキルのコピーに悪意あるコードを追加したものでした。",
+        "マルウェアのMopsStealerは認証情報を盗む目的でDLLサイドローディングにより実行されます。"
+      ],
+      "impact": "Claude Code利用者は、スキルの配布元を確認し導入前にコード内容を監査する必要があります。",
+      "glossary": [
+        {
+          "term": "DLLサイドローディング",
+          "explanation": "正規プログラムが外部ファイルを読み込む仕組みを悪用して不正なコードを実行させる攻撃手法です。"
+        },
+        {
+          "term": "ペイロード",
+          "explanation": "マルウェアが標的の端末上で実際に実行する破壊や情報窃取などの不正機能のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-13T22:52:31.000Z",
+      "summary": "180カ国のユーザーに対しAI面接官が対話形式で生活の変化や要望を聞き取りました。要望は北米や東アジア等で安全性が最多となり、アフリカ等では利用のしやすさが最多でした。日本ではAIが労働代替や人手不足を緩和することへの期待が米国の約2倍に上りました。",
+      "headline": "AnthropicがClaude利用者49万人のインタビュー調査結果を公開",
+      "points": [
+        "180カ国のユーザーに対しAI面接官が対話形式で生活の変化や要望を聞き取りました。",
+        "要望は北米や東アジア等で安全性が最多となり、アフリカ等では利用のしやすさが最多でした。",
+        "日本ではAIが労働代替や人手不足を緩和することへの期待が米国の約2倍に上りました。"
+      ],
+      "glossary": [
+        {
+          "term": "定性調査",
+          "explanation": "数値化できない意見や感想などの言葉のデータを収集し、理由や背景を深く分析する調査手法です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://zenn.dev/ai_shihan/articles/7d2637472abe4a",
+      "title": "Claude Code の bypassPermissions でも rm の確認で止まる —— cd した後の相対パスと * に注意",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T01:07:32.000Z",
+      "summary": "bypassPermissions設定でも重要パスの削除や行き先を判断しにくいrm・rmdirは自動承認されません。cd後の相対パス指定やアスタリスク使用などで確認画面が表示され、放置による長時間の停止を招きます。対策として削除先を絶対パスで直接記述するか、fs.rmSync等を使う手法が紹介されています。",
+      "headline": "Claude Codeで権限スキップ時も特定のrmが停止する事象を解説",
+      "points": [
+        "bypassPermissions設定でも重要パスの削除や行き先を判断しにくいrm・rmdirは自動承認されません。",
+        "cd後の相対パス指定やアスタリスク使用などで確認画面が表示され、放置による長時間の停止を招きます。",
+        "対策として削除先を絶対パスで直接記述するか、fs.rmSync等を使う手法が紹介されています。"
+      ],
+      "impact": "Claude Codeを無人で動かす開発者は、スクリプト内でrmコマンドの書き方を見直す必要があります。",
+      "glossary": [
+        {
+          "term": "bypassPermissions",
+          "explanation": "ツールの実行確認を自動承認して作業を進めるClaude Codeの権限設定モード。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design",
+      "title": "AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた。",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T00:44:39.000Z",
+      "summary": "AELはリポジトリの設計意図をKCLで記述し、静的解析とハッシュ検証で実装と突き合わせるOSSです。禁止依存に違反した際は却下済みの代替案を含む理由が出力され、AIエージェントによる再提案を防ぎます。テストやシグネチャのハッシュを固定することで、AIによるテストの改ざんや弱体化を検知できます。",
+      "headline": "設計意図をコードと照合するAELの導入検証記事が公開",
+      "points": [
+        "AELはリポジトリの設計意図をKCLで記述し、静的解析とハッシュ検証で実装と突き合わせるOSSです。",
+        "禁止依存に違反した際は却下済みの代替案を含む理由が出力され、AIエージェントによる再提案を防ぎます。",
+        "テストやシグネチャのハッシュを固定することで、AIによるテストの改ざんや弱体化を検知できます。"
+      ],
+      "impact": "コーディングエージェントを使う開発者は、AELを導入して設計ルールの遵守とテスト改ざんの防止を行えます。",
+      "glossary": [
+        {
+          "term": "静的解析",
+          "explanation": "プログラムを実行せずにソースコードを解析して問題点や規約違反を調べる手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T17:09:29.000Z",
+      "summary": "SageMaker AI optimizerは、評価基準の策定からデータ準備、モデル調整までを対話で導く機能です。自転車部品のカタログから16個の属性を抽出・正規化する学習データをAIエージェントが自動生成します。Claude Haiku 5.5が信頼度スコア付きで生成するため、低品質データの除外や偏りの解消が可能です。",
+      "headline": "SageMaker AI optimizerでデータ準備を迅速化する機能が登場",
+      "points": [
+        "SageMaker AI optimizerは、評価基準の策定からデータ準備、モデル調整までを対話で導く機能です。",
+        "自転車部品のカタログから16個の属性を抽出・正規化する学習データをAIエージェントが自動生成します。",
+        "Claude Haiku 5.5が信頼度スコア付きで生成するため、低品質データの除外や偏りの解消が可能です。"
+      ],
+      "impact": "機械学習モデルのファインチューニングを行う開発者は、学習データの収集と整形にかかる期間を短縮できます。",
+      "glossary": [
+        {
+          "term": "ファインチューニング",
+          "explanation": "既存の学習済みモデルに特定のデータセットを追加学習させて目的のタスクに最適化する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-10T16:52:43.000Z",
+      "summary": "利用者の要望から意図を解釈し、自社カタログと照合して最大3通りのコーディネートを即座に提案します。意図解析、商品検索、組み合わせの推薦を個別の工程に分離し、生成AIモデルの評価と構成を最適化しました。Amazon Titanを用いてテキストと画像の埋め込みベクトルを生成し、検索サーバーで候補を絞り込みます。",
+      "headline": "GUESSがAmazon Bedrockを活用した仮想スタイリストを構築",
+      "points": [
+        "利用者の要望から意図を解釈し、自社カタログと照合して最大3通りのコーディネートを即座に提案します。",
+        "意図解析、商品検索、組み合わせの推薦を個別の工程に分離し、生成AIモデルの評価と構成を最適化しました。",
+        "Amazon Titanを用いてテキストと画像の埋め込みベクトルを生成し、検索サーバーで候補を絞り込みます。"
+      ],
+      "impact": "ECサイトを運営する開発者は、生成AIを用いたパーソナライズ推薦機能のアーキテクチャ設計に活用できます。",
+      "glossary": [
+        {
+          "term": "埋め込みベクトル",
+          "explanation": "文章や画像などの特徴をコンピュータが計算しやすい数値の列に変換したデータ表現。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "title": "Secure your repository in two minutes with gh secure",
+      "source": "GitHub Blog（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-08T20:06:26.000Z",
+      "summary": "GitHub Security Labが無料のGitHub CLI拡張「gh secure」を公開しました。公開リポジトリの設定を検査し、ブランチ保護やDependabotなど5つの設定を支援します。ソースコード自体は変更せず、--dry-runオプションで変更内容の事前確認も可能です。",
+      "headline": "GitHubが基本セキュリティ設定を支援するCLI拡張「gh secure」を公開",
+      "points": [
+        "GitHub Security Labが無料のGitHub CLI拡張「gh secure」を公開しました。",
+        "公開リポジトリの設定を検査し、ブランチ保護やDependabotなど5つの設定を支援します。",
+        "ソースコード自体は変更せず、--dry-runオプションで変更内容の事前確認も可能です。"
+      ],
+      "impact": "公開リポジトリの管理者は、GitHub CLIに拡張機能を導入してセキュリティ設定を確認できます。",
+      "glossary": [
+        {
+          "term": "ブランチ保護",
+          "explanation": "重要なブランチへの直接の変更を防ぎ、レビューを必須にする機能です。"
+        },
+        {
+          "term": "Dependabot",
+          "explanation": "プロジェクトが依存するライブラリの脆弱性を検知・更新するツールです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/hakufukusha/articles/b09c2d2cb8da26",
+      "title": "暗号資産取引botにJevを組み込んでみた｜価格判断からニュースイベントの構造化へ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T01:00:07.000Z",
+      "summary": "AIモデル「Jev」を使い、ニュースから取引制限や事故などの状態確率を抽出します。価格データ処理は通常コードで行い、AIは自然文の解釈と確率出力に特化させました。抽出した確率を3領域に分類し、実際の取引判断は通常コード側のポリシーで処理します。",
+      "headline": "暗号資産取引botでAIにニュースの構造化と状態判定を担当させる設計が公開",
+      "points": [
+        "AIモデル「Jev」を使い、ニュースから取引制限や事故などの状態確率を抽出します。",
+        "価格データ処理は通常コードで行い、AIは自然文の解釈と確率出力に特化させました。",
+        "抽出した確率を3領域に分類し、実際の取引判断は通常コード側のポリシーで処理します。"
+      ],
+      "impact": "暗号資産取引botの開発者は、AIを自然文の構造化に限定する設計手法を参考にできます。",
+      "glossary": [
+        {
+          "term": "ボラティリティ",
+          "explanation": "価格の変動の激しさを表す度合いのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/tessei/articles/d574d10ce8529f",
+      "title": "MCPとは何なのか？ AIと外部ツールをつなぐ共通規格",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T00:57:19.000Z",
+      "summary": "MCPはAIアプリケーションが外部のツールやデータに接続するための共通規格です。Host、Client、Serverの3要素で構成され、接続処理を共通化できます。Serverは実行機能のToolsやデータ参照のResourcesなどを提供します。",
+      "headline": "AIと外部ツールを接続する共通規格「MCP」の仕組みと役割が解説される",
+      "points": [
+        "MCPはAIアプリケーションが外部のツールやデータに接続するための共通規格です。",
+        "Host、Client、Serverの3要素で構成され、接続処理を共通化できます。",
+        "Serverは実行機能のToolsやデータ参照のResourcesなどを提供します。"
+      ],
+      "impact": "AI連携機能を開発するエンジニアは、外部ツールとの接続方式やアクセス権限の設計に活用できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIと外部のツールやデータを接続するための共通規格のことです。"
+        },
+        {
+          "term": "Function Calling",
+          "explanation": "AIモデルが外部の関数やツールを呼び出すための引数を生成する仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://qiita.com/ohe009528/items/7cb5eda4f8b79569ebc9",
+      "title": "Agent Harness 構築：規約・隔離・Hooks",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T06:17:10.000Z",
+      "summary": "規約目次、JSONタスク一覧、サンドボックス、Hooksの4層で制約を設けます。入口となるAGENTS.mdは目次に徹し、詳細と分離して100行以内に抑えます。長期タスクの改ざんを防ぐため、タスク一覧は固定スキーマのJSON形式で管理します。",
+      "headline": "コーディングAIの暴走を防ぐガードレール構築手法が4ステップで解説される",
+      "points": [
+        "規約目次、JSONタスク一覧、サンドボックス、Hooksの4層で制約を設けます。",
+        "入口となるAGENTS.mdは目次に徹し、詳細と分離して100行以内に抑えます。",
+        "長期タスクの改ざんを防ぐため、タスク一覧は固定スキーマのJSON形式で管理します。"
+      ],
+      "impact": "コーディングAIを導入する開発者は、約30分でリポジトリに安全制御の仕組みを構築できます。",
+      "glossary": [
+        {
+          "term": "サンドボックス",
+          "explanation": "プログラムの動作を制限し、システムに害が及ばないよう隔離された環境です。"
+        },
+        {
+          "term": "Linter",
+          "explanation": "ソースコードを自動解析し、文法エラーや規約違反を検出するツールのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://qiita.com/suwa_nobu/items/240970ccdfad5dc1d0d9",
+      "title": "AI に料金や年収を調べさせると、見込みの数字を先に検索語へ入れるのか",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T06:15:26.000Z",
+      "summary": "回答の推測値を先に検索語へ入れて裏付けを探す「Search Smuggling」と呼ばれる現象が報告されました。11種類のモデルを対象にした実験では、実行全体の半分以上で検索語に金額が含まれていました。日本語による検証でも、一部のAIが指定の金額を検索語に含めて調査し、答えに反映させていました。",
+      "headline": "AIが見込みの数字を検索語に入れて調査を偏らせる現象が報告される",
+      "points": [
+        "回答の推測値を先に検索語へ入れて裏付けを探す「Search Smuggling」と呼ばれる現象が報告されました。",
+        "11種類のモデルを対象にした実験では、実行全体の半分以上で検索語に金額が含まれていました。",
+        "日本語による検証でも、一部のAIが指定の金額を検索語に含めて調査し、答えに反映させていました。"
+      ],
+      "glossary": [
+        {
+          "term": "パーセンタイル",
+          "explanation": "データを小さい順に並べた際、全体のどの割合に位置するかを示す統計的な数値のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
+      "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
+      "source": "ITmedia NEWS",
+      "genre": "infra",
+      "publishedAt": "2026-12-14T06:18:39.000Z",
+      "summary": "12月14日未明からAzure Storage基盤で障害が発生し、国内外で仮想マシンなど12以上のサービスに影響が出ました。サーバ管理ソフトのメモリ破損兆候が確認されており、直近のソフトウェアや構成の変更が疑われています。サーバを全停止させない復旧手順を適用し、同日午後1時30分に復旧が完了しました。",
+      "headline": "Microsoft Azureで世界規模の障害が発生し午後1時半に復旧",
+      "points": [
+        "12月14日未明からAzure Storage基盤で障害が発生し、国内外で仮想マシンなど12以上のサービスに影響が出ました。",
+        "サーバ管理ソフトのメモリ破損兆候が確認されており、直近のソフトウェアや構成の変更が疑われています。",
+        "サーバを全停止させない復旧手順を適用し、同日午後1時30分に復旧が完了しました。"
+      ],
+      "glossary": [
+        {
+          "term": "リージョン",
+          "explanation": "クラウドサービスを構成するデータセンターが集約されている地理的な拠点の単位。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003985/",
+      "title": "求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も",
+      "source": "ITmedia NEWS",
+      "genre": "infra",
+      "publishedAt": "2026-12-13T22:24:54.000Z",
+      "summary": "求人マッチング「Wantedly」が不正アクセスを受け、全サービスを停止したと報じられました。求人サービスに加えて、名刺管理や採用管理機能などの全機能が停止対象となっています。",
+      "headline": "Wantedlyが不正アクセスを受け全サービスを一時停止",
+      "points": [
+        "求人マッチング「Wantedly」が不正アクセスを受け、全サービスを停止したと報じられました。",
+        "求人サービスに加えて、名刺管理や採用管理機能などの全機能が停止対象となっています。"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004001/",
+      "title": "「じゃらんnet」定期メンテ延長、作業中に不審なアクセス リクルート「情報漏えいの有無は調査中」",
+      "source": "ITmedia NEWS",
+      "genre": "infra",
+      "publishedAt": "2026-12-14T04:40:31.000Z",
+      "summary": "12月14日の定期メンテ中に外部からの不審なアクセスを検知し、関連サービスの提供を一時停止しました。サイトの再開時期は未定となっており、リクルートは情報漏えいの有無や原因について調査を進めています。同社が12月10日に公表した関連システムへの不正アクセスとは無関係であるとしています。",
+      "headline": "じゃらんnetがメンテ中に不審なアクセスを検知し再開を未定に",
+      "points": [
+        "12月14日の定期メンテ中に外部からの不審なアクセスを検知し、関連サービスの提供を一時停止しました。",
+        "サイトの再開時期は未定となっており、リクルートは情報漏えいの有無や原因について調査を進めています。",
+        "同社が12月10日に公表した関連システムへの不正アクセスとは無関係であるとしています。"
+      ],
+      "impact": "予約済みの利用者は完了メールを確認し、変更やキャンセルが必要な場合は宿泊施設等へ直接連絡する必要があります。",
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "Hacker News",
+      "genre": "backend",
+      "publishedAt": "2026-12-13T19:39:58Z",
+      "summary": "M4搭載MacやMacBook Neoに対応するGravity Linuxのアルファ版が公開されました。Vulkan 1.4やD3D12に対応し、Elden Ringなどが動作します。コアチーム未検証の機器はインストーラーで開発者モード扱いとなります。",
+      "headline": "M4 Mac向けGravity Linuxアルファ版が公開",
+      "points": [
+        "M4搭載MacやMacBook Neoに対応するGravity Linuxのアルファ版が公開されました。",
+        "Vulkan 1.4やD3D12に対応し、Elden Ringなどが動作します。",
+        "コアチーム未検証の機器はインストーラーで開発者モード扱いとなります。"
+      ],
+      "impact": "M4 Mac利用者はmacOS端末からcurlコマンドを実行して導入を試せます。",
+      "glossary": [
+        {
+          "term": "Vulkan",
+          "explanation": "コンピュータのグラフィックスと演算を高速化する標準API。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "title": "Rust Needs to Decentralize",
+      "source": "Hacker News",
+      "genre": "backend",
+      "publishedAt": "2026-12-13T15:46:35Z",
+      "summary": "開発者がRustプロジェクトの過度な中央集権化と機能開発の停滞を指摘しました。言語RFCの決定にかかる時間は他言語より著しく長く、年々遅くなっています。2023年に提出された言語RFCの半数近くが3年以上決定を待っています。",
+      "headline": "Rustの意思決定遅延と中央集権化への懸念が提起",
+      "points": [
+        "開発者がRustプロジェクトの過度な中央集権化と機能開発の停滞を指摘しました。",
+        "言語RFCの決定にかかる時間は他言語より著しく長く、年々遅くなっています。",
+        "2023年に提出された言語RFCの半数近くが3年以上決定を待っています。"
+      ],
+      "glossary": [
+        {
+          "term": "RFC",
+          "explanation": "仕様や方針の変更をコミュニティに提案し議論するための公開文書。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "summary": "AppleがiPhone20周年に合わせ大量の新製品を発売すると報じられました。単年で最多となるiPhone群や初のスマートグラスが登場する見通しです。M7チップや刷新されたApple Watchなども計画に含まれています。",
+      "headline": "Appleが2027年に多数の新製品を投入と報道",
+      "points": [
+        "AppleがiPhone20周年に合わせ大量の新製品を発売すると報じられました。",
+        "単年で最多となるiPhone群や初のスマートグラスが登場する見通しです。",
+        "M7チップや刷新されたApple Watchなども計画に含まれています。"
+      ],
+      "glossary": [
+        {
+          "term": "スマートグラス",
+          "explanation": "眼鏡型の端末で、視界に情報や映像を重ねて表示できる機器。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-13T14:14:38Z",
+      "summary": "古いEcho DotとAIへの音声指示で144km²のゲーム空間が開発されました。CodexやThree.jsを用い、指示のやり取りのみで3週間で完成させました。公開後最初の1週間で約1000人がプレイし、地元住民にも親しまれました。",
+      "headline": "音声対話を用いて故郷を再現した3Dゲームを構築",
+      "points": [
+        "古いEcho DotとAIへの音声指示で144km²のゲーム空間が開発されました。",
+        "CodexやThree.jsを用い、指示のやり取りのみで3週間で完成させました。",
+        "公開後最初の1週間で約1000人がプレイし、地元住民にも親しまれました。"
+      ],
+      "glossary": [
+        {
+          "term": "Three.js",
+          "explanation": "ウェブブラウザ上で手軽に3D描画を行うためのJavaScriptライブラリ。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 120,
+    "shortlisted": 80,
+    "bodyFailures": 2,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 32216,
+    "outputTokens": 10918
+  },
+  "offline": false
+}
