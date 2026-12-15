@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-15</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月15日(火)</p>
+<p class="meta">更新 2026-12-15 22:18 · 取得ソース 23/23 · 選定 20件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">2</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAIがPCを音声や文字で自動操作するSkydiveを発表</a></h3>
+<p class="orig">原題: Meet Skydive</p>
+<p class="src">出典: <a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAI News</a> · 2026-12-15</p>
+<ul class="points"><li>音声や文字の指示を受け、画面の確認やクリック、文字入力を高速に代行する新インターフェースです。</li><li>GPT-6モデルを活用し、従来のChatGPTによるPC操作機能と比べて10倍以上高速に動作します。</li><li>macOS版ChatGPTアプリで一部地域を除くProやBusiness Premium向けに提供を開始しました。</li></ul><p class="impact"><b>影響</b>対象地域のProやBusiness Premiumユーザーは、macOSアプリから機能を起動して利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>インターフェース</dt><dd>コンピューターと人間、あるいはプログラム同士が情報をやり取りするための接点や仕組みのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004030/" target="_blank" rel="noopener noreferrer">GoogleがGemini Liveを強化し会話終了後も作業代行可能に</a></h3>
+<p class="orig">原題: Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/15/2000004030/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-15</p>
+<ul class="points"><li>音声対話モデルGemini 4 Liveを採用し、会話終了後も裏で複数作業を並行して代行できるようになりました。</li><li>日本を含む世界のAndroidやiOS向けに順次無料提供され、70以上の言語や方言に対応します。</li><li>カメラ映像や画面共有を用いた作業依頼にも対応し、メール送信など重要操作では事前の許可を求めます。</li></ul><p class="impact"><b>影響</b>日本などのAndroidやiOS利用者は、Geminiアプリを通じて音声や画面共有で複数作業を代行依頼できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>人の指示を受けて自律的に状況を判断し、一連の作業や処理を代行するAIのこと。</dd><dt>バックグラウンド</dt><dd>画面上に表示されていなくても、システムの裏側でプログラムが動作し続ける状態のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004027/" target="_blank" rel="noopener noreferrer">OpenAIがChatGPTの「Chat」と「Work」機能を統合した</a></h3>
+<p class="orig">原題: OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/15/2000004027/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-15</p>
+<ul class="points"><li>個別のタブを廃止し、1つの会話内で通常の質問から複雑な業務の遂行まで実行可能になります。</li><li>複雑なタスクでは自動で推論レベルが切り替わるほか、手動でモデルや推論レベルを選択することも可能です。</li><li>PlusやProなどのプランでChatGPTとCodexの利用枠が共通化され、トークン単位で計測されます。</li></ul><p class="impact"><b>影響</b>ユーザーは「設定」の「使用状況」から利用枠の残量やリセット時期を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>トークン</dt><dd>AIがテキストを処理する際に文章を細分化した最小の単位のことです。</dd><dt>Codex</dt><dd>プログラミングコードの生成や修正などを支援する専用のAI機能のことです。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAIがPCを音声や文字で自動操作するSkydiveを発表</a></h3>
+<p class="orig">原題: Meet Skydive</p>
+<p class="src">出典: <a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAI News</a> · 2026-12-15</p>
+<ul class="points"><li>音声や文字の指示を受け、画面の確認やクリック、文字入力を高速に代行する新インターフェースです。</li><li>GPT-6モデルを活用し、従来のChatGPTによるPC操作機能と比べて10倍以上高速に動作します。</li><li>macOS版ChatGPTアプリで一部地域を除くProやBusiness Premium向けに提供を開始しました。</li></ul><p class="impact"><b>影響</b>対象地域のProやBusiness Premiumユーザーは、macOSアプリから機能を起動して利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>インターフェース</dt><dd>コンピューターと人間、あるいはプログラム同士が情報をやり取りするための接点や仕組みのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004030/" target="_blank" rel="noopener noreferrer">GoogleがGemini Liveを強化し会話終了後も作業代行可能に</a></h3>
+<p class="orig">原題: Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/15/2000004030/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-15</p>
+<ul class="points"><li>音声対話モデルGemini 4 Liveを採用し、会話終了後も裏で複数作業を並行して代行できるようになりました。</li><li>日本を含む世界のAndroidやiOS向けに順次無料提供され、70以上の言語や方言に対応します。</li><li>カメラ映像や画面共有を用いた作業依頼にも対応し、メール送信など重要操作では事前の許可を求めます。</li></ul><p class="impact"><b>影響</b>日本などのAndroidやiOS利用者は、Geminiアプリを通じて音声や画面共有で複数作業を代行依頼できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>人の指示を受けて自律的に状況を判断し、一連の作業や処理を代行するAIのこと。</dd><dt>バックグラウンド</dt><dd>画面上に表示されていなくても、システムの裏側でプログラムが動作し続ける状態のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004027/" target="_blank" rel="noopener noreferrer">OpenAIがChatGPTの「Chat」と「Work」機能を統合した</a></h3>
+<p class="orig">原題: OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/15/2000004027/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-15</p>
+<ul class="points"><li>個別のタブを廃止し、1つの会話内で通常の質問から複雑な業務の遂行まで実行可能になります。</li><li>複雑なタスクでは自動で推論レベルが切り替わるほか、手動でモデルや推論レベルを選択することも可能です。</li><li>PlusやProなどのプランでChatGPTとCodexの利用枠が共通化され、トークン単位で計測されます。</li></ul><p class="impact"><b>影響</b>ユーザーは「設定」の「使用状況」から利用枠の残量やリセット時期を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>トークン</dt><dd>AIがテキストを処理する際に文章を細分化した最小の単位のことです。</dd><dt>Codex</dt><dd>プログラミングコードの生成や修正などを支援する専用のAI機能のことです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004025/" target="_blank" rel="noopener noreferrer">OpenAIが音声やテキストでPCを高速操作する新機能「Skydive」を発表</a></h3>
+<p class="orig">原題: OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/15/2000004025/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-15</p>
+<ul class="points"><li>OpenAIは12月14日、画面ライブ映像と音声でAIがPCをリアルタイム操作する機能「Skydive」を発表しました。</li><li>macOS版ChatGPT Proなどのユーザー向けに段階的に提供を開始し、従来と比べ応答速度が最大26倍高速化しています。</li><li>利用枠はサブスクに含まれ、危険な操作の自動阻止や送信前の確認など安全性に配慮した仕組みも備えています。</li></ul><p class="impact"><b>影響</b>対象ユーザーはmacOS版ChatGPTアプリを最新版に更新し、初回に画面収録や操作権限などを許可して利用を開始する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>ユーザーの指示や環境に応じて自動で判断し作業を実行する自律型システムのこと。</dd><dt>ベンチマーク</dt><dd>コンピュータやソフトウェアの処理性能を測定・比較するための指標やプログラムのこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207/" target="_blank" rel="noopener noreferrer">AWSがClaude 5.5対応やBedrock新コンソールなどを発表</a></h3>
+<p class="orig">原題: 週刊AWS – 2026/12/07週</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-14</p>
+<ul class="points"><li>Claude Sonnet 5.5がAmazon Bedrockの日本クロスリージョン推論に対応しました。</li><li>Bedrockの新コンソール導入やOpenAI GPTモデル向けWeb Searchの提供が始まりました。</li><li>RDS for SQL ServerでBYOMのメジャーバージョンアップグレードが可能になりました。</li></ul><p class="impact"><b>影響</b>AWS利用者は、新しくなったBedrockコンソールや各追加機能を自社環境で利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>クロスリージョン推論</dt><dd>複数の地域拠点に処理リクエストを自動分散させ、安定した処理を維持する仕組みです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/modelflare_dev/articles/15356b6596dac6" target="_blank" rel="noopener noreferrer">OpenAIがGPT-6.3 Astraのデモや活用例を公開</a></h3>
+<p class="orig">原題: GPT-6.3 Astra のデモ・プロンプト・API 料金</p>
+<p class="src">出典: <a href="https://zenn.dev/modelflare_dev/articles/15356b6596dac6" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-15</p>
+<ul class="points"><li>音声と動画を連動させた3D推論や対話型アプリの制作例が紹介されました。</li><li>話し方の口癖を抽出するプロンプトや、オフラインで動くピアノ練習画面の生成例が示されました。</li><li>OpenAIのResponses APIは音声入力や動画理解ツールに対応しています。</li></ul><p class="impact"><b>影響</b>Astraを使う開発者や利用者は、各ツールが対応する入力形式を確認して利用する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>フィラー</dt><dd>会話の合間に「えーと」「あの」などと言葉を埋めるために発せられるつなぎ表現のことです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank" rel="noopener noreferrer">DeepSeekがV4.1-Flash-1214へモデルを更新</a></h3>
+<p class="orig">原題: DeepSeek-v4.1-Flash-1214</p>
+<p class="src">出典: <a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-14</p>
+<ul class="points"><li>最新版DeepSeek-V4.1-Flash-1214が公開され、WebやAPIが更新されました。</li><li>API名deepseek-flashや価格は据え置きで、並行ツール呼出により処理時間が短縮されました。</li><li>画面情報を認識して自律的にPCを操作するComputer Use能力が強化されました。</li></ul><p class="impact"><b>影響</b>deepseek-flashの利用者は、設定や料金を変更することなく更新されたモデルを利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Computer Use</dt><dd>AIが画面表示を視覚的に理解し、マウスやキーボードなどのPC操作を自律して行う機能です。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/" target="_blank" rel="noopener noreferrer">AnthropicがClaudeによるスマホ向けウィジェット作成を発表</a></h3>
+<p class="orig">原題: Claude now lets you create widgets on iOS and Android</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-15</p>
+<ul class="points"><li>Claudeに指示を出すだけで、iOSやAndroid向けの自作ウィジェットを作成できます。</li><li>連携させたアプリやWebサイトを知識ベースとしてウィジェットに活用できます。</li><li>Pro、Max、Ultraの契約者が対象で、Android 12やiOS 26.4以上に対応します。</li></ul><p class="impact"><b>影響</b>Pro、Max、Ultraの契約者は、対応端末のClaudeからウィジェットの作成と配置を行えます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ウィジェット</dt><dd>スマホの画面上に常駐し、アプリを開かずに情報確認や操作ができる小型の表示機能です。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/" target="_blank" rel="noopener noreferrer">AWSがSRAに沿ったセキュリティ設計を支援するSA3を公開</a></h3>
+<p class="orig">原題: Security Architect Agent for AWS (SA3) の紹介: AWS SRA に沿ったセキュリティ設計を支援する MCP サーバー</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-15</p>
+<ul class="points"><li>AIアシスタント向けにAWS SRA準拠の設計や実装計画を作るオープンソースのMCPサーバーです。</li><li>約300アカウントの社内テストでは、約1分で評価し2分未満で修復計画を提示しました。</li><li>デプロイにはuvやgitのほか、KiroやClaude CodeなどのMCPクライアントが必要です。</li></ul><p class="impact"><b>影響</b>AWS環境のセキュリティ設計を効率化したい開発者は、CloudFormation等を用いてSA3を導入できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AWS SRA</dt><dd>AWSが提供する、複数アカウント環境向けセキュリティ設計の規範ガイダンス。</dd><dt>MCP</dt><dd>AIモデルと外部のツールやデータソースを接続するための共通規格。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/Guihakka2/items/6780e3e524e2e3334e8d" target="_blank" rel="noopener noreferrer">自作CLIにMCP対応を追加しAIから安全に実行可能に</a></h3>
+<p class="orig">原題: 自作 CLI に --mcp を足して AI エージェントから使えるようにする：依存ゼロで書く安全な MCP サーバー</p>
+<p class="src">出典: <a href="https://qiita.com/Guihakka2/items/6780e3e524e2e3334e8d" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-12-15</p>
+<ul class="points"><li>自作CLIに--mcpオプションを追加し、外部依存なしで安全なMCPサーバーを実装しました。</li><li>stdio上のJSON-RPC 2.0を直接記述し、秘密情報を返さずに結果だけを要約して返します。</li><li>プロジェクト外パスの拒否やシェルの不使用など、AIの入力を信用しない安全対策を施しました。</li></ul><p class="impact"><b>影響</b>AIエージェントに機密ログや環境変数を直接読み取らせたくない開発者が参考にできます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>JSON-RPC</dt><dd>ネットワーク経由でプログラムの機能を呼び出すための、JSON形式の通信仕様。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/53able/articles/07b245dfba12f7" target="_blank" rel="noopener noreferrer">Mac版ChatGPTに画面を見ながら操作代行するSkydiveが登場</a></h3>
+<p class="orig">原題: Skydiveが出たので、Codexとどう使い分けるか考えてみた</p>
+<p class="src">出典: <a href="https://zenn.dev/53able/articles/07b245dfba12f7" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-15</p>
+<ul class="points"><li>GPT-6.1 Terraを搭載し、デスクトップ映像を見ながら音声や文字の指示で操作を代行します。</li><li>反応速度は従来版Fastに比べ最大26倍で、OSWorld 2.1の課題時間を約2分に短縮しました。</li><li>日本ではMac版ProやBusiness Premiumから順次提供され、利用枠はCodexと共有されます。</li></ul><p class="impact"><b>影響</b>画面操作の自動化を試したいユーザーは、権限の許可や通知の停止などの設定を行って利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>画面収録</dt><dd>ディスプレイに表示されている画面の内容をリアルタイムに取得・記録する機能。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/wishoworld/articles/d782b4808c76e3" target="_blank" rel="noopener noreferrer">3万店以上の買い物情報をAIが参照できるMCPサーバーが公開</a></h3>
+<p class="orig">原題: AIエージェントに3万店舗のショッピングカタログを持たせる：wisho.world の MCP サーバーを使う</p>
+<p class="src">出典: <a href="https://zenn.dev/wishoworld/articles/d782b4808c76e3" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-15</p>
+<ul class="points"><li>オンラインショップやサービスのカタログwisho.worldがMCP対応サーバーを公開しました。</li><li>Streamable HTTPで提供され、APIキーやユーザー登録なしで無料利用できます。</li><li>Claude DesktopやCursorなどの設定ファイルにURLを追加するだけで導入可能です。</li></ul><p class="impact"><b>影響</b>買い物や商品比較機能をエージェントに組み込みたい開発者は、設定にエンドポイントを追加して試せます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Streamable HTTP</dt><dd>データを細かく分割しながら連続して送受信できるHTTPの通信方式。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/wqtfdmscd/items/27d2536f85622a868fa4" target="_blank" rel="noopener noreferrer">長尺AI動画生成API3種の比較と自動選択手法が公開</a></h3>
+<p class="orig">原題: 45秒長尺AI動画生成API 3強比較（2026年12月）：Kling 4.5 vs HappyWan vs Seedance 2.5 — AIアニメ・70素材参照・動画編集の使い分けとPython自動ルーティング</p>
+<p class="src">出典: <a href="https://qiita.com/wqtfdmscd/items/27d2536f85622a868fa4" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-12-15</p>
+<ul class="points"><li>Kling 4.5、HappyWan、Seedance 2.5の仕様と特徴が比較されました。</li><li>Kling 4.5は下書きから同一の動きのまま1080pへ昇格可能です。</li><li>HappyWanは最大70点、Seedance 2.5は最大50点の素材参照に対応します。</li></ul><p class="impact"><b>影響</b>動画生成APIを利用する開発者は、ショットの要件に応じたモデルの自動ルーティングを検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プレビズ</dt><dd>本制作の前に構図やカメラワーク、動きを確認するための試作映像。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/2026/12/14/training-java-ahead-of-time-updates/" target="_blank" rel="noopener noreferrer">Project LeydenがJITコンパイルの事前処理対応を進める</a></h3>
+<p class="orig">原題: Training Java: Ahead of Time Updates from Project Leyden</p>
+<p class="src">出典: <a href="https://inside.java/2026/12/14/training-java-ahead-of-time-updates/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-12-14</p>
+<ul class="points"><li>Project Leydenは事前処理により起動や性能到達の高速化を図ります。</li><li>JDK 25以降、クラスロードやリンク、プロファイリングを事前に移行しました。</li><li>現在はJITコンパイル作業を事前に処理する開発が進められています。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>JITコンパイル</dt><dd>実行時にコードを機械語へ変換しプログラムを高速に動作させる仕組み。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/kipcop/articles/f35-vue-35x5-visual-regression" target="_blank" rel="noopener noreferrer">Playwrightによる外観崩れ検知テストの実装法が解説される</a></h3>
+<p class="orig">原題: 【付録】ビジュアルリグレッションテストで見た目の崩れを検知する - 35日でフロントエンドの基礎を完全に理解する</p>
+<p class="src">出典: <a href="https://zenn.dev/kipcop/articles/f35-vue-35x5-visual-regression" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2026-12-15</p>
+<ul class="points"><li>CSSの変更による表示崩れを検知するビジュアルテストの手法が紹介されました。</li><li>基準画像と変更後の画面をピクセル単位で比較し差分を検出します。</li><li>PlaywrightのtoHaveScreenshot機能を使い追加導入なしで実装できます。</li></ul><p class="impact"><b>影響</b>UIの崩れを防ぎたいフロントエンド開発者は、Playwrightの画像比較テストを導入できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ビジュアルリグレッションテスト</dt><dd>画面の画像を過去のものと比較し、意図しない見た目の変化を検知するテスト。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/" target="_blank" rel="noopener noreferrer">AWS Network Firewallがコンテナ向けORとNOTに対応</a></h3>
+<p class="orig">原題: AWS Network Firewall adds logical operators for container attribute filters</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-14</p>
+<ul class="points"><li>EKSとECSの属性フィルタで論理演算子ORとNOTが利用可能になりました。</li><li>条件をまとめることで、必要なコンテナ関連付けの数を大幅に削減できます。</li><li>app=payments-* のようなワイルドカードパターンとの併用も可能です。</li></ul><p class="impact"><b>影響</b>EKSやECSでファイアウォールを管理するユーザーは、論理演算子を使ってルールを簡潔にまとめられます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>論理演算子</dt><dd>複数の条件を組み合わせたり否定したりして判定を行うための演算子。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/14/2000004007/" target="_blank" rel="noopener noreferrer">Microsoft Azureで大規模障害が発生し約11時間後に復旧した</a></h3>
+<p class="orig">原題: Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/14/2000004007/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-14</p>
+<ul class="points"><li>Azure Storage基盤の一部で利用不能が発生し、仮想マシンやデータベースなどの関連サービスにも影響が及んだ。</li><li>原因は管理ソフトのメモリ破損で、日本時間14日午前2時20分から約11時間10分にわたり障害が続いた。</li><li>Microsoftは完全復旧から72時間以内に暫定的な障害事後報告書を公開し、詳細や再発防止策を示す予定である。</li></ul><p class="impact"><b>影響</b>影響が残っているAzure顧客はMicrosoftによる個別対応を受け、72時間以内に公開される障害報告書を確認する必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>仮想マシン</dt><dd>物理的なコンピューター上でソフトウェアを用いて作成・実行される仮想的なコンピューター環境。</dd><dt>メモリ破損</dt><dd>プログラムの不具合などにより、コンピューターの記憶領域にあるデータが意図せず破壊される現象。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://engineers.ntt-west.co.jp/entry/2026/12/15/093000" target="_blank" rel="noopener noreferrer">NTT西日本がAWS環境でDistrolessの攻撃抑制効果を検証した</a></h3>
+<p class="orig">原題: Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証 - NTT WEST Engineers&#39; Blog</p>
+<p class="src">出典: <a href="https://engineers.ntt-west.co.jp/entry/2026/12/15/093000" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-15</p>
+<ul class="points"><li>SSTI脆弱性を持つPythonアプリをDebianとDistrolessで構築し、侵害時の攻撃抑制効果を比較検証した。</li><li>検証の結果、Distroless環境ではシェルが存在しないため、OSコマンドの実行が阻止されエラーになることが確認された。</li></ul><p class="impact"><b>影響</b>コンテナアプリを開発・運用する人は、Distrolessによる攻撃抑制効果や併用すべき設定の確認に活用できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Distroless</dt><dd>実行に必要なランタイムや依存関係のみを含み、シェルなどを省いた軽量でセキュアなコンテナイメージ。</dd><dt>SSTI</dt><dd>テンプレートエンジンに入力された悪意あるコードがサーバー上で評価・実行されてしまう脆弱性のこと。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/" target="_blank" rel="noopener noreferrer">ロボットの動作習得には人間の模倣よりシミュレーションでの強化学習が必要と判明</a></h3>
+<p class="orig">原題: AI taught robots to think. Now they need to learn to move.</p>
+<p class="src">出典: <a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> · 2026-12-15</p>
+<ul class="points"><li>ロボットの高度な動作や失敗からの回復力を養うには、人間の動作を模倣する学習だけでは不十分だと指摘された。</li><li>Eka Roboticsの取り組みでは、3時間のシミュレーションで約100日分相当の動作経験を安全に獲得させた。</li><li>シミュレーション環境での試行錯誤により、実機を破損させずに多様な障害や力加減への対応を学習できる。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>強化学習</dt><dd>AIが試行錯誤を繰り返し、与えられた目標を達成するための最適な行動パターンを学ぶ手法のこと。</dd><dt>テレオペレーション</dt><dd>人間が専用の装置などを使い、離れた場所からロボットや機械を遠隔で操作する技術のこと。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://github.com/ds-kimi/keytremor" target="_blank" rel="noopener noreferrer">MacBookの内蔵運動センサーからキー入力を読み取る手法が公開</a></h3>
+<p class="orig">原題: MacBooks can feel what you type: read keystrokes from the built-in motion sensor</p>
+<p class="src">出典: <a href="https://github.com/ds-kimi/keytremor" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-15</p>
+<ul class="points"><li>MacBookの内蔵加速度センサーとジャイロスコープの振動データから入力キーを推測するツールが公開されました。</li><li>macOS 26では特別な権限や通知なしで、毎秒800回の頻度で運動センサーの値を読み取れます。</li><li>入力タイミング判明時、モデルは未学習セッションで87.9%の文字を復元し、単一推測の正解率は68%を記録しました。</li></ul><p class="impact"><b>影響</b>Apple Silicon搭載MacBookのユーザーは、無権限アプリが運動センサー経由で入力内容を推測できるリスクに注意する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>加速度センサー</dt><dd>装置の動きや傾き、振動などの速度の変化を計測するセンサー。</dd><dt>ジャイロスコープ</dt><dd>装置の回転速度（角速度）を検出して向きの変化を計測するセンサー。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-14/">← 2026-12-14</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（76）</summary><ul><li><a href="../2026-12-15/">2026-12-15</a></li><li><a href="../2026-12-14/">2026-12-14</a></li><li><a href="../2026-12-13/">2026-12-13</a></li><li><a href="../2026-12-12/">2026-12-12</a></li><li><a href="../2026-12-11/">2026-12-11</a></li><li><a href="../2026-12-10/">2026-12-10</a></li><li><a href="../2026-12-09/">2026-12-09</a></li><li><a href="../2026-12-08/">2026-12-08</a></li><li><a href="../2026-12-07/">2026-12-07</a></li><li><a href="../2026-12-06/">2026-12-06</a></li><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>

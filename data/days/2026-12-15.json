@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T13:18:55.697Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "source": "OpenAI News",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "summary": "音声や文字の指示を受け、画面の確認やクリック、文字入力を高速に代行する新インターフェースです。GPT-6モデルを活用し、従来のChatGPTによるPC操作機能と比べて10倍以上高速に動作します。macOS版ChatGPTアプリで一部地域を除くProやBusiness Premium向けに提供を開始しました。",
+      "headline": "OpenAIがPCを音声や文字で自動操作するSkydiveを発表",
+      "points": [
+        "音声や文字の指示を受け、画面の確認やクリック、文字入力を高速に代行する新インターフェースです。",
+        "GPT-6モデルを活用し、従来のChatGPTによるPC操作機能と比べて10倍以上高速に動作します。",
+        "macOS版ChatGPTアプリで一部地域を除くProやBusiness Premium向けに提供を開始しました。"
+      ],
+      "impact": "対象地域のProやBusiness Premiumユーザーは、macOSアプリから機能を起動して利用できます。",
+      "glossary": [
+        {
+          "term": "インターフェース",
+          "explanation": "コンピューターと人間、あるいはプログラム同士が情報をやり取りするための接点や仕組みのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
+      "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T01:18:52.000Z",
+      "summary": "音声対話モデルGemini 4 Liveを採用し、会話終了後も裏で複数作業を並行して代行できるようになりました。日本を含む世界のAndroidやiOS向けに順次無料提供され、70以上の言語や方言に対応します。カメラ映像や画面共有を用いた作業依頼にも対応し、メール送信など重要操作では事前の許可を求めます。",
+      "headline": "GoogleがGemini Liveを強化し会話終了後も作業代行可能に",
+      "points": [
+        "音声対話モデルGemini 4 Liveを採用し、会話終了後も裏で複数作業を並行して代行できるようになりました。",
+        "日本を含む世界のAndroidやiOS向けに順次無料提供され、70以上の言語や方言に対応します。",
+        "カメラ映像や画面共有を用いた作業依頼にも対応し、メール送信など重要操作では事前の許可を求めます。"
+      ],
+      "impact": "日本などのAndroidやiOS利用者は、Geminiアプリを通じて音声や画面共有で複数作業を代行依頼できます。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "人の指示を受けて自律的に状況を判断し、一連の作業や処理を代行するAIのこと。"
+        },
+        {
+          "term": "バックグラウンド",
+          "explanation": "画面上に表示されていなくても、システムの裏側でプログラムが動作し続ける状態のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T22:25:53.000Z",
+      "summary": "個別のタブを廃止し、1つの会話内で通常の質問から複雑な業務の遂行まで実行可能になります。複雑なタスクでは自動で推論レベルが切り替わるほか、手動でモデルや推論レベルを選択することも可能です。PlusやProなどのプランでChatGPTとCodexの利用枠が共通化され、トークン単位で計測されます。",
+      "headline": "OpenAIがChatGPTの「Chat」と「Work」機能を統合した",
+      "points": [
+        "個別のタブを廃止し、1つの会話内で通常の質問から複雑な業務の遂行まで実行可能になります。",
+        "複雑なタスクでは自動で推論レベルが切り替わるほか、手動でモデルや推論レベルを選択することも可能です。",
+        "PlusやProなどのプランでChatGPTとCodexの利用枠が共通化され、トークン単位で計測されます。"
+      ],
+      "impact": "ユーザーは「設定」の「使用状況」から利用枠の残量やリセット時期を確認できます。",
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "AIがテキストを処理する際に文章を細分化した最小の単位のことです。"
+        },
+        {
+          "term": "Codex",
+          "explanation": "プログラミングコードの生成や修正などを支援する専用のAI機能のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T21:49:14.000Z",
+      "summary": "OpenAIは12月14日、画面ライブ映像と音声でAIがPCをリアルタイム操作する機能「Skydive」を発表しました。macOS版ChatGPT Proなどのユーザー向けに段階的に提供を開始し、従来と比べ応答速度が最大26倍高速化しています。利用枠はサブスクに含まれ、危険な操作の自動阻止や送信前の確認など安全性に配慮した仕組みも備えています。",
+      "headline": "OpenAIが音声やテキストでPCを高速操作する新機能「Skydive」を発表",
+      "points": [
+        "OpenAIは12月14日、画面ライブ映像と音声でAIがPCをリアルタイム操作する機能「Skydive」を発表しました。",
+        "macOS版ChatGPT Proなどのユーザー向けに段階的に提供を開始し、従来と比べ応答速度が最大26倍高速化しています。",
+        "利用枠はサブスクに含まれ、危険な操作の自動阻止や送信前の確認など安全性に配慮した仕組みも備えています。"
+      ],
+      "impact": "対象ユーザーはmacOS版ChatGPTアプリを最新版に更新し、初回に画面収録や操作権限などを許可して利用を開始する必要があります。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "ユーザーの指示や環境に応じて自動で判断し作業を実行する自律型システムのこと。"
+        },
+        {
+          "term": "ベンチマーク",
+          "explanation": "コンピュータやソフトウェアの処理性能を測定・比較するための指標やプログラムのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207/",
+      "title": "週刊AWS – 2026/12/07週",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T10:17:30.000Z",
+      "summary": "Claude Sonnet 5.5がAmazon Bedrockの日本クロスリージョン推論に対応しました。Bedrockの新コンソール導入やOpenAI GPTモデル向けWeb Searchの提供が始まりました。RDS for SQL ServerでBYOMのメジャーバージョンアップグレードが可能になりました。",
+      "headline": "AWSがClaude 5.5対応やBedrock新コンソールなどを発表",
+      "points": [
+        "Claude Sonnet 5.5がAmazon Bedrockの日本クロスリージョン推論に対応しました。",
+        "Bedrockの新コンソール導入やOpenAI GPTモデル向けWeb Searchの提供が始まりました。",
+        "RDS for SQL ServerでBYOMのメジャーバージョンアップグレードが可能になりました。"
+      ],
+      "impact": "AWS利用者は、新しくなったBedrockコンソールや各追加機能を自社環境で利用できます。",
+      "glossary": [
+        {
+          "term": "クロスリージョン推論",
+          "explanation": "複数の地域拠点に処理リクエストを自動分散させ、安定した処理を維持する仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/modelflare_dev/articles/15356b6596dac6",
+      "title": "GPT-6.3 Astra のデモ・プロンプト・API 料金",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T01:41:45.000Z",
+      "summary": "音声と動画を連動させた3D推論や対話型アプリの制作例が紹介されました。話し方の口癖を抽出するプロンプトや、オフラインで動くピアノ練習画面の生成例が示されました。OpenAIのResponses APIは音声入力や動画理解ツールに対応しています。",
+      "headline": "OpenAIがGPT-6.3 Astraのデモや活用例を公開",
+      "points": [
+        "音声と動画を連動させた3D推論や対話型アプリの制作例が紹介されました。",
+        "話し方の口癖を抽出するプロンプトや、オフラインで動くピアノ練習画面の生成例が示されました。",
+        "OpenAIのResponses APIは音声入力や動画理解ツールに対応しています。"
+      ],
+      "impact": "Astraを使う開発者や利用者は、各ツールが対応する入力形式を確認して利用する必要があります。",
+      "glossary": [
+        {
+          "term": "フィラー",
+          "explanation": "会話の合間に「えーと」「あの」などと言葉を埋めるために発せられるつなぎ表現のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T12:40:17Z",
+      "summary": "最新版DeepSeek-V4.1-Flash-1214が公開され、WebやAPIが更新されました。API名deepseek-flashや価格は据え置きで、並行ツール呼出により処理時間が短縮されました。画面情報を認識して自律的にPCを操作するComputer Use能力が強化されました。",
+      "headline": "DeepSeekがV4.1-Flash-1214へモデルを更新",
+      "points": [
+        "最新版DeepSeek-V4.1-Flash-1214が公開され、WebやAPIが更新されました。",
+        "API名deepseek-flashや価格は据え置きで、並行ツール呼出により処理時間が短縮されました。",
+        "画面情報を認識して自律的にPCを操作するComputer Use能力が強化されました。"
+      ],
+      "impact": "deepseek-flashの利用者は、設定や料金を変更することなく更新されたモデルを利用できます。",
+      "glossary": [
+        {
+          "term": "Computer Use",
+          "explanation": "AIが画面表示を視覚的に理解し、マウスやキーボードなどのPC操作を自律して行う機能です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T12:24:20.000Z",
+      "summary": "Claudeに指示を出すだけで、iOSやAndroid向けの自作ウィジェットを作成できます。連携させたアプリやWebサイトを知識ベースとしてウィジェットに活用できます。Pro、Max、Ultraの契約者が対象で、Android 12やiOS 26.4以上に対応します。",
+      "headline": "AnthropicがClaudeによるスマホ向けウィジェット作成を発表",
+      "points": [
+        "Claudeに指示を出すだけで、iOSやAndroid向けの自作ウィジェットを作成できます。",
+        "連携させたアプリやWebサイトを知識ベースとしてウィジェットに活用できます。",
+        "Pro、Max、Ultraの契約者が対象で、Android 12やiOS 26.4以上に対応します。"
+      ],
+      "impact": "Pro、Max、Ultraの契約者は、対応端末のClaudeからウィジェットの作成と配置を行えます。",
+      "glossary": [
+        {
+          "term": "ウィジェット",
+          "explanation": "スマホの画面上に常駐し、アプリを開かずに情報確認や操作ができる小型の表示機能です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "title": "Security Architect Agent for AWS (SA3) の紹介: AWS SRA に沿ったセキュリティ設計を支援する MCP サーバー",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T23:42:43.000Z",
+      "summary": "AIアシスタント向けにAWS SRA準拠の設計や実装計画を作るオープンソースのMCPサーバーです。約300アカウントの社内テストでは、約1分で評価し2分未満で修復計画を提示しました。デプロイにはuvやgitのほか、KiroやClaude CodeなどのMCPクライアントが必要です。",
+      "headline": "AWSがSRAに沿ったセキュリティ設計を支援するSA3を公開",
+      "points": [
+        "AIアシスタント向けにAWS SRA準拠の設計や実装計画を作るオープンソースのMCPサーバーです。",
+        "約300アカウントの社内テストでは、約1分で評価し2分未満で修復計画を提示しました。",
+        "デプロイにはuvやgitのほか、KiroやClaude CodeなどのMCPクライアントが必要です。"
+      ],
+      "impact": "AWS環境のセキュリティ設計を効率化したい開発者は、CloudFormation等を用いてSA3を導入できます。",
+      "glossary": [
+        {
+          "term": "AWS SRA",
+          "explanation": "AWSが提供する、複数アカウント環境向けセキュリティ設計の規範ガイダンス。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを接続するための共通規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://qiita.com/Guihakka2/items/6780e3e524e2e3334e8d",
+      "title": "自作 CLI に --mcp を足して AI エージェントから使えるようにする：依存ゼロで書く安全な MCP サーバー",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T12:44:00.000Z",
+      "summary": "自作CLIに--mcpオプションを追加し、外部依存なしで安全なMCPサーバーを実装しました。stdio上のJSON-RPC 2.0を直接記述し、秘密情報を返さずに結果だけを要約して返します。プロジェクト外パスの拒否やシェルの不使用など、AIの入力を信用しない安全対策を施しました。",
+      "headline": "自作CLIにMCP対応を追加しAIから安全に実行可能に",
+      "points": [
+        "自作CLIに--mcpオプションを追加し、外部依存なしで安全なMCPサーバーを実装しました。",
+        "stdio上のJSON-RPC 2.0を直接記述し、秘密情報を返さずに結果だけを要約して返します。",
+        "プロジェクト外パスの拒否やシェルの不使用など、AIの入力を信用しない安全対策を施しました。"
+      ],
+      "impact": "AIエージェントに機密ログや環境変数を直接読み取らせたくない開発者が参考にできます。",
+      "glossary": [
+        {
+          "term": "JSON-RPC",
+          "explanation": "ネットワーク経由でプログラムの機能を呼び出すための、JSON形式の通信仕様。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/53able/articles/07b245dfba12f7",
+      "title": "Skydiveが出たので、Codexとどう使い分けるか考えてみた",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T02:38:16.000Z",
+      "summary": "GPT-6.1 Terraを搭載し、デスクトップ映像を見ながら音声や文字の指示で操作を代行します。反応速度は従来版Fastに比べ最大26倍で、OSWorld 2.1の課題時間を約2分に短縮しました。日本ではMac版ProやBusiness Premiumから順次提供され、利用枠はCodexと共有されます。",
+      "headline": "Mac版ChatGPTに画面を見ながら操作代行するSkydiveが登場",
+      "points": [
+        "GPT-6.1 Terraを搭載し、デスクトップ映像を見ながら音声や文字の指示で操作を代行します。",
+        "反応速度は従来版Fastに比べ最大26倍で、OSWorld 2.1の課題時間を約2分に短縮しました。",
+        "日本ではMac版ProやBusiness Premiumから順次提供され、利用枠はCodexと共有されます。"
+      ],
+      "impact": "画面操作の自動化を試したいユーザーは、権限の許可や通知の停止などの設定を行って利用できます。",
+      "glossary": [
+        {
+          "term": "画面収録",
+          "explanation": "ディスプレイに表示されている画面の内容をリアルタイムに取得・記録する機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/wishoworld/articles/d782b4808c76e3",
+      "title": "AIエージェントに3万店舗のショッピングカタログを持たせる：wisho.world の MCP サーバーを使う",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T02:28:59.000Z",
+      "summary": "オンラインショップやサービスのカタログwisho.worldがMCP対応サーバーを公開しました。Streamable HTTPで提供され、APIキーやユーザー登録なしで無料利用できます。Claude DesktopやCursorなどの設定ファイルにURLを追加するだけで導入可能です。",
+      "headline": "3万店以上の買い物情報をAIが参照できるMCPサーバーが公開",
+      "points": [
+        "オンラインショップやサービスのカタログwisho.worldがMCP対応サーバーを公開しました。",
+        "Streamable HTTPで提供され、APIキーやユーザー登録なしで無料利用できます。",
+        "Claude DesktopやCursorなどの設定ファイルにURLを追加するだけで導入可能です。"
+      ],
+      "impact": "買い物や商品比較機能をエージェントに組み込みたい開発者は、設定にエンドポイントを追加して試せます。",
+      "glossary": [
+        {
+          "term": "Streamable HTTP",
+          "explanation": "データを細かく分割しながら連続して送受信できるHTTPの通信方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://qiita.com/wqtfdmscd/items/27d2536f85622a868fa4",
+      "title": "45秒長尺AI動画生成API 3強比較（2026年12月）：Kling 4.5 vs HappyWan vs Seedance 2.5 — AIアニメ・70素材参照・動画編集の使い分けとPython自動ルーティング",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T13:06:48.000Z",
+      "summary": "Kling 4.5、HappyWan、Seedance 2.5の仕様と特徴が比較されました。Kling 4.5は下書きから同一の動きのまま1080pへ昇格可能です。HappyWanは最大70点、Seedance 2.5は最大50点の素材参照に対応します。",
+      "headline": "長尺AI動画生成API3種の比較と自動選択手法が公開",
+      "points": [
+        "Kling 4.5、HappyWan、Seedance 2.5の仕様と特徴が比較されました。",
+        "Kling 4.5は下書きから同一の動きのまま1080pへ昇格可能です。",
+        "HappyWanは最大70点、Seedance 2.5は最大50点の素材参照に対応します。"
+      ],
+      "impact": "動画生成APIを利用する開発者は、ショットの要件に応じたモデルの自動ルーティングを検討できます。",
+      "glossary": [
+        {
+          "term": "プレビズ",
+          "explanation": "本制作の前に構図やカメラワーク、動きを確認するための試作映像。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates/",
+      "title": "Training Java: Ahead of Time Updates from Project Leyden",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Project Leydenは事前処理により起動や性能到達の高速化を図ります。JDK 25以降、クラスロードやリンク、プロファイリングを事前に移行しました。現在はJITコンパイル作業を事前に処理する開発が進められています。",
+      "headline": "Project LeydenがJITコンパイルの事前処理対応を進める",
+      "points": [
+        "Project Leydenは事前処理により起動や性能到達の高速化を図ります。",
+        "JDK 25以降、クラスロードやリンク、プロファイリングを事前に移行しました。",
+        "現在はJITコンパイル作業を事前に処理する開発が進められています。"
+      ],
+      "glossary": [
+        {
+          "term": "JITコンパイル",
+          "explanation": "実行時にコードを機械語へ変換しプログラムを高速に動作させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/kipcop/articles/f35-vue-35x5-visual-regression",
+      "title": "【付録】ビジュアルリグレッションテストで見た目の崩れを検知する - 35日でフロントエンドの基礎を完全に理解する",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-15T12:32:47.000Z",
+      "summary": "CSSの変更による表示崩れを検知するビジュアルテストの手法が紹介されました。基準画像と変更後の画面をピクセル単位で比較し差分を検出します。PlaywrightのtoHaveScreenshot機能を使い追加導入なしで実装できます。",
+      "headline": "Playwrightによる外観崩れ検知テストの実装法が解説される",
+      "points": [
+        "CSSの変更による表示崩れを検知するビジュアルテストの手法が紹介されました。",
+        "基準画像と変更後の画面をピクセル単位で比較し差分を検出します。",
+        "PlaywrightのtoHaveScreenshot機能を使い追加導入なしで実装できます。"
+      ],
+      "impact": "UIの崩れを防ぎたいフロントエンド開発者は、Playwrightの画像比較テストを導入できます。",
+      "glossary": [
+        {
+          "term": "ビジュアルリグレッションテスト",
+          "explanation": "画面の画像を過去のものと比較し、意図しない見た目の変化を検知するテスト。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+      "title": "AWS Network Firewall adds logical operators for container attribute filters",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "summary": "EKSとECSの属性フィルタで論理演算子ORとNOTが利用可能になりました。条件をまとめることで、必要なコンテナ関連付けの数を大幅に削減できます。app=payments-* のようなワイルドカードパターンとの併用も可能です。",
+      "headline": "AWS Network Firewallがコンテナ向けORとNOTに対応",
+      "points": [
+        "EKSとECSの属性フィルタで論理演算子ORとNOTが利用可能になりました。",
+        "条件をまとめることで、必要なコンテナ関連付けの数を大幅に削減できます。",
+        "app=payments-* のようなワイルドカードパターンとの併用も可能です。"
+      ],
+      "impact": "EKSやECSでファイアウォールを管理するユーザーは、論理演算子を使ってルールを簡潔にまとめられます。",
+      "glossary": [
+        {
+          "term": "論理演算子",
+          "explanation": "複数の条件を組み合わせたり否定したりして判定を行うための演算子。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+      "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+      "source": "ITmedia NEWS",
+      "genre": "infra",
+      "publishedAt": "2026-12-14T06:16:05.000Z",
+      "summary": "Azure Storage基盤の一部で利用不能が発生し、仮想マシンやデータベースなどの関連サービスにも影響が及んだ。原因は管理ソフトのメモリ破損で、日本時間14日午前2時20分から約11時間10分にわたり障害が続いた。Microsoftは完全復旧から72時間以内に暫定的な障害事後報告書を公開し、詳細や再発防止策を示す予定である。",
+      "headline": "Microsoft Azureで大規模障害が発生し約11時間後に復旧した",
+      "points": [
+        "Azure Storage基盤の一部で利用不能が発生し、仮想マシンやデータベースなどの関連サービスにも影響が及んだ。",
+        "原因は管理ソフトのメモリ破損で、日本時間14日午前2時20分から約11時間10分にわたり障害が続いた。",
+        "Microsoftは完全復旧から72時間以内に暫定的な障害事後報告書を公開し、詳細や再発防止策を示す予定である。"
+      ],
+      "impact": "影響が残っているAzure顧客はMicrosoftによる個別対応を受け、72時間以内に公開される障害報告書を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "仮想マシン",
+          "explanation": "物理的なコンピューター上でソフトウェアを用いて作成・実行される仮想的なコンピューター環境。"
+        },
+        {
+          "term": "メモリ破損",
+          "explanation": "プログラムの不具合などにより、コンピューターの記憶領域にあるデータが意図せず破壊される現象。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://engineers.ntt-west.co.jp/entry/2026/12/15/093000",
+      "title": "Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証 - NTT WEST Engineers' Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-15T04:55:49.000Z",
+      "summary": "SSTI脆弱性を持つPythonアプリをDebianとDistrolessで構築し、侵害時の攻撃抑制効果を比較検証した。検証の結果、Distroless環境ではシェルが存在しないため、OSコマンドの実行が阻止されエラーになることが確認された。",
+      "headline": "NTT西日本がAWS環境でDistrolessの攻撃抑制効果を検証した",
+      "points": [
+        "SSTI脆弱性を持つPythonアプリをDebianとDistrolessで構築し、侵害時の攻撃抑制効果を比較検証した。",
+        "検証の結果、Distroless環境ではシェルが存在しないため、OSコマンドの実行が阻止されエラーになることが確認された。"
+      ],
+      "impact": "コンテナアプリを開発・運用する人は、Distrolessによる攻撃抑制効果や併用すべき設定の確認に活用できる。",
+      "glossary": [
+        {
+          "term": "Distroless",
+          "explanation": "実行に必要なランタイムや依存関係のみを含み、シェルなどを省いた軽量でセキュアなコンテナイメージ。"
+        },
+        {
+          "term": "SSTI",
+          "explanation": "テンプレートエンジンに入力された悪意あるコードがサーバー上で評価・実行されてしまう脆弱性のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "summary": "ロボットの高度な動作や失敗からの回復力を養うには、人間の動作を模倣する学習だけでは不十分だと指摘された。Eka Roboticsの取り組みでは、3時間のシミュレーションで約100日分相当の動作経験を安全に獲得させた。シミュレーション環境での試行錯誤により、実機を破損させずに多様な障害や力加減への対応を学習できる。",
+      "headline": "ロボットの動作習得には人間の模倣よりシミュレーションでの強化学習が必要と判明",
+      "points": [
+        "ロボットの高度な動作や失敗からの回復力を養うには、人間の動作を模倣する学習だけでは不十分だと指摘された。",
+        "Eka Roboticsの取り組みでは、3時間のシミュレーションで約100日分相当の動作経験を安全に獲得させた。",
+        "シミュレーション環境での試行錯誤により、実機を破損させずに多様な障害や力加減への対応を学習できる。"
+      ],
+      "glossary": [
+        {
+          "term": "強化学習",
+          "explanation": "AIが試行錯誤を繰り返し、与えられた目標を達成するための最適な行動パターンを学ぶ手法のこと。"
+        },
+        {
+          "term": "テレオペレーション",
+          "explanation": "人間が専用の装置などを使い、離れた場所からロボットや機械を遠隔で操作する技術のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://github.com/ds-kimi/keytremor",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-14T20:43:21Z",
+      "summary": "MacBookの内蔵加速度センサーとジャイロスコープの振動データから入力キーを推測するツールが公開されました。macOS 26では特別な権限や通知なしで、毎秒800回の頻度で運動センサーの値を読み取れます。入力タイミング判明時、モデルは未学習セッションで87.9%の文字を復元し、単一推測の正解率は68%を記録しました。",
+      "headline": "MacBookの内蔵運動センサーからキー入力を読み取る手法が公開",
+      "points": [
+        "MacBookの内蔵加速度センサーとジャイロスコープの振動データから入力キーを推測するツールが公開されました。",
+        "macOS 26では特別な権限や通知なしで、毎秒800回の頻度で運動センサーの値を読み取れます。",
+        "入力タイミング判明時、モデルは未学習セッションで87.9%の文字を復元し、単一推測の正解率は68%を記録しました。"
+      ],
+      "impact": "Apple Silicon搭載MacBookのユーザーは、無権限アプリが運動センサー経由で入力内容を推測できるリスクに注意する必要があります。",
+      "glossary": [
+        {
+          "term": "加速度センサー",
+          "explanation": "装置の動きや傾き、振動などの速度の変化を計測するセンサー。"
+        },
+        {
+          "term": "ジャイロスコープ",
+          "explanation": "装置の回転速度（角速度）を検出して向きの変化を計測するセンサー。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 153,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 35439,
+    "outputTokens": 20675
+  },
+  "offline": false
+}
