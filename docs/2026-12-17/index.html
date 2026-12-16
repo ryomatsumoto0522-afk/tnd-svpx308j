@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-17</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月17日(木)</p>
+<p class="meta">更新 2026-12-17 08:26 · 取得ソース 23/23 · 選定 20件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">3</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener noreferrer">Googleがサイバー防御特化モデルGemini Titaniumを発表</a></h3>
+<p class="orig">原題: Advancing frontier cyber defense with Gemini Titanium</p>
+<p class="src">出典: <a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> · 2026-12-17</p>
+<ul class="points"><li>AIによるサイバー攻撃に対抗するため、新枠組みFairwind Beaconを通じて提供されます。</li><li>Chromiumの検証で競合の5倍の脆弱性を発見し、140件の未知の欠陥を特定しました。</li><li>修正パッチ生成ではテストされた他モデルと比べ、97%超のケースで高品質な結果を出しました。</li></ul><p class="impact"><b>影響</b>承認を受けたパートナー組織は、Fairwind Beaconを通じてモデルを利用し防御を強化できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ペネトレーションテスト</dt><dd>システムの安全性を検証するため、悪意ある攻撃を模擬して実際に侵入を試みるテスト。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.itmedia.co.jp/news/article/2612/17/2000004100/" target="_blank" rel="noopener noreferrer">Googleがサイバー防御特化モデルGemini Titaniumを発表</a></h3>
+<p class="orig">原題: Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/17/2000004100/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-17</p>
+<ul class="points"><li>脆弱性の発見やパッチ生成に加え、マルウェア解析などの高度なセキュリティ業務に対応します。</li><li>外部研究者への48時間の提供では、重要システムから100件超のゼロデイ脆弱性を発見しました。</li><li>厳格な審査を経た組織向けに、新枠組みFairwind Beaconを通じて提供されます。</li></ul><p class="impact"><b>影響</b>承認を受けた組織は、100万トークンあたり入力6ドル、出力30ドルでAPIを利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ゼロデイ脆弱性</dt><dd>修正パッチなどの対策が公開される前に攻撃に悪用される恐れのある欠陥。</dd><dt>リバースエンジニアリング</dt><dd>完成したソフトウェアを逆アセンブルや解析し、構造や動作原理を明らかにすること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener noreferrer">Googleがリアルタイム対話モデルGemini Live 1などを発表</a></h3>
+<p class="orig">原題: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</p>
+<p class="src">出典: <a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> · 2026-12-17</p>
+<ul class="points"><li>通常対話のLive 1に加え、視覚・聴覚・発話を同時に行えるLive Duplex 1を発表しました。</li><li>Duplex 1は会話の順番を待たず、相槌を打ちながら同時に話せる全二重対話を実現しています。</li><li>Google AI StudioやAPI、モバイル版Geminiアプリを通じて提供が開始されました。</li></ul><p class="impact"><b>影響</b>開発者や利用者は、Google AI StudioやAPI、Geminiアプリから新モデルを利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>全二重（フルデュプレックス）</dt><dd>双方が順番待ちをせず、同時にデータの送信と受信を相互に行える通信方式。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener noreferrer">Googleがサイバー防御特化モデルGemini Titaniumを発表</a></h3>
+<p class="orig">原題: Advancing frontier cyber defense with Gemini Titanium</p>
+<p class="src">出典: <a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> · 2026-12-17</p>
+<ul class="points"><li>AIによるサイバー攻撃に対抗するため、新枠組みFairwind Beaconを通じて提供されます。</li><li>Chromiumの検証で競合の5倍の脆弱性を発見し、140件の未知の欠陥を特定しました。</li><li>修正パッチ生成ではテストされた他モデルと比べ、97%超のケースで高品質な結果を出しました。</li></ul><p class="impact"><b>影響</b>承認を受けたパートナー組織は、Fairwind Beaconを通じてモデルを利用し防御を強化できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ペネトレーションテスト</dt><dd>システムの安全性を検証するため、悪意ある攻撃を模擬して実際に侵入を試みるテスト。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/17/2000004100/" target="_blank" rel="noopener noreferrer">Googleがサイバー防御特化モデルGemini Titaniumを発表</a></h3>
+<p class="orig">原題: Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/17/2000004100/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-17</p>
+<ul class="points"><li>脆弱性の発見やパッチ生成に加え、マルウェア解析などの高度なセキュリティ業務に対応します。</li><li>外部研究者への48時間の提供では、重要システムから100件超のゼロデイ脆弱性を発見しました。</li><li>厳格な審査を経た組織向けに、新枠組みFairwind Beaconを通じて提供されます。</li></ul><p class="impact"><b>影響</b>承認を受けた組織は、100万トークンあたり入力6ドル、出力30ドルでAPIを利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ゼロデイ脆弱性</dt><dd>修正パッチなどの対策が公開される前に攻撃に悪用される恐れのある欠陥。</dd><dt>リバースエンジニアリング</dt><dd>完成したソフトウェアを逆アセンブルや解析し、構造や動作原理を明らかにすること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener noreferrer">Googleがリアルタイム対話モデルGemini Live 1などを発表</a></h3>
+<p class="orig">原題: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</p>
+<p class="src">出典: <a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> · 2026-12-17</p>
+<ul class="points"><li>通常対話のLive 1に加え、視覚・聴覚・発話を同時に行えるLive Duplex 1を発表しました。</li><li>Duplex 1は会話の順番を待たず、相槌を打ちながら同時に話せる全二重対話を実現しています。</li><li>Google AI StudioやAPI、モバイル版Geminiアプリを通じて提供が開始されました。</li></ul><p class="impact"><b>影響</b>開発者や利用者は、Google AI StudioやAPI、Geminiアプリから新モデルを利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>全二重（フルデュプレックス）</dt><dd>双方が順番待ちをせず、同時にデータの送信と受信を相互に行える通信方式。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" target="_blank" rel="noopener noreferrer">Copilot Fusionが作業時の消費エネルギーを41%削減と発表</a></h3>
+<p class="orig">原題: How GitHub Copilot Fusion can save energy on coding agent tasks</p>
+<p class="src">出典: <a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-16</p>
+<ul class="points"><li>複数モデルを適切に切り替える設計により、評価テストで次点構成より推定41%省エネを達成しました。</li><li>成功率は71.2%を記録し、試行あたりのコストも比較対象より58%削減しました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ベンチマーク</dt><dd>ハードウェアやソフトウェアの性能を比較・評価するために用いられる標準的な測定テスト。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener noreferrer">AnthropicとArmが物理機器向けAI操作規格MHSの協力を拡大</a></h3>
+<p class="orig">原題: Advancing the Model Hardware Standard with Arm</p>
+<p class="src">出典: <a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener noreferrer">Anthropic News</a> · 2026-12-16</p>
+<ul class="points"><li>AIエージェントがセンサーやロボットを安全に操作するための規格MHSの共同開発を進めています。</li><li>Armの協力でネットワーク経由での大規模制御や、低電力なセンサー内チップでの直接実行に対応しました。</li><li>InfineonやAWS、Universal Robotsなどの製品への統合を進め、規格のオープンソース化を準備中です。</li></ul><p class="impact"><b>影響</b>ロボットや機器を扱う開発者は、将来オープンソース化されるMHSを利用してAI連携を行えるようになります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Model Hardware Standard</dt><dd>AIエージェントがセンサーやロボットなどの物理機器を安全に制御するための標準仕様のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349" target="_blank" rel="noopener noreferrer">Claude Code v2.1.349が公開され新機能追加と不具合修正を実施</a></h3>
+<p class="orig">原題: v2.1.349</p>
+<p class="src">出典: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349" target="_blank" rel="noopener noreferrer">Claude Code</a> · 2026-12-17</p>
+<ul class="points"><li>MCPサーバーからのイベント購読機能がProなどの上位プラン向けにベータ版として追加されました。</li><li>開発中にClaude APIのドキュメントを検索できるClaude Platformプラグインが追加されました。</li><li>長文Bashコマンドの誤遮断やサブエージェントの動作など、多くの不具合が修正されました。</li></ul><p class="impact"><b>影響</b>ProやMaxなどの利用者は、MCPイベント購読やAPI検索機能を利用でき、以前の不具合への更新が推奨されます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIモデルが外部のデータソースやツールと安全に接続するための標準規格のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/" target="_blank" rel="noopener noreferrer">AWS QuickとListen LabsをMCPで連携する顧客調査手法が公開</a></h3>
+<p class="orig">原題: Build agentic customer research workflows with AWS Quick and Listen Labs</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-17</p>
+<ul class="points"><li>AWS QuickとListen LabsをMCPで接続し、顧客インタビューの設計から分析まで自動化する手法が示されました。</li><li>Listen Labsは120以上の言語に対応し、AIによるインタビューと引用付き分析レポートの生成が可能です。</li><li>一連の調査プロセスはAWS QuickのSkillとして保存し、チーム内で再利用できます。</li></ul><p class="impact"><b>影響</b>顧客調査を行う製品チームは、MCP連携を活用して調査設計から分析までの業務を効率化できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>AWS Quick</dt><dd>業務の自動化や分析、ノーコードアプリ作成などを行えるAIエージェントのワークスペース。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/" target="_blank" rel="noopener noreferrer">SeviiがAmazon Bedrockを活用した自律型サイバー防衛基盤を構築</a></h3>
+<p class="orig">原題: How Sevii builds autonomous cyber defense agents with Amazon Bedrock</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-17</p>
+<ul class="points"><li>SeviiはAmazon Bedrockなどを使い、脅威の調査と修復を自律実行するADR基盤をAWS上に構築しました。</li><li>攻撃者の侵入拡大が平均29分に縮まる中、検知数に依存しない保護資産ごとの固定価格で提供されます。</li><li>顧客はエージェントが自律して実行できる操作と人間の承認が必要な操作を個別に設定できます。</li></ul><p class="impact"><b>影響</b>大規模環境を管理するセキュリティ担当者は、自動化の度合いを設定しながら迅速な脅威対処を導入できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>SOC</dt><dd>企業のネットワークや端末を常時監視し、サイバー攻撃への対応を行う専門組織のこと。</dd><dt>Amazon Bedrock</dt><dd>複数の高性能な基盤モデルをAPI経由で安全に利用できるAWSのフルマネージドサービス。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/" target="_blank" rel="noopener noreferrer">Churchill DownsがAI「Paddock PRO」を大規模化対応</a></h3>
+<p class="orig">原題: How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-16</p>
+<ul class="points"><li>競馬の祭典に備えAmazon Bedrock上のAIアシスタントを最適化しました。</li><li>毎分10〜15件だった処理能力を、ピーク時の約30万人の利用に対応させました。</li><li>初回応答の待ち時間が約30秒あり、高速化や用語誤りの修正が進められました。</li></ul><p class="impact"><b>影響</b>ケンタッキーダービーでTwinSpiresを利用する投票者が、高速なAIによる支援を受けられます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Amazon Bedrock</dt><dd>複数の基盤モデルをAPI経由で利用できるAWSのマネージドサービス。</dd><dt>RAG</dt><dd>外部データソースから関連情報を検索し、生成AIの回答精度を高める技術。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" target="_blank" rel="noopener noreferrer">GitHub Copilot向けの評価機能の活用手順が公開</a></h3>
+<p class="orig">原題: How to use evals to make GitHub Copilot more effective</p>
+<p class="src">出典: <a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-17</p>
+<ul class="points"><li>Copilotのスキルが期待通りに機能するかをテスト・検証する方法が示されました。</li><li>チャットやCanvasを使い、評価の作成や修正、モデルごとの比較が可能です。</li><li>評価の実行やAIによる採点にはCopilotのAIクレジットを消費します。</li></ul><p class="impact"><b>影響</b>Copilotのカスタムスキルを作る開発者が、評価機能で品質確認と改善を行えます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>eval</dt><dd>生成AIの出力や機能が仕様通りかをテストし評価する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/" target="_blank" rel="noopener noreferrer">AWSがAIエージェントの安全な運用指針を解説</a></h3>
+<p class="orig">原題: Trust in Depth at work: Let agents do more, on your terms</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-17</p>
+<ul class="points"><li>企業の自律型AI活用に向け、多層防御の考え方「Trust in Depth」を提示しました。</li><li>1000ステップの処理では99.9%の成功率でも完遂率は約37%に低下します。</li><li>権限設定やルール検証を行う新サービス「AWS Greenlight」も紹介されました。</li></ul><p class="impact"><b>影響</b>AIエージェントを自社業務に導入する開発者が、安全な実行ルール設計を学べます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>自律型AI</dt><dd>明示的な指示がなくても、目標に向けて自ら判断し処理を実行するAIシステム。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/" target="_blank" rel="noopener noreferrer">Bedrock AgentCoreがガードレール新効果に対応</a></h3>
+<p class="orig">原題: Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-16</p>
+<ul class="points"><li>ポリシー作成機能でAmazon Bedrock Guardrailsの新たな制御効果が利用可能になりました。</li><li>機密情報の伏字化や出力停止など、4つの新しい制御効果が追加されました。</li><li>自然言語で記述したセキュリティルールをDogwoodポリシーへ自動変換します。</li></ul><p class="impact"><b>影響</b>AgentCoreでAIエージェントを構築する開発者が、機密情報や不適切出力を柔軟に制御できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ガードレール</dt><dd>生成AIの不適切な応答や情報漏洩を防ぐための安全性・セキュリティ制御機能。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/aws-quick-for-life-sciences-specialized-ai-for-research-teams/" target="_blank" rel="noopener noreferrer">AWSが創薬研究向けAIワークスペースをプレビュー発表</a></h3>
+<p class="orig">原題: ライフサイエンス向け AWS Quick: 研究チームに特化した AI</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/aws-quick-for-life-sciences-specialized-ai-for-research-teams/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-16</p>
+<ul class="points"><li>AWS Quickで創薬研究向けに特化したAIワークスペースの提供をプレビューとして発表しました。</li><li>社内データや公開データを横断して質問できる2つの創薬向けユースケースを提供します。</li><li>分析は自社のAWS環境内で完結し、顧客データがモデルのトレーニングに使われることはありません。</li></ul><p class="impact"><b>影響</b>創薬研究に取り組む研究者は、自社の規程やデータを保ったままAIによる横断分析を利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ユースケース</dt><dd>特定の状況においてシステムが想定する具体的な使われ方や利用事例のこと。</dd><dt>セマンティックレイヤー</dt><dd>複雑なデータ構造を抽象化し、用語の意味や関係性を統一して扱いやすくする仕組み。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/amazon-is-investing-in-the-lean-focused-research-organization/" target="_blank" rel="noopener noreferrer">Amazonが数学的証明言語Leanの開発組織に資金支援</a></h3>
+<p class="orig">原題: Amazon が自動推論を支える Lean 言語を開発する Lean Focused Research Organization を支援</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/amazon-is-investing-in-the-lean-focused-research-organization/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-16</p>
+<ul class="points"><li>Amazonはプログラミング言語Leanを開発する研究組織へ長期的な財政支援を開始しました。</li><li>単一の寄付としては同組織で史上最大となり、数学的証明の大規模な実用化を目指します。</li><li>AIエージェントの安全性確保や社内インフラの正当性検証にLeanが活用されています。</li></ul><p class="impact"><b>影響</b>AIの安全性を検証したい開発者は、Leanを用いた数学的証明のオープンなツール群を利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>形式的証明</dt><dd>論理規則に従い、プログラムや数学的命題に誤りがないことをコンピュータで厳密に検証すること。</dd><dt>ニューロシンボリックAI</dt><dd>機械学習などの統計的手法と、記号処理による論理的な推論を組み合わせて判断するAIの仕組み。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/17/2000004102/" target="_blank" rel="noopener noreferrer">個情委が脆弱性を4年放置したパーク24に行政指導を実施</a></h3>
+<p class="orig">原題: タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委の指導で判明</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/17/2000004102/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-17</p>
+<ul class="points"><li>個人情報保護委員会は、不正アクセスで会員情報が流出したパーク24などに対し行政指導を行いました。</li><li>2022年頃に脆弱性を把握していたものの、危険度判定が中以下だったことなどから修正を放置していました。</li><li>子会社が不要になった身分証明書画像を退会後7年間も保存していた点も不備と認定されました。</li></ul><p class="impact"><b>影響</b>パーク24グループは、個情委の指導を受け情報セキュリティとガバナンスの強化策を進めます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>デシリアライズ</dt><dd>通信や保存のために変換されたデータ列を、元のプログラム上で扱えるオブジェクトに復元する処理。</dd><dt>WebShell</dt><dd>攻撃者が不正侵入したWebサーバーを遠隔操作するために設置する不正なプログラム。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/tatsu_s/articles/84c4840f46ebd4" target="_blank" rel="noopener noreferrer">一関高専の部活が5インチゲージの安全管理システムを開発</a></h3>
+<p class="orig">原題: MQTTを使った5インチゲージの安全管理システム開発記録2026</p>
+<p class="src">出典: <a href="https://zenn.dev/tatsu_s/articles/84c4840f46ebd4" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2026-12-16</p>
+<ul class="points"><li>一関高専の部活動が、人を乗せて走る5インチゲージ向けにMQTTを用いた安全管理システムを開発しました。</li><li>WebカメラでARマーカーを読み取って位置を把握する仕組みや、Web画面からの防護無線を実装しました。</li><li>逆走時の速度制限の管理や運転台のバグなどの課題が残り、閉塞管理の完全実装は見送られました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>MQTT</dt><dd>通信の負荷が小さく、IoT機器やセンサーなどの間で効率よくデータをやり取りするための通信規約。</dd><dt>閉塞</dt><dd>鉄道で同一区間に同時に複数の列車が進入しないよう、線路を区切って衝突を防ぐ安全管理の仕組み。</dd></dl></details>
+</article>
+<article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://cloud-lab-lovis.vercel.app/" target="_blank" rel="noopener noreferrer">WebGL 2によるブラウザ上のリアルタイム雲描画デモが公開</a></h3>
+<p class="orig">原題: Volumetric clouds in WebGL 2, rendered in real time in the browser</p>
+<p class="src">出典: <a href="https://cloud-lab-lovis.vercel.app/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-16</p>
+<ul class="points"><li>ブラウザ上でボリュームクラウドをリアルタイム描画するツール「Cloud Lab」が公開されました。</li><li>マウスやキーボードを使ってカメラ操作や飛行、日光の位置調整、気流の形状変更などが可能です。</li><li>GitHub上で公開されており、WebGLエンジンのダウンロードもできます。</li></ul><p class="impact"><b>影響</b>ブラウザ上で3Dグラフィックス技術を試したい開発者は、操作やソースコードを確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>WebGL 2</dt><dd>Webブラウザ上でプラグインを使わずに高速な3D描画を行うための標準仕様です。</dd><dt>ボリュームクラウド</dt><dd>雲の密度や光の散乱を立体的な計算モデルとして表現し描画するグラフィックス技術です。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/" target="_blank" rel="noopener noreferrer">Amazon EC2 M8aインスタンスがストックホルムで提供開始</a></h3>
+<p class="orig">原題: Amazon EC2 M8a instances now available in the Europe (Stockholm) Region</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-17</p>
+<ul class="points"><li>第5世代AMD EPYCプロセッサを搭載したAmazon EC2 M8aインスタンスが欧州ストックホルムで提供開始されました。</li><li>前世代のM7aと比較して性能が最大30%、価格性能比が最大19%、メモリ帯域幅が45%向上しています。</li><li>最新の第6世代AWS Nitro Cardを採用し、2種のベアメタルを含む12サイズが用意されています。</li></ul><p class="impact"><b>影響</b>ストックホルムで高スループットや低レイテンシが必要な処理を運用する利用者は、利用を検討できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>EC2</dt><dd>AWSが提供する仮想サーバーをクラウド上で柔軟に起動・運用できるサービスです。</dd><dt>AWS Nitro</dt><dd>ネットワークやストレージ処理を専用ハードにオフロードして仮想マシンの性能を高める基盤です。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/" target="_blank" rel="noopener noreferrer">Amazon ECS Managed InstancesでEBS設定が可能に</a></h3>
+<p class="orig">原題: Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-17</p>
+<ul class="points"><li>ECS Managed Instancesで、インスタンスに接続するEBSデータボリュームの構成変更が可能になりました。</li><li>SSDボリューム種別としてgp2、gp3、io1、io2が選べ、IOPSやスループットも指定できます。</li><li>設定を行わないキャパシティプロバイダーは、従来どおりデフォルトでgp3ボリュームが使用されます。</li></ul><p class="impact"><b>影響</b>I/O負荷の高いコンテナを動かす管理者は、キャパシティプロバイダーの設定でストレージ性能を最適化できます。</p>
+<details class="gloss"><summary>用語メモ（3）</summary><dl><dt>Amazon ECS</dt><dd>AWS上でDockerコンテナを簡単に実行・管理・スケールできるコンテナオーケストレーションサービスです。</dd><dt>Amazon EBS</dt><dd>EC2などの仮想サーバーに接続して永続的にデータを保持できる高パフォーマンスなブロックストレージです。</dd><dt>IOPS</dt><dd>ストレージが1秒間に処理できる読み書きの回数を示す性能指標です。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener noreferrer">Redisが開発環境侵害を公表、顧客DBバックアップ流出を確認</a></h3>
+<p class="orig">原題: Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</p>
+<p class="src">出典: <a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-17</p>
+<ul class="points"><li>悪意あるGitHub Actionsにより、エントリーレベルの顧客DB26件から8.4MBのバックアップが奪われました。</li><li>攻撃者はテスト結果管理システムへのアクセスを経て、公開および内部リポジトリに不正なワークフローを追加しました。</li><li>現時点で配布パッケージやDocker Hubのコンテナイメージへの改ざんは確認されていません。</li></ul><p class="impact"><b>影響</b>packages.redis.ioからRedisを導入・更新している利用者は、古い署名キーを削除して新しいキーを設定する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>GitHub Actions</dt><dd>GitHub上でコードのビルド、テスト、デプロイなどのワークフローを自動実行する機能です。</dd><dt>パッケージ署名</dt><dd>配布されるソフトウェアが改ざんされておらず正規の発行元から提供されたことを証明する暗号化技術です。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-16/">← 2026-12-16</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（78）</summary><ul><li><a href="../2026-12-17/">2026-12-17</a></li><li><a href="../2026-12-16/">2026-12-16</a></li><li><a href="../2026-12-15/">2026-12-15</a></li><li><a href="../2026-12-14/">2026-12-14</a></li><li><a href="../2026-12-13/">2026-12-13</a></li><li><a href="../2026-12-12/">2026-12-12</a></li><li><a href="../2026-12-11/">2026-12-11</a></li><li><a href="../2026-12-10/">2026-12-10</a></li><li><a href="../2026-12-09/">2026-12-09</a></li><li><a href="../2026-12-08/">2026-12-08</a></li><li><a href="../2026-12-07/">2026-12-07</a></li><li><a href="../2026-12-06/">2026-12-06</a></li><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
