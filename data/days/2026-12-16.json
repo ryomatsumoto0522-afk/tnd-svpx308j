@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:04:55.186Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "source": "Google DeepMind",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "summary": "入力データから複数質問の確率スコアを1ステップで直接返します。決定指標で79点を記録し、API遅延は120〜170ミリ秒に短縮されました。価格はGemini Decision 1と同じ入力100万トークンあたり0.10ドルです。",
+      "headline": "Googleが意思決定向けAIモデルのGemini Decision 2を発表",
+      "points": [
+        "入力データから複数質問の確率スコアを1ステップで直接返します。",
+        "決定指標で79点を記録し、API遅延は120〜170ミリ秒に短縮されました。",
+        "価格はGemini Decision 1と同じ入力100万トークンあたり0.10ドルです。"
+      ],
+      "impact": "開発者はGoogle AI StudioやGemini for businessを通じて利用できます。",
+      "glossary": [
+        {
+          "term": "マルチモーダル",
+          "explanation": "テキストだけでなく画像や音声、動画など複数の形式のデータを同時に扱える性質。"
+        },
+        {
+          "term": "トークン",
+          "explanation": "AIモデルが文章などのデータを処理する際に分割する最小の単位。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "source": "Google DeepMind",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "summary": "音声生成前に構成案を作り、特定の楽器や区間だけの編集が可能です。自身が録音した楽器や鼻歌の音声を取り込んで楽曲を構築できます。Google Flow MusicやGemini APIなどで順次提供が開始されます。",
+      "headline": "Googleが構成設計や部分編集に対応した音楽AIのLyria 4を発表",
+      "points": [
+        "音声生成前に構成案を作り、特定の楽器や区間だけの編集が可能です。",
+        "自身が録音した楽器や鼻歌の音声を取り込んで楽曲を構築できます。",
+        "Google Flow MusicやGemini APIなどで順次提供が開始されます。"
+      ],
+      "impact": "Google AI Ultra加入者や開発者は、対応アプリやAPIから順次利用できます。",
+      "glossary": [
+        {
+          "term": "ステム",
+          "explanation": "楽曲全体をボーカルやドラムなどパートごとに個別に書き出したオーディオデータ。"
+        },
+        {
+          "term": "BPM",
+          "explanation": "Beats Per Minuteの略で、楽曲の演奏速度（テンポ）を表す単位。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "title": "v2.1.348",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T20:07:02.000Z",
+      "summary": "フック入力への添付ファイル追加や全画面での選択操作に対応しました。設定ファイル破損時に最新バックアップから自動復旧する機能が加わりました。一部のMCPサーバーのツール喪失や自動モードの不具合などが修正されました。",
+      "headline": "Claude Code v2.1.348が公開され新機能追加や不具合修正を実施",
+      "points": [
+        "フック入力への添付ファイル追加や全画面での選択操作に対応しました。",
+        "設定ファイル破損時に最新バックアップから自動復旧する機能が加わりました。",
+        "一部のMCPサーバーのツール喪失や自動モードの不具合などが修正されました。"
+      ],
+      "impact": "Claude Codeの利用者は、最新バージョンへのアップデートを確認・適用できます。",
+      "glossary": [
+        {
+          "term": "フック",
+          "explanation": "特定の処理が発生したタイミングで独自の処理を実行できるようにする仕組み。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "外部のツールやデータソースをAIモデルと安全に接続するためのプロトコル規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-16T03:29:50.000Z",
+      "summary": "専用アドレス宛てへの送信やCC追加によりメールでdotへ仕事を依頼できます。PlusやProなどの利用者はdotに第三者宛ての代理メール送信を指示できます。回答の読み上げ音声も改善され、旧モデルの音声は2027年1月5日に終了します。",
+      "headline": "ChatGPT PlusでAIエージェントdotへのメール指示が可能に",
+      "points": [
+        "専用アドレス宛てへの送信やCC追加によりメールでdotへ仕事を依頼できます。",
+        "PlusやProなどの利用者はdotに第三者宛ての代理メール送信を指示できます。",
+        "回答の読み上げ音声も改善され、旧モデルの音声は2027年1月5日に終了します。"
+      ],
+      "impact": "ChatGPT Plusのユーザーは、メールアプリからdotへ指示を出せるようになります。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "指示された目標を達成するために、自律的に判断して一連の作業を実行するAIシステム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-16T02:22:44.000Z",
+      "summary": "AIがユーザーに代わってPCを操作する機能を、日本を含む対象国の18歳以上の個人向けに英語で提供します。専用の仮想ディスプレイ上で動作し、作業中もユーザーは画面やカーソルを自由に使えます。OfficeやPDFなどのファイル生成機能や、Apple純正アプリとの連携なども順次提供されます。",
+      "headline": "GoogleがMac版GeminiのPC操作自動化機能を日本でも無料提供開始",
+      "points": [
+        "AIがユーザーに代わってPCを操作する機能を、日本を含む対象国の18歳以上の個人向けに英語で提供します。",
+        "専用の仮想ディスプレイ上で動作し、作業中もユーザーは画面やカーソルを自由に使えます。",
+        "OfficeやPDFなどのファイル生成機能や、Apple純正アプリとの連携なども順次提供されます。"
+      ],
+      "impact": "MacやWindowsを利用する18歳以上の個人ユーザーは、専用Webサイトからアプリをダウンロードして利用できます。",
+      "glossary": [
+        {
+          "term": "仮想ディスプレイ",
+          "explanation": "物理的な画面とは別にOS内部で作られる仮想的な画面領域のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T23:22:48.000Z",
+      "summary": "音声や鼻歌を基に、45秒から最長5分の楽曲を48kHzの高音質で生成・編集できます。曲構成やテンポなどを記述した設計図を基に、AIと対話しながら部分的な修正や翻訳が可能です。Google Flow MusicやGemini APIなどで提供を開始し、電子透かしのSynthIDも埋め込まれます。",
+      "headline": "Googleが鼻歌から楽曲生成や部分編集ができる「Lyria 4」を発表",
+      "points": [
+        "音声や鼻歌を基に、45秒から最長5分の楽曲を48kHzの高音質で生成・編集できます。",
+        "曲構成やテンポなどを記述した設計図を基に、AIと対話しながら部分的な修正や翻訳が可能です。",
+        "Google Flow MusicやGemini APIなどで提供を開始し、電子透かしのSynthIDも埋め込まれます。"
+      ],
+      "impact": "音楽制作を行うユーザーや開発者は、Google Flow MusicやAPI経由で新機能を利用できます。",
+      "glossary": [
+        {
+          "term": "電子透かし",
+          "explanation": "音声や画像などのデータに著作権情報などを知覚できない形で埋め込む技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://qiita.com/ts_atelier/items/38f706786f1419a58cc5",
+      "title": "Claude Codeのフックで「秘密情報ファイルを開く前」に止める ― PreToolUse 3層ガードの作り方",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-16T07:56:34.000Z",
+      "summary": "ツール実行前に走るPreToolUseを使い、機密ファイルを開く処理を終了コード2でブロックします。ファイル直接読み込み、Bashコマンド、実行結果の警告という3層で機密情報の漏洩を防ぎます。設定でonFailureにblockを指定し、スクリプトの異常時も安全側に倒して素通りを防ぎます。",
+      "headline": "Claude Codeのフックを使い機密ファイルへのアクセスを防ぐ手法が公開",
+      "points": [
+        "ツール実行前に走るPreToolUseを使い、機密ファイルを開く処理を終了コード2でブロックします。",
+        "ファイル直接読み込み、Bashコマンド、実行結果の警告という3層で機密情報の漏洩を防ぎます。",
+        "設定でonFailureにblockを指定し、スクリプトの異常時も安全側に倒して素通りを防ぎます。"
+      ],
+      "impact": "Claude Codeを使う開発者は、設定ファイルにフックを登録して機密ファイルの誤読み込みを防止できます。",
+      "glossary": [
+        {
+          "term": "フック（Hooks）",
+          "explanation": "プログラムの特定の処理の実行前後に、独自のスクリプトを自動実行させる仕組み。"
+        },
+        {
+          "term": "fail-closed",
+          "explanation": "エラーや障害が起きた際に、安全を最優先して処理を停止・遮断する設計方針のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/genda_jp/articles/2e557bf3f59b9a",
+      "title": "聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T15:01:05.000Z",
+      "summary": "AIが作成した取引先の連絡手順などの叩き台に対し、ベテランが○△×の印を付けて暗黙知を取り出します。ベテランの反応を「心得」という短い決まりに変換し、他の場面でも正しく働くかを自動検証します。Anthropic公式のハッカソン「Built with Claude: Japan 2026」に出品されました。",
+      "headline": "AIの叩き台への指摘からベテランの暗黙知を抽出する手法が考案された",
+      "points": [
+        "AIが作成した取引先の連絡手順などの叩き台に対し、ベテランが○△×の印を付けて暗黙知を取り出します。",
+        "ベテランの反応を「心得」という短い決まりに変換し、他の場面でも正しく働くかを自動検証します。",
+        "Anthropic公式のハッカソン「Built with Claude: Japan 2026」に出品されました。"
+      ],
+      "glossary": [
+        {
+          "term": "暗黙知",
+          "explanation": "長年の経験や勘に基づいており、言葉や文章で形式化しにくい知識やノウハウのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/jp/blogs/news/introducing-redshift-apex-skills/",
+      "title": "AI エージェントで Amazon Redshift を診断する「Redshift APEX Skills」を公開しました",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-16T03:04:11.000Z",
+      "summary": "AWSのSAによる診断ノウハウをAI向けに体系化した「Redshift APEX Skills」がMIT-0で公開されました。構成やクエリ、コストなど8つの観点に対応し、自然言語の指示で自動診断とレポート作成を行います。クラスターのデプロイ形態や実行権限を事前に自動確認し、不完全な情報による誤診断を防ぎます。",
+      "headline": "AWSがAIエージェントでRedshiftを診断するツールを公開",
+      "points": [
+        "AWSのSAによる診断ノウハウをAI向けに体系化した「Redshift APEX Skills」がMIT-0で公開されました。",
+        "構成やクエリ、コストなど8つの観点に対応し、自然言語の指示で自動診断とレポート作成を行います。",
+        "クラスターのデプロイ形態や実行権限を事前に自動確認し、不完全な情報による誤診断を防ぎます。"
+      ],
+      "impact": "Amazon Redshiftを運用する担当者は、AIエージェントに導入して構成やコストの診断に活用できます。",
+      "glossary": [
+        {
+          "term": "Amazon Redshift",
+          "explanation": "AWSが提供する、大量のデータを高速に分析できる完全マネージド型のクラウドデータウェアハウスです。"
+        },
+        {
+          "term": "MIT-0 ライセンス",
+          "explanation": "著作権表示の義務がなく、商用利用や改変が自由に認められているオープンソースライセンスです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+      "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！ - Tabelog Tech Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-16T02:42:41.000Z",
+      "summary": "AIが作業中に得た知見を組織内で共有できるリモートMCPサーバー「alaya」のPoCを開発しました。記憶を3種類の名前空間で管理し、組織全体で共有する情報は人間がCLIで承認する仕組みを取り入れています。Cloud RunとFirestoreで構成され、Googleアカウントに基づく権限管理で不要な情報混入を防ぎます。",
+      "headline": "食べログがAIの記憶を組織で共有するMCPサーバーを開発",
+      "points": [
+        "AIが作業中に得た知見を組織内で共有できるリモートMCPサーバー「alaya」のPoCを開発しました。",
+        "記憶を3種類の名前空間で管理し、組織全体で共有する情報は人間がCLIで承認する仕組みを取り入れています。",
+        "Cloud RunとFirestoreで構成され、Googleアカウントに基づく権限管理で不要な情報混入を防ぎます。"
+      ],
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルが外部のデータソースやツールと安全にやり取りするためのオープン標準規格です。"
+        },
+        {
+          "term": "PoC",
+          "explanation": "新しい技術やアイデアが実現可能かどうかを検証するために行う、小規模な実験的な取り組みのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen",
+      "title": "Sonnetで成果を出す設計と実践",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T08:16:52.000Z",
+      "summary": "利用料課金への移行に伴い規定モデルをOpusからSonnetに変更する社内検証を実施しました。参加者の利用料金が47%削減された一方、86%の社員が上位モデルへ切替可能なら規定化に前向きと回答しました。モデルの賢さに頼らず品質を保つため、完了条件の明確化やルール設計などの知見が共有されました。",
+      "headline": "KTCがClaudeの規定モデルをSonnetへ移行検証しコスト削減",
+      "points": [
+        "利用料課金への移行に伴い規定モデルをOpusからSonnetに変更する社内検証を実施しました。",
+        "参加者の利用料金が47%削減された一方、86%の社員が上位モデルへ切替可能なら規定化に前向きと回答しました。",
+        "モデルの賢さに頼らず品質を保つため、完了条件の明確化やルール設計などの知見が共有されました。"
+      ],
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "生成AIがテキストを処理する際の最小単位で、文字や単語のまとまりを表します。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-16T03:01:15.000Z",
+      "summary": "人手不足に悩む税理士がClaude Codeなどを活用し、約1カ月で通帳や領収書から仕訳データを作るツールを開発しました。Geminiで資料を読み取り会計ソフト用データを出力する仕組みで、税務上の根拠を保つため職員の目視承認を必須にしました。稼働直後は実務での不具合が相次ぎ、1カ月で81件の修正対応が発生する保守負担に直面しました。",
+      "headline": "プログラミング未経験の税理士がAIで記帳業務ツールを自作",
+      "points": [
+        "人手不足に悩む税理士がClaude Codeなどを活用し、約1カ月で通帳や領収書から仕訳データを作るツールを開発しました。",
+        "Geminiで資料を読み取り会計ソフト用データを出力する仕組みで、税務上の根拠を保つため職員の目視承認を必須にしました。",
+        "稼働直後は実務での不具合が相次ぎ、1カ月で81件の修正対応が発生する保守負担に直面しました。"
+      ],
+      "glossary": [
+        {
+          "term": "Claude Code",
+          "explanation": "ターミナルから自然言語で指示を出してコード作成や編集を行える、AnthropicのAIツールです。"
+        },
+        {
+          "term": "仕訳",
+          "explanation": "取引内容を帳簿に記録するため、勘定科目と金額を用いて借方と貸方に分類・整理する作業のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/shiroshibamugi/articles/jarvis-n36bbd7e7f3",
+      "title": "副業でChatGPTを使う前に確認したい4つのセキュリティ設定と手順",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T18:44:54.000Z",
+      "summary": "入力データから固有名詞や接続情報をマスクし、学習への利用設定を無効化する手順を解説している。ハルシネーションを前提とした検証環境の設置や、外部操作の権限を最小限に抑える方針を挙げている。所属組織やクライアントとの秘密保持契約やツールの利用規約に抵触しないかの点検も促している。",
+      "headline": "副業等でのChatGPT利用における4つのセキュリティ手順が整理された",
+      "points": [
+        "入力データから固有名詞や接続情報をマスクし、学習への利用設定を無効化する手順を解説している。",
+        "ハルシネーションを前提とした検証環境の設置や、外部操作の権限を最小限に抑える方針を挙げている。",
+        "所属組織やクライアントとの秘密保持契約やツールの利用規約に抵触しないかの点検も促している。"
+      ],
+      "impact": "副業や業務で生成AIツールを扱う人は、データ入力前の設定や所属先の利用規程を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "ハルシネーション",
+          "explanation": "AIが事実に基づかない、もっともらしい誤情報を生成してしまう現象。"
+        },
+        {
+          "term": "オプトアウト",
+          "explanation": "利用者がサービスの提供者に対して、特定の機能やデータ利用への同意を拒否・無効化すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
+      "title": "This Week in Spring - December 15th, 2026",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "型安全なノードとエッジでエージェントを構成するModelGraphAgentなどの実験的機能が紹介された。ノードごとのチェックポイントによる障害復旧や、人間による承認処理の中断・再開に対応する。2027年5月に予定されるSpring AI 3.0に向けてフィードバックを募集している。",
+      "headline": "Spring AIがグラフ構造でエージェントを構築する新機能を発表した",
+      "points": [
+        "型安全なノードとエッジでエージェントを構成するModelGraphAgentなどの実験的機能が紹介された。",
+        "ノードごとのチェックポイントによる障害復旧や、人間による承認処理の中断・再開に対応する。",
+        "2027年5月に予定されるSpring AI 3.0に向けてフィードバックを募集している。"
+      ],
+      "impact": "SpringでAIエージェントを開発する技術者は、新機能の検証を行いフィードバックを送ることができる。",
+      "glossary": [
+        {
+          "term": "ヒューマンインザループ",
+          "explanation": "システムの自動処理の過程に人間の確認や承認といった介入ステップを組み込む仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://spring.io/blog/2026/12/14/spring-office-hours-podcast-S5E33",
+      "title": "Spring Office Hours Podcast: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "2026年の振り返りと開発者向けギフトガイドを題材にしたポッドキャスト記事が公開された。本文にはBroadcomや各オープンソース技術の商標および著作権に関する表記のみが記載されている。",
+      "headline": "Spring公式ポッドキャストの記事に権利表記のみが掲載された",
+      "points": [
+        "2026年の振り返りと開発者向けギフトガイドを題材にしたポッドキャスト記事が公開された。",
+        "本文にはBroadcomや各オープンソース技術の商標および著作権に関する表記のみが記載されている。"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/enterdb/articles/40986c334e4bec",
+      "title": "古いスマホを生成AIの見守りカメラにした開発メモ",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-16T01:33:39.000Z",
+      "summary": "端末側で動体検知を行い、条件に合う区間のみを録画してAIへ送信することで通信量とコストを抑えている。古いAndroidのCameraXによるファイルディスクリプタ漏れの回避や、OS制限に応じた機能切り分けを実施した。要約の崩れを防ぐため、映像解析を英語で行った後に別呼出しで目的の言語へ翻訳する2段階構成を採用した。",
+      "headline": "古いスマホを活用した生成AI見守りカメラの開発メモが公開された",
+      "points": [
+        "端末側で動体検知を行い、条件に合う区間のみを録画してAIへ送信することで通信量とコストを抑えている。",
+        "古いAndroidのCameraXによるファイルディスクリプタ漏れの回避や、OS制限に応じた機能切り分けを実施した。",
+        "要約の崩れを防ぐため、映像解析を英語で行った後に別呼出しで目的の言語へ翻訳する2段階構成を採用した。"
+      ],
+      "impact": "見守りカメラアプリを開発・利用したい人は、公開されたアプリを試してフィードバックを送ることができる。",
+      "glossary": [
+        {
+          "term": "ファイルディスクリプタ",
+          "explanation": "OSがプログラムから開かれたファイルや通信接続などの入出力を管理・識別するために割り当てる識別番号。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "人間やAIエージェントの通話対応をAIで評価する機能が、ケープタウンとソウルの2リージョンに対応しました。評価基準は自然言語で設定でき、会話の最大100％を評価して根拠となる通話箇所も提示されます。これにより、同機能はAmazon Connect Customerが提供される全商用リージョンで利用可能になりました。",
+      "headline": "Amazon Connectの自動パフォーマンス評価がケープタウンとソウルでも利用可能に",
+      "points": [
+        "人間やAIエージェントの通話対応をAIで評価する機能が、ケープタウンとソウルの2リージョンに対応しました。",
+        "評価基準は自然言語で設定でき、会話の最大100％を評価して根拠となる通話箇所も提示されます。",
+        "これにより、同機能はAmazon Connect Customerが提供される全商用リージョンで利用可能になりました。"
+      ],
+      "impact": "管理者は通話の評価結果をもとに、人間の指導やAIエージェントの改善に役立てることができます。",
+      "glossary": [
+        {
+          "term": "Amazon Connect",
+          "explanation": "クラウドベースのコンタクトセンターを構築・運用できるAWSのサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+      "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-15T14:37:00.000Z",
+      "summary": "Bedrockのコストをモデルやプロバイダー、推論タイプ、機能などの属性別に割り当て可能になりました。作成したルールはCost ExplorerやBudgets、Cost and Usage Reportで反映されます。中国およびGovCloudを除く全リージョンにおいて、追加料金なしで即日利用できます。",
+      "headline": "AWS Cost CategoriesがAmazon Bedrockの製品属性に対応",
+      "points": [
+        "Bedrockのコストをモデルやプロバイダー、推論タイプ、機能などの属性別に割り当て可能になりました。",
+        "作成したルールはCost ExplorerやBudgets、Cost and Usage Reportで反映されます。",
+        "中国およびGovCloudを除く全リージョンにおいて、追加料金なしで即日利用できます。"
+      ],
+      "impact": "財務チームは利用モデルやプロバイダーごとの支出を、利用元の各チームへ正確に割り当てられます。",
+      "glossary": [
+        {
+          "term": "AWS Cost Categories",
+          "explanation": "クラウドの利用コストを事業部門やプロジェクトなどの単位に分類・集計できるツール。"
+        },
+        {
+          "term": "Amazon Bedrock",
+          "explanation": "さまざまな基盤モデルをAPI経由で利用できるフルマネージド型の生成AIサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-15T22:56:00.000Z",
+      "summary": "ゲノムデータを自身のバケットへ事前に複製せず、Requester Pays設定のS3から直接読み込めるようになりました。本機能は実行ごとに個別に有効化でき、追加のHealthOmics料金なしで標準のS3料金のみが発生します。東京リージョンを含む、AWS HealthOmicsが提供されている全リージョンで利用可能です。",
+      "headline": "AWS HealthOmicsがS3のRequester Paysバケットに対応",
+      "points": [
+        "ゲノムデータを自身のバケットへ事前に複製せず、Requester Pays設定のS3から直接読み込めるようになりました。",
+        "本機能は実行ごとに個別に有効化でき、追加のHealthOmics料金なしで標準のS3料金のみが発生します。",
+        "東京リージョンを含む、AWS HealthOmicsが提供されている全リージョンで利用可能です。"
+      ],
+      "impact": "ユーザーは実行時に設定を有効化することで、共有データセットのコピー作業なしに解析を開始できます。",
+      "glossary": [
+        {
+          "term": "AWS HealthOmics",
+          "explanation": "ゲノミクスなどの生体情報を大規模に保存・分析するためのヘルスケア向けAWSサービス。"
+        },
+        {
+          "term": "Requester Pays",
+          "explanation": "データの所有者ではなく、読み取りを要求した側が転送などの費用を負担するS3の機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-15T15:11:14.000Z",
+      "summary": "米国の現行規制上は販売可能な製品を含め、L20など4種類のAI半導体の中国向け販売を停止したと報じられました。新型RTX Pro 5500の12月出荷計画も取り消され、ByteDanceなど中国大手企業に影響が出る見込みです。CEOへの調査の活発化や、規制強化を背景とした方針転換の可能性があるとみられています。",
+      "headline": "Nvidiaが中国向けの一部AI半導体の出荷を一時停止と報道",
+      "points": [
+        "米国の現行規制上は販売可能な製品を含め、L20など4種類のAI半導体の中国向け販売を停止したと報じられました。",
+        "新型RTX Pro 5500の12月出荷計画も取り消され、ByteDanceなど中国大手企業に影響が出る見込みです。",
+        "CEOへの調査の活発化や、規制強化を背景とした方針転換の可能性があるとみられています。"
+      ],
+      "impact": "ByteDanceやAlibabaなどの中国テック企業は、調達計画の見直しや影響への対応を迫られます。",
+      "glossary": [
+        {
+          "term": "AI半導体",
+          "explanation": "人工知能の学習や推論に必要な大量の計算処理を高速に行うために設計された集積回路。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 160,
+    "shortlisted": 80,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 28593,
+    "outputTokens": 12899
+  },
+  "offline": false
+}
