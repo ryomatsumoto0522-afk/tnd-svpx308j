@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T21:17:13.903Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T00:05:30.000Z",
+      "summary": "Googleはリアルタイムに対話できるGemini Live 1とGemini Live Duplex 1を発表しました。Duplex 1は相づちや割り込みに対応し、画面やカメラ映像を分析しながら同時に話せます。Gemini Live 1はアプリで提供され、Duplex 1はAPIとGoogle AI Studioで利用できます。",
+      "headline": "Googleが話しながら映像も理解する全二重AIモデルを発表",
+      "points": [
+        "Googleはリアルタイムに対話できるGemini Live 1とGemini Live Duplex 1を発表しました。",
+        "Duplex 1は相づちや割り込みに対応し、画面やカメラ映像を分析しながら同時に話せます。",
+        "Gemini Live 1はアプリで提供され、Duplex 1はAPIとGoogle AI Studioで利用できます。"
+      ],
+      "impact": "Duplex 1を利用する開発者は、常時稼働を避け、利用者に通知や同意取得を行う必要があります。",
+      "glossary": [
+        {
+          "term": "全二重（フルデュプレックス）",
+          "explanation": "データの送信と受信を同時に双方向で行うことができる通信方式のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T01:20:39.000Z",
+      "summary": "Metaは動画生成のMuse Video 2と画像生成のMuse Image 2を発表し提供を開始しました。Muse Video 2は最大30秒の音声付き動画や、一貫した登場人物による長編動画を制作できます。API料金はMuse Video 2が動画1秒あたり0.08ドル、Muse Image 2が1枚0.01ドルです。",
+      "headline": "Metaが音声付き動画を生成できるMuse Video 2などを発表",
+      "points": [
+        "Metaは動画生成のMuse Video 2と画像生成のMuse Image 2を発表し提供を開始しました。",
+        "Muse Video 2は最大30秒の音声付き動画や、一貫した登場人物による長編動画を制作できます。",
+        "API料金はMuse Video 2が動画1秒あたり0.08ドル、Muse Image 2が1枚0.01ドルです。"
+      ],
+      "impact": "開発者はMeta Model APIなどで新モデルを利用でき、動画データは生成後30日間保存されます。",
+      "glossary": [
+        {
+          "term": "電子透かし",
+          "explanation": "画像や動画などのデータ内に、肉眼では見えない著作権情報などを埋め込む技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T18:00:08.000Z",
+      "summary": "Claudeの音声モードが強化され、資料作成や表計算の更新などのタスクを指示できるようになりました。指示から文章の下書きを作成・調整できるQuick Write機能が新たに追加されました。ディクテーション機能は60言語に対応し、無料プランを含む幅広いプランで提供されます。",
+      "headline": "Anthropicが音声で作業指示やメール下書きができる機能を公開",
+      "points": [
+        "Claudeの音声モードが強化され、資料作成や表計算の更新などのタスクを指示できるようになりました。",
+        "指示から文章の下書きを作成・調整できるQuick Write機能が新たに追加されました。",
+        "ディクテーション機能は60言語に対応し、無料プランを含む幅広いプランで提供されます。"
+      ],
+      "impact": "有料プランの利用者は音声によるタスク実行やリアルタイム翻訳機能などを活用できます。",
+      "glossary": [
+        {
+          "term": "ディクテーション",
+          "explanation": "人が話した音声を認識して、自動的にテキスト（文字）に変換する機能のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Mistral 5 Nano and Flash",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T18:33:57Z",
+      "summary": "Mistral AIはNVIDIAらと共同開発したMistral 5 NanoとFlashのプレビューを公開しました。95BのNanoは単一のHopper GPUで動作し、422BのFlashは他社の先端モデルに匹敵します。API料金はFlashが入力100万トークンあたり0.21ドル、Nanoは0.105ドルとなっています。",
+      "headline": "Mistral AIが高効率なオープンAIモデルMistral 5を発表",
+      "points": [
+        "Mistral AIはNVIDIAらと共同開発したMistral 5 NanoとFlashのプレビューを公開しました。",
+        "95BのNanoは単一のHopper GPUで動作し、422BのFlashは他社の先端モデルに匹敵します。",
+        "API料金はFlashが入力100万トークンあたり0.21ドル、Nanoは0.105ドルとなっています。"
+      ],
+      "impact": "利用者はHugging Faceからの重み取得やAPIを通じて、新しいオープンモデルを利用できます。",
+      "glossary": [
+        {
+          "term": "パラメータ",
+          "explanation": "AIモデルが学習によって調整する内部変数で、モデルの規模や能力の目安となる数値。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.anthropic.com/conjectures",
+      "title": "Introducing Claude Conjectures",
+      "source": "Anthropic News",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Claudeが公開ゲノムデータを解析して得た数百の発見候補を公開した。科学者が検証実験を進められるよう、最大1億ドルの助成金を提供する。自社ラボでも予備実験を行い、DNA切断酵素など4件を検証中である。",
+      "headline": "Anthropicが生物学研究向け仮説群と助成プログラムを公開",
+      "points": [
+        "Claudeが公開ゲノムデータを解析して得た数百の発見候補を公開した。",
+        "科学者が検証実験を進められるよう、最大1億ドルの助成金を提供する。",
+        "自社ラボでも予備実験を行い、DNA切断酵素など4件を検証中である。"
+      ],
+      "impact": "専門知識を持つ研究者は、助成金を申請して検証実験を計画・実施できます。",
+      "glossary": [
+        {
+          "term": "RNA",
+          "explanation": "DNAの遺伝情報を写し取り、タンパク質を作るために働く生体分子。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "source": "Google AI Blog",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "医用画像や臨床テキスト、単一細胞データを共通空間に埋め込む。テキストのみで2.7億、画像併用で4.4億パラメータの設計である。LiteRT-LMで200MB未満に圧縮でき、端末上で動作する。",
+      "headline": "Googleが医療向けの軽量マルチモーダル埋め込みモデルを公開",
+      "points": [
+        "医用画像や臨床テキスト、単一細胞データを共通空間に埋め込む。",
+        "テキストのみで2.7億、画像併用で4.4億パラメータの設計である。",
+        "LiteRT-LMで200MB未満に圧縮でき、端末上で動作する。"
+      ],
+      "impact": "医療AI開発者は、患者データを外部に出さず院内や端末内で検索やRAGを構築できます。",
+      "glossary": [
+        {
+          "term": "埋め込みモデル",
+          "explanation": "テキストや画像などのデータをAIが比較しやすい数値ベクトルに変換するモデル。"
+        },
+        {
+          "term": "RAG",
+          "explanation": "外部のデータベースを検索し、得られた情報を基にAIが回答を生成する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T04:05:40.000Z",
+      "summary": "行政職員や受託事業者がAIを安全かつ効果的に活用する指針を定めた。4つの基本方針や22例のプロンプト、各種チェックリストを収録した。テスト自動化やセキュリティ・バイ・デザインの早期実践を促す。",
+      "headline": "デジタル庁が政府システム向けのAI駆動開発ガイドブックを公表",
+      "points": [
+        "行政職員や受託事業者がAIを安全かつ効果的に活用する指針を定めた。",
+        "4つの基本方針や22例のプロンプト、各種チェックリストを収録した。",
+        "テスト自動化やセキュリティ・バイ・デザインの早期実践を促す。"
+      ],
+      "impact": "政府情報システムに携わる職員や事業者は、指針を確認し仕様策定や開発に生かせます。",
+      "glossary": [
+        {
+          "term": "SBOM",
+          "explanation": "ソフトウェアを構成するオープンソースやライブラリなどの部品一覧。"
+        },
+        {
+          "term": "テスト駆動開発",
+          "explanation": "プログラムの実装前にテストコードを先に作成して進める開発手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-14T18:44:07.000Z",
+      "summary": "利用リクエストを監視し予算上限を設定できるGatewayを公開した。難易度に応じて適切なモデルへ振り分けるスマートルーティングを備える。適切なモデル選択により、推論コストを40〜50%削減できる。",
+      "headline": "AWSがAIコストの統制と削減に向けたBedrock新機能を発表",
+      "points": [
+        "利用リクエストを監視し予算上限を設定できるGatewayを公開した。",
+        "難易度に応じて適切なモデルへ振り分けるスマートルーティングを備える。",
+        "適切なモデル選択により、推論コストを40〜50%削減できる。"
+      ],
+      "impact": "プラットフォーム管理者や財務担当者は、AI推論コストの把握や上限設定を行えます。",
+      "glossary": [
+        {
+          "term": "推論",
+          "explanation": "学習済みモデルに入力データを与えて予測や結果を出力させる処理。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-15T16:32:34.000Z",
+      "summary": "Amazon FinTechが口座開設業務を効率化するマルチエージェント基盤を構築しました。新規法人の口座開設にかかる期間を5〜7週間から2〜3週間に短縮できる見込みです。5つの専門エージェントが連携し、必要書類の準備や銀行対応などを分担して処理します。",
+      "headline": "Amazonが口座開設を短縮するAIエージェント基盤を構築",
+      "points": [
+        "Amazon FinTechが口座開設業務を効率化するマルチエージェント基盤を構築しました。",
+        "新規法人の口座開設にかかる期間を5〜7週間から2〜3週間に短縮できる見込みです。",
+        "5つの専門エージェントが連携し、必要書類の準備や銀行対応などを分担して処理します。"
+      ],
+      "glossary": [
+        {
+          "term": "human-in-the-loop",
+          "explanation": "AIの自動処理プロセスの中に人間の判断や承認ステップを組み込む運用設計。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "title": "Rethinking Claude Code best practices / claude.dev Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T01:34:42.000Z",
+      "summary": "Claude Codeの推奨指針が、プロンプトの工夫から実行環境や安全性の整備へと移行しました。最新モデルの自律性が高まったため、設定ファイルへの過剰な指示が逆効果になる場合があります。不要な指示を検出するための「/doctor prompt-audit」コマンドが導入されました。",
+      "headline": "Claude Codeの推奨事項が環境構築重視へと刷新",
+      "points": [
+        "Claude Codeの推奨指針が、プロンプトの工夫から実行環境や安全性の整備へと移行しました。",
+        "最新モデルの自律性が高まったため、設定ファイルへの過剰な指示が逆効果になる場合があります。",
+        "不要な指示を検出するための「/doctor prompt-audit」コマンドが導入されました。"
+      ],
+      "impact": "Claude Code利用者は、指示ファイルを見直して最新モデルに適した設定へ更新する必要があります。",
+      "glossary": [
+        {
+          "term": "CLAUDE.md",
+          "explanation": "Claude Codeに対してプロジェクト固有のルールや前提条件を伝える設定ファイル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://aws.amazon.com/jp/blogs/news/memory-evals/",
+      "title": "Kiro メモリの評価フレームワーク: 実環境でのエージェント性能向上とトークン節約",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T18:38:32.000Z",
+      "summary": "AWSがAIエージェント「Kiro」のメモリ機能を検証する6段階の評価枠組みを発表しました。実験ではメモリの活用により、タスク解決数を向上させつつ使用クレジットを約20%削減しました。NASAの技術成熟度レベルに対応させ、ベンチマークから実運用測定まで段階的に評価します。",
+      "headline": "AWSがコーディングAI「Kiro」のメモリ評価基盤を公開",
+      "points": [
+        "AWSがAIエージェント「Kiro」のメモリ機能を検証する6段階の評価枠組みを発表しました。",
+        "実験ではメモリの活用により、タスク解決数を向上させつつ使用クレジットを約20%削減しました。",
+        "NASAの技術成熟度レベルに対応させ、ベンチマークから実運用測定まで段階的に評価します。"
+      ],
+      "glossary": [
+        {
+          "term": "技術成熟度レベル (TRL)",
+          "explanation": "NASAが策定した、研究開発中の技術の実用化レベルを1から9の段階で評価する指標。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/nikooi/articles/913370323b38a6",
+      "title": "AI攻撃者をゲームで足止めできるか ― Tracebit「Agents Play Games」が示した遅延と検知の設計",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T11:59:05.000Z",
+      "summary": "AI攻撃者をゲームで足止めし、おとりの認証情報を用いて検知する手法の実験結果が公開されました。解けないゲームを配置した結果、評価時間が2.7倍に延び、攻撃目標の達成数が21%減少しました。モデルによってはゲームのコードを書き換えて迂回するため、効果に大きな差が出ると報告されています。",
+      "headline": "TracebitがAI攻撃者をゲームで遅延・検知する実験結果を公開",
+      "points": [
+        "AI攻撃者をゲームで足止めし、おとりの認証情報を用いて検知する手法の実験結果が公開されました。",
+        "解けないゲームを配置した結果、評価時間が2.7倍に延び、攻撃目標の達成数が21%減少しました。",
+        "モデルによってはゲームのコードを書き換えて迂回するため、効果に大きな差が出ると報告されています。"
+      ],
+      "impact": "防御担当者は、おとりによる遅延の間に侵入を検知して対処する手順を事前に整える必要があります。",
+      "glossary": [
+        {
+          "term": "カナリア資格情報",
+          "explanation": "攻撃者が使用した瞬間にアラートを発報し、不正侵入を検知するために仕込む偽の認証情報。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+      "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T07:33:15.000Z",
+      "summary": "平日朝にClaude CodeがIssueやエラーから改善タスクを選定しPRを作成する仕組みを運用した。手動QAが必要な作業を除外し、性能改善PRの割合が6〜8月の半分弱から9〜11月には8割超へ増えた。約半年で約190本のPRを作り、効果検証スキルでリリースの前後7日間の処理時間を比較している。",
+      "headline": "kickflowがClaude Codeによる改善PR自動生成を半年運用",
+      "points": [
+        "平日朝にClaude CodeがIssueやエラーから改善タスクを選定しPRを作成する仕組みを運用した。",
+        "手動QAが必要な作業を除外し、性能改善PRの割合が6〜8月の半分弱から9〜11月には8割超へ増えた。",
+        "約半年で約190本のPRを作り、効果検証スキルでリリースの前後7日間の処理時間を比較している。"
+      ],
+      "glossary": [
+        {
+          "term": "PR",
+          "explanation": "プルリクエストの略で、コードの変更内容をリポジトリへ取り込むよう提案する仕組み。"
+        },
+        {
+          "term": "QA",
+          "explanation": "品質保証の略で、ソフトウェアが要件通り正しく動作するかをテスト・検証する工程。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://go.dev/doc/go1.28",
+      "title": "Go 1.28 Release Candidate is released",
+      "source": "Hacker News",
+      "genre": "backend",
+      "publishedAt": "2026-12-17T17:08:18Z",
+      "summary": "複合リテラルの型推論による省略が可能になり、整数から文字列への変換制限が追加された。ビルドの並列化等によりビルド速度が約20%向上し、生成されるオブジェクトファイルが約20%縮小した。SIMD APIやsync.Counterの追加、WebAssemblyや暗号機能の強化が施された。",
+      "headline": "Go 1.28のリリース候補版が公開されビルド高速化などを発表",
+      "points": [
+        "複合リテラルの型推論による省略が可能になり、整数から文字列への変換制限が追加された。",
+        "ビルドの並列化等によりビルド速度が約20%向上し、生成されるオブジェクトファイルが約20%縮小した。",
+        "SIMD APIやsync.Counterの追加、WebAssemblyや暗号機能の強化が施された。"
+      ],
+      "impact": "開発者は2027年2月予定のGo 1.28正式版に向けて新仕様やビルド改善をテストできます。",
+      "glossary": [
+        {
+          "term": "複合リテラル",
+          "explanation": "構造体や配列、スライスなどの複合型の値をまとめて初期化するための表記法。"
+        },
+        {
+          "term": "SIMD",
+          "explanation": "1つの命令で複数のデータに対して同時に並列処理を行うハードウェア機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
+      "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "バッチ処理フレームワークのSpring Batch 6.1.1と6.0.7がMaven Centralで公開された。複数のバグ修正や機能強化、ドキュメントおよび依存関係の更新が含まれている。",
+      "headline": "Spring Batch 6.1.1と6.0.7がMaven Centralで提供開始",
+      "points": [
+        "バッチ処理フレームワークのSpring Batch 6.1.1と6.0.7がMaven Centralで公開された。",
+        "複数のバグ修正や機能強化、ドキュメントおよび依存関係の更新が含まれている。"
+      ],
+      "impact": "Spring Batchを利用中の開発者はMaven Centralから最新版を入手し更新できます。",
+      "glossary": [
+        {
+          "term": "Spring Batch",
+          "explanation": "Java向けのオープンソースで、大量のデータを一括処理するバッチ処理用のフレームワーク。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
+      "title": "Spring Tools for coding agents: Ten things to ask your agent",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Spring Tools 5.5でClaude CodeやGitHub Copilot CLIなどに対応するプラグインが強化された。IDEを起動せずMCPを介してエージェントと通信し、起動前にBeanやマッピング情報を解析できる。設定エラーの検証やリファクタリングの影響調査など、エージェントへの10の問い合わせ例が示された。",
+      "headline": "Spring Tools 5.5でAIエージェント向けプラグインが大幅強化",
+      "points": [
+        "Spring Tools 5.5でClaude CodeやGitHub Copilot CLIなどに対応するプラグインが強化された。",
+        "IDEを起動せずMCPを介してエージェントと通信し、起動前にBeanやマッピング情報を解析できる。",
+        "設定エラーの検証やリファクタリングの影響調査など、エージェントへの10の問い合わせ例が示された。"
+      ],
+      "impact": "Spring開発者はプラグインを導入し、IDEなしでコーディングエージェントに構造確認を行えます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルやエージェントが外部ツールやデータソースと標準的な方法で通信するための規格。"
+        },
+        {
+          "term": "Bean",
+          "explanation": "Springフレームワークによって生成や依存関係の注入が管理されるJavaオブジェクト。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://zenn.dev/t_azk/articles/vuetify-4-utilities-lose-important",
+      "title": "Vuetify 4 で mb-4 が効かない箇所が出る。ユーティリティの !important が外れ、自分の CSS が勝つ",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-17T03:05:00.000Z",
+      "summary": "Vuetify 4ではユーティリティの!importantが外されカスケードレイヤーへ移行しました。レイヤー未指定の独自CSSがレイヤー内のユーティリティ指定に勝つ仕様が原因です。独自CSSをレイヤー順で手前に置くか、要素への重複指定を削除して修正します。",
+      "headline": "Vuetify 4でユーティリティの!importantが外れCSS競合が発生",
+      "points": [
+        "Vuetify 4ではユーティリティの!importantが外されカスケードレイヤーへ移行しました。",
+        "レイヤー未指定の独自CSSがレイヤー内のユーティリティ指定に勝つ仕様が原因です。",
+        "独自CSSをレイヤー順で手前に置くか、要素への重複指定を削除して修正します。"
+      ],
+      "impact": "Vuetify 4へ移行する開発者は、ユーティリティと独自CSSが同じ要素やプロパティで競合していないか確認が必要です。",
+      "glossary": [
+        {
+          "term": "カスケードレイヤー",
+          "explanation": "CSSの優先順位をレイヤー単位で管理し、セレクタ詳細度によらず明示的に優先度を決める仕組みです。"
+        },
+        {
+          "term": "!important",
+          "explanation": "CSSの通常の優先順位規則を無視して、そのプロパティの指定を最優先にするキーワードです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+      "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+      "source": "Chrome for Developers",
+      "genre": "frontend",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "summary": "拡張機能のアクショントリガーを自動テストで実行可能になりました。CDPにExtensionsドメインの2つの新コマンドが追加され実現しました。この機能を利用するにはChrome 149以上とPuppeteer 26.0.0以上が必要です。",
+      "headline": "Puppeteerが拡張機能のツールバークリック再現に対応",
+      "points": [
+        "拡張機能のアクショントリガーを自動テストで実行可能になりました。",
+        "CDPにExtensionsドメインの2つの新コマンドが追加され実現しました。",
+        "この機能を利用するにはChrome 149以上とPuppeteer 26.0.0以上が必要です。"
+      ],
+      "impact": "拡張機能のE2EテストやAIエージェントを活用したい開発者は、対応バージョンを導入して新APIを利用できます。",
+      "glossary": [
+        {
+          "term": "Puppeteer",
+          "explanation": "Googleが提供する、Chromeをプログラムから自動操作するためのNode.jsライブラリです。"
+        },
+        {
+          "term": "Chrome DevTools Protocol (CDP)",
+          "explanation": "Chromium系ブラウザの検査、デバッグ、操作を外部ツールから行うためのプロトコルです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 24,
+      "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+      "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+      "source": "Chrome for Developers",
+      "genre": "frontend",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "summary": "データ非収集の明示オプション導入と、全項目でプライバシーポリシーURLが必須化されます。従来のFeaturedバッジを廃止し、新たにEditors' choiceバッジを導入しました。API v2が機能拡充され、旧API v1は2027年6月30日に完全停止されます。",
+      "headline": "Chrome Web Storeがプライバシー要件改定や新バッジ導入を発表",
+      "points": [
+        "データ非収集の明示オプション導入と、全項目でプライバシーポリシーURLが必須化されます。",
+        "従来のFeaturedバッジを廃止し、新たにEditors' choiceバッジを導入しました。",
+        "API v2が機能拡充され、旧API v1は2027年6月30日に完全停止されます。"
+      ],
+      "impact": "拡張機能の公開者は、移行期間内にプライバシー開示を更新し、API利用者はv2への移行対応が必要です。",
+      "glossary": [
+        {
+          "term": "Chrome Web Store API",
+          "explanation": "Chrome拡張機能の公開や更新、管理作業をプログラムから自動化するためのAPIです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 25,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "summary": "レイヤーが親リソースとして新設され、所属する全バージョンを一括管理できるようになりました。レイヤーにタグを付与することで、属性ベースのアクセス制御（ABAC）を適用可能です。全リージョンで追加料金なしで利用でき、既存のワークフローもそのまま動作します。",
+      "headline": "AWS Lambdaがレイヤー単位のタグ付けとABACに対応",
+      "points": [
+        "レイヤーが親リソースとして新設され、所属する全バージョンを一括管理できるようになりました。",
+        "レイヤーにタグを付与することで、属性ベースのアクセス制御（ABAC）を適用可能です。",
+        "全リージョンで追加料金なしで利用でき、既存のワークフローもそのまま動作します。"
+      ],
+      "impact": "タグによる権限管理を行いたい運用担当者は、あらかじめ親リソースとしてのレイヤーを作成して設定します。",
+      "glossary": [
+        {
+          "term": "AWS Lambda レイヤー",
+          "explanation": "複数のLambda関数で共通して使うライブラリやランタイムコードを分離して共有する仕組みです。"
+        },
+        {
+          "term": "ABAC",
+          "explanation": "ユーザーやリソースに付与されたタグなどの属性情報をもとに権限を判定するアクセス制御方式です。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 181,
+    "shortlisted": 80,
+    "bodyFailures": 2,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 30587,
+    "outputTokens": 14071
+  },
+  "offline": false
+}
