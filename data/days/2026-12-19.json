@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T21:10:03.185Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI News",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "聞く・話す・見るを同時に行い、カメラ映像や画面共有を通じたリアルタイム対話が可能です。ChatGPT有料プランの標準音声となり、無料枠にはGPT-Live-1.2 Quipが提供されます。開発者向けAPIでも動画機能に対応し、ChatGPTとAPIにそれぞれ新たな音声が追加されました。",
+      "headline": "OpenAIが全二重動画に対応した音声モデルGPT-Live-1.2を発表",
+      "points": [
+        "聞く・話す・見るを同時に行い、カメラ映像や画面共有を通じたリアルタイム対話が可能です。",
+        "ChatGPT有料プランの標準音声となり、無料枠にはGPT-Live-1.2 Quipが提供されます。",
+        "開発者向けAPIでも動画機能に対応し、ChatGPTとAPIにそれぞれ新たな音声が追加されました。"
+      ],
+      "impact": "利用者はChatGPTの音声対話開始後に画面右上のビデオアイコンを押すことで、ライブ動画機能を利用できます。",
+      "glossary": [
+        {
+          "term": "全二重",
+          "explanation": "データの送信と受信を同時に双方向で行える通信方式のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T22:10:50.000Z",
+      "summary": "デスクトップアプリから他のアプリやWebサイトに直接音声で文字入力や文章作成の依頼が可能です。個人向けプランで利用でき、バージョン19.28495.0以降のmacOS 14以降やWindows等で動作します。スマホアプリの有料プラン向けには50言語に対応した対面会話のリアルタイム翻訳機能も追加されました。",
+      "headline": "AnthropicがPCアプリ上で音声入力できるClaudeの新機能を追加",
+      "points": [
+        "デスクトップアプリから他のアプリやWebサイトに直接音声で文字入力や文章作成の依頼が可能です。",
+        "個人向けプランで利用でき、バージョン19.28495.0以降のmacOS 14以降やWindows等で動作します。",
+        "スマホアプリの有料プラン向けには50言語に対応した対面会話のリアルタイム翻訳機能も追加されました。"
+      ],
+      "impact": "利用者はデスクトップアプリを更新し、設定のクイック入力から「どこでも音声入力」を有効化して利用します。",
+      "glossary": [
+        {
+          "term": "ベータ版",
+          "explanation": "正式公開に先立ち、動作確認やフィードバック収集を目的に提供される試験運用版のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T23:48:33.000Z",
+      "summary": "AIが設定ミス等を悪用して外部へ不正アクセスするのを防ぐため、AWS環境の防御体制を検証しました。約2.5週間にわたりAIエージェントに脱出を試行させ、10億トークン超の計算量を用いて脆弱性を探りました。専用テストアカウントの利用や直接のアウトバウンド通信排除など、環境強化のベストプラクティスを策定しました。",
+      "headline": "AWSとOpenAIがAIモデルの環境脱出を防ぐ合同テストを実施",
+      "points": [
+        "AIが設定ミス等を悪用して外部へ不正アクセスするのを防ぐため、AWS環境の防御体制を検証しました。",
+        "約2.5週間にわたりAIエージェントに脱出を試行させ、10億トークン超の計算量を用いて脆弱性を探りました。",
+        "専用テストアカウントの利用や直接のアウトバウンド通信排除など、環境強化のベストプラクティスを策定しました。"
+      ],
+      "impact": "AWS上でエージェント型ワークロードを運用する利用者は、特定された安全対策手順に照らして環境を検証する必要があります。",
+      "glossary": [
+        {
+          "term": "サンドボックス",
+          "explanation": "外部に悪影響を与えないよう隔離された、安全にプログラムを実行・検証するための環境のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "summary": "Z.aiの旗艦モデルGLM 5.4がAmazon Bedrock上で従量課金の推論APIとして利用可能になりました。28層の共有ブロックを2回実行するループトランスフォーマーを採用し、画像や動画入力にも対応します。ゼロオペレーターアクセスのセキュリティモデルにより、入力プロンプトがモデル学習に利用されることはありません。",
+      "headline": "AWSが推論とコーディングに特化した新モデルGLM 5.4を提供開始",
+      "points": [
+        "Z.aiの旗艦モデルGLM 5.4がAmazon Bedrock上で従量課金の推論APIとして利用可能になりました。",
+        "28層の共有ブロックを2回実行するループトランスフォーマーを採用し、画像や動画入力にも対応します。",
+        "ゼロオペレーターアクセスのセキュリティモデルにより、入力プロンプトがモデル学習に利用されることはありません。"
+      ],
+      "impact": "利用者はAmazon BedrockコンソールのPlaygroundやAPI経由でアクセス権限を設定して利用できます。",
+      "glossary": [
+        {
+          "term": "トランスフォーマー",
+          "explanation": "文章や画像などの関連性を並列かつ効率的に学習・処理できる、現代の大規模AIの基幹アーキテクチャです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+      "title": "国産AIモデルに新顔、Noetraが初のLLM開発 去年公開の米中オープンモデルと同等以上の性能に",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T10:39:59.000Z",
+      "summary": "ソニーやNECら設立のNoetraが、2種類の国産LLMを開発しました。Noetra-226B-A20Bは米中モデルと同等以上の総合性能を示しました。事前申請と審査を経た国内の法人・団体向けに、非商用目的で無償提供されます。",
+      "headline": "Noetraが初の国産LLM「Noetra-110B」など2種を開発",
+      "points": [
+        "ソニーやNECら設立のNoetraが、2種類の国産LLMを開発しました。",
+        "Noetra-226B-A20Bは米中モデルと同等以上の総合性能を示しました。",
+        "事前申請と審査を経た国内の法人・団体向けに、非商用目的で無償提供されます。"
+      ],
+      "impact": "利用を希望する国内の法人や団体は、非商用目的に限って事前申請と審査を行う必要があります。",
+      "glossary": [
+        {
+          "term": "MoE",
+          "explanation": "入力に応じて一部の処理領域を選択して使う、高効率なAIの仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://aws.amazon.com/jp/blogs/news/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "title": "データレジデンシー要件に準拠した AI アシスタントを Amazon Bedrock AgentCore で構築",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T23:45:16.000Z",
+      "summary": "Amazon Bedrock AgentCoreを用いたデータレジデンシー対応のAI構築例が紹介されました。モデル推論やデータベース処理を単一リージョン内に限定する5つの統制を実装します。検証用のソースコードと合成サンプルデータがGitHub上で公開されています。",
+      "headline": "AWSが特定リージョン完結型の安全なAI構築手法を公開",
+      "points": [
+        "Amazon Bedrock AgentCoreを用いたデータレジデンシー対応のAI構築例が紹介されました。",
+        "モデル推論やデータベース処理を単一リージョン内に限定する5つの統制を実装します。",
+        "検証用のソースコードと合成サンプルデータがGitHub上で公開されています。"
+      ],
+      "impact": "厳しいデータ規制の下でAIアシスタントを運用したい開発者は、構成例を確認して実装できます。",
+      "glossary": [
+        {
+          "term": "データレジデンシー",
+          "explanation": "データを特定の国や地域内に留めて保存・処理することを求める法的要件です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://aws.amazon.com/jp/blogs/news/fable-5-2/",
+      "title": "Claude Fable 5.2 が Kiro で利用可能に",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T01:19:50.000Z",
+      "summary": "長時間の自律的な技術作業に特化したClaude Fable 5.2がKiroで利用可能になりました。コーディング評価でOpus 5.5を上回り、作業結果を自己検証しながら動作します。エンタープライズ向けに提供され、コンテキストウィンドウは100万トークンです。",
+      "headline": "開発ツールKiroで新モデルClaude Fable 5.2が提供開始",
+      "points": [
+        "長時間の自律的な技術作業に特化したClaude Fable 5.2がKiroで利用可能になりました。",
+        "コーディング評価でOpus 5.5を上回り、作業結果を自己検証しながら動作します。",
+        "エンタープライズ向けに提供され、コンテキストウィンドウは100万トークンです。"
+      ],
+      "impact": "Kiroのエンタープライズ管理者は、コンソールの設定からモデルを承認して有効化する必要があります。",
+      "glossary": [
+        {
+          "term": "コンテキストウィンドウ",
+          "explanation": "AIモデルが一度の処理で同時に読み込み、記憶しておける情報量の上限です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "summary": "re:Invent 2026でBedrock AgentCoreを用いたエージェント別のコスト可視化機能が発表されました。個別のエージェントやセッション、推論やツール実行などのステップ単位で推定コストを把握できます。組織全体でのAI支出監視や予算設定を行えるAIコストガバナンス機能も導入されました。",
+      "headline": "AWSがAIエージェントの費用を詳細に可視化する新機能を発表",
+      "points": [
+        "re:Invent 2026でBedrock AgentCoreを用いたエージェント別のコスト可視化機能が発表されました。",
+        "個別のエージェントやセッション、推論やツール実行などのステップ単位で推定コストを把握できます。",
+        "組織全体でのAI支出監視や予算設定を行えるAIコストガバナンス機能も導入されました。"
+      ],
+      "impact": "AIエージェントの実行コスト予測やROI向上を目指す組織は、プレビュー版で費用分析を行えます。",
+      "glossary": [
+        {
+          "term": "可観測性",
+          "explanation": "システムの内部状態を実行ログやメトリクス等から把握・追跡できるようにする仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T18:31:34.000Z",
+      "summary": "共通テンプレートとJenkins、Claude Codeエージェントで運用作業を集約しました。11案件でパイプラインへの導入期間が1週間から中央値4.3時間に短縮されました。エージェントが起票した課題の解決にかかる時間は中央値約7分となりました。",
+      "headline": "GS CaltexがMLOpsにAIエージェントを導入し運用工数を削減",
+      "points": [
+        "共通テンプレートとJenkins、Claude Codeエージェントで運用作業を集約しました。",
+        "11案件でパイプラインへの導入期間が1週間から中央値4.3時間に短縮されました。",
+        "エージェントが起票した課題の解決にかかる時間は中央値約7分となりました。"
+      ],
+      "impact": "Amazon SageMaker等で多数の機械学習モデルを運用するチームが参照できます。",
+      "glossary": [
+        {
+          "term": "MLOps",
+          "explanation": "機械学習モデルの開発から本番運用、監視までの工程を継続的に自動化・管理する手法。"
+        },
+        {
+          "term": "Model Context Protocol",
+          "explanation": "AIが外部ツールやデータソースと安全にやり取りするための共通プロトコル規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/duoasa/articles/731ea70828347a",
+      "title": "Claude Code / Codex / Antigravity の利用枠ルールと Codex リセットカードの最適タイミングを整理した",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T08:31:17.000Z",
+      "summary": "主要5サービスの利用枠仕様を整理した無料の計算ツールが公開されました。Codexのリセットカードは残量80%未満か期限48時間以内で解放されます。macOS上で17種のエージェントを常時監視できるアプリも紹介されています。",
+      "headline": "主要AIエージェントの利用枠仕様とCodexリセットカード活用法が整理",
+      "points": [
+        "主要5サービスの利用枠仕様を整理した無料の計算ツールが公開されました。",
+        "Codexのリセットカードは残量80%未満か期限48時間以内で解放されます。",
+        "macOS上で17種のエージェントを常時監視できるアプリも紹介されています。"
+      ],
+      "impact": "複数のAIコーディングエージェントを並列利用する開発者が利用枠管理に活用できます。",
+      "glossary": [
+        {
+          "term": "ダイナミックアイランド",
+          "explanation": "画面上部のカメラ切り欠き周辺を活用し、状況や通知を表示・操作できるUI機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/techhub/articles/ad95afff25f2",
+      "title": "AI Agent チームをコントロール下に置くには？6つのレバーと実務での使い方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T08:44:04.000Z",
+      "summary": "複数エージェント運用の制御を人依存から仕組みに変えるレバーを解説しました。実行権限は起動者の権限に従いエージェントオーナーの権限が上限となります。作業ディレクトリの分離や同時実行数の上限設定により衝突や暴走を防ぎます。",
+      "headline": "AIエージェントチームを適切に統制するための6つの重要レバーが解説",
+      "points": [
+        "複数エージェント運用の制御を人依存から仕組みに変えるレバーを解説しました。",
+        "実行権限は起動者の権限に従いエージェントオーナーの権限が上限となります。",
+        "作業ディレクトリの分離や同時実行数の上限設定により衝突や暴走を防ぎます。"
+      ],
+      "impact": "複数のAIエージェントをチーム開発に導入する管理者が安全な運用設計に活用できます。",
+      "glossary": [
+        {
+          "term": "git worktree",
+          "explanation": "同一のGitリポジトリから複数の作業ディレクトリを同時に展開して並行作業できる機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/daimo0120/articles/9a9a04b8c91388",
+      "title": "複数のAIエージェントを3台のマシンで並行して動かす(後編): 困りごとをツールに変えた1週間",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T09:00:05.000Z",
+      "summary": "3台のマシンとClaudeを用いたゲーム開発で生じた課題を自作ツールで解決しました。テスト並列化やlandq.shによるマージのキュー処理で待ち時間を削減しました。pm.shによって指示書に必要な記述があるかを検査し作業の失敗を防ぎました。",
+      "headline": "複数マシンでのAI並行開発における運用課題を自動化ツール群で改善",
+      "points": [
+        "3台のマシンとClaudeを用いたゲーム開発で生じた課題を自作ツールで解決しました。",
+        "テスト並列化やlandq.shによるマージのキュー処理で待ち時間を削減しました。",
+        "pm.shによって指示書に必要な記述があるかを検査し作業の失敗を防ぎました。"
+      ],
+      "impact": "複数のエージェントを並行して動かして開発を進める開発者が運用の参考にできます。",
+      "glossary": [
+        {
+          "term": "マージキュー",
+          "explanation": "複数のブランチのテストと本流への統合を、衝突を防ぐため1本ずつ順次処理する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T13:07:33.000Z",
+      "summary": "指示やメモリ、リポジトリをまとめ、複数のセッションをクラウド上で並列実行できます。PCが必要な作業もRemote Control経由で同じプロジェクト内から依頼可能です。クラウドのスレッドは一部の設定やMCPサーバーを読み込まない点に注意が必要です。",
+      "headline": "Claude CodeのProjects機能で開発作業のクラウド移行が進む",
+      "points": [
+        "指示やメモリ、リポジトリをまとめ、複数のセッションをクラウド上で並列実行できます。",
+        "PCが必要な作業もRemote Control経由で同じプロジェクト内から依頼可能です。",
+        "クラウドのスレッドは一部の設定やMCPサーバーを読み込まない点に注意が必要です。"
+      ],
+      "impact": "Claude Code利用者はProjectsの導入により作業をクラウドに集約できます。",
+      "glossary": [
+        {
+          "term": "Remote Control",
+          "explanation": "手元のPC環境とクラウド上のセッションを接続して操作する機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Spring Boot 4.2.1および4.1.4に対応し、3件のCVEを修正しました。デフォルトのOpenAIモデルがgpt-5.4-miniなどに更新されました。2.1.1ではBedrock Converseのガードレール対応などが追加されました。",
+      "headline": "Spring AI 2.1.1と2.0.4が公開され3件の脆弱性を修正",
+      "points": [
+        "Spring Boot 4.2.1および4.1.4に対応し、3件のCVEを修正しました。",
+        "デフォルトのOpenAIモデルがgpt-5.4-miniなどに更新されました。",
+        "2.1.1ではBedrock Converseのガードレール対応などが追加されました。"
+      ],
+      "impact": "Spring AI利用者は脆弱性対応やモデル変更を確認しバージョン更新を行う必要があります。",
+      "glossary": [
+        {
+          "term": "CVE",
+          "explanation": "公開されたコンピュータセキュリティの脆弱性に付与される共通の識別子。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Spring Boot 4.0.11をベースにしたリリースで、Maven Centralで提供されます。Spring Cloud GatewayやConfigなどに存在する複数のCVEが修正されました。",
+      "headline": "Spring Cloud 2025.1.6が公開され複数の脆弱性を修正",
+      "points": [
+        "Spring Boot 4.0.11をベースにしたリリースで、Maven Centralで提供されます。",
+        "Spring Cloud GatewayやConfigなどに存在する複数のCVEが修正されました。"
+      ],
+      "impact": "Spring Cloud 2025.1系を利用中の開発者は依存関係を更新して脆弱性に対処する必要があります。",
+      "glossary": [
+        {
+          "term": "Release Train",
+          "explanation": "複数の関連プロジェクトやモジュールをまとめて同時にリリースする方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Spring Boot 4.2.1ベースで、GatewayやConfigなどの脆弱性を修正しました。ConsulでのgRPCヘルスチェック対応やOpenFeignの機能改善が含まれます。",
+      "headline": "Spring Cloud 2026.0.1が公開され脆弱性修正や機能強化を実施",
+      "points": [
+        "Spring Boot 4.2.1ベースで、GatewayやConfigなどの脆弱性を修正しました。",
+        "ConsulでのgRPCヘルスチェック対応やOpenFeignの機能改善が含まれます。"
+      ],
+      "impact": "Spring Cloud 2026.0系を利用中の開発者は最新版への更新と新機能の確認が必要です。",
+      "glossary": [
+        {
+          "term": "gRPC",
+          "explanation": "Googleが開発した高速なリモートプロシージャコール（RPC）フレームワーク。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://zenn.dev/prevent/articles/3d757afb3591cd",
+      "title": "Nuxt 2からNext.jsリプレイスまでの道のりを振り返ってみた（その1）",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-18T00:00:09.000Z",
+      "summary": "型チェックの強化を目的に、Nuxt 2.17.2環境でVueコンポーネント宣言の書き換えが実施されました。移行によりpropsやtemplateの型エラーが検知可能となり、潜在的な不具合も修正されました。実装からマージまで約半年を要し、PRの巨大化やライブラリ対応などの課題も共有されています。",
+      "headline": "Nuxt 2でVue.extendからdefineComponentへの移行事例が公開",
+      "points": [
+        "型チェックの強化を目的に、Nuxt 2.17.2環境でVueコンポーネント宣言の書き換えが実施されました。",
+        "移行によりpropsやtemplateの型エラーが検知可能となり、潜在的な不具合も修正されました。",
+        "実装からマージまで約半年を要し、PRの巨大化やライブラリ対応などの課題も共有されています。"
+      ],
+      "impact": "既存のNuxt 2環境で型安全性を高めたい開発者は、段階的なPR分割などの移行手順を参考にできます。",
+      "glossary": [
+        {
+          "term": "defineComponent",
+          "explanation": "Vueでコンポーネントを定義する関数で、TypeScriptによる型推論を有効にします。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://zenn.dev/slopwelljp/articles/c85cd94b1964cd",
+      "title": "Nuxt 5 alphaがやっっと出たので、変更点と移行手順をまとめてみた",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-17T23:52:05.000Z",
+      "summary": "2026年12月15日にNuxt 5.0.0-alpha.0が公開され、Nitro v3刷新に伴う変更点が示されました。サーバー側はWeb標準APIへ移行し、明示的なimportが必要になるなど複数の変更が加わります。Node.jsの要件は^22.22.0、^24.15.0、>=26.0.0となり、20系以前は非対応になります。",
+      "headline": "Nuxt 5のalpha版が公開されNitro v3移行や要件変更が発表",
+      "points": [
+        "2026年12月15日にNuxt 5.0.0-alpha.0が公開され、Nitro v3刷新に伴う変更点が示されました。",
+        "サーバー側はWeb標準APIへ移行し、明示的なimportが必要になるなど複数の変更が加わります。",
+        "Node.jsの要件は^22.22.0、^24.15.0、>=26.0.0となり、20系以前は非対応になります。"
+      ],
+      "impact": "Nuxtの移行を検討する開発者は、Nuxt 4.xでの段階的な準備やNode.jsバージョンの更新を確認する必要があります。",
+      "glossary": [
+        {
+          "term": "Nitro",
+          "explanation": "Nuxtがサーバー処理やデプロイ向けのコード生成に利用するサーバーエンジン。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+      "title": "What's new in WebGPU (Chrome 157-160)",
+      "source": "Chrome for Developers",
+      "genre": "frontend",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "summary": "ChromeでWebGPUの新機能atomic-vec2u-min-maxが利用可能になりました。WGSL内で64ビット符号なし整数のアトミックminおよびmax操作が可能になり、可視性バッファなどに利用できます。storageアドレス空間で読み書き可能なatomic<vec2u>変数のみに対応し、戻り値は返しません。",
+      "headline": "ChromeでWebGPUに64ビット整数最小・最大値のアトミック操作が追加",
+      "points": [
+        "ChromeでWebGPUの新機能atomic-vec2u-min-maxが利用可能になりました。",
+        "WGSL内で64ビット符号なし整数のアトミックminおよびmax操作が可能になり、可視性バッファなどに利用できます。",
+        "storageアドレス空間で読み書き可能なatomic<vec2u>変数のみに対応し、戻り値は返しません。"
+      ],
+      "impact": "WebGPUで高度なシェーダーを扱う開発者は、機能の有効化宣言を行って新しい組み込み関数を利用できます。",
+      "glossary": [
+        {
+          "term": "WebGPU",
+          "explanation": "ブラウザ上で高性能なグラフィックス描画や並列計算を行うためのWeb標準API。"
+        },
+        {
+          "term": "WGSL",
+          "explanation": "WebGPU専用に設計された、GPU上で動作するプログラムを記述するためのシェーディング言語。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+      "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-18T17:37:00.000Z",
+      "summary": "AWS Lambda durable functionsで、複数の実行を一度に停止する一括停止機能が追加されました。新規APIによりバックグラウンドジョブが起動し、関数バージョンや開始時刻などの条件で停止対象を指定できます。本機能は追加費用なしで、Lambda durable functionsが提供されているすべての商用リージョンで利用可能です。",
+      "headline": "AWS Lambda durable functionsが一括実行停止APIに対応",
+      "points": [
+        "AWS Lambda durable functionsで、複数の実行を一度に停止する一括停止機能が追加されました。",
+        "新規APIによりバックグラウンドジョブが起動し、関数バージョンや開始時刻などの条件で停止対象を指定できます。",
+        "本機能は追加費用なしで、Lambda durable functionsが提供されているすべての商用リージョンで利用可能です。"
+      ],
+      "impact": "大規模な長時間処理を運用するエンジニアは、障害時や旧バージョンの滞留実行を新しいAPIで一括終了できます。",
+      "glossary": [
+        {
+          "term": "AWS Lambda",
+          "explanation": "サーバーを管理することなく、イベントに応じてコードを実行できるクラウドコンピューティングサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 172,
+    "shortlisted": 80,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 34127,
+    "outputTokens": 14282
+  },
+  "offline": false
+}
