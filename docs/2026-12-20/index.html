@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-20</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月20日(日)</p>
+<p class="meta">更新 2026-12-20 05:17 · 取得ソース 23/23 · 選定 20件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">2</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://www.itmedia.co.jp/news/article/2612/19/2000004206/" target="_blank" rel="noopener noreferrer">OpenAIが「GPT-Live-1.2」を発表、映像と音声を同時処理</a></h3>
+<p class="orig">原題: OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/19/2000004206/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-19</p>
+<ul class="points"><li>音声の聞き取りと発話に加え、リアルタイムの映像認識を並行処理する全二重通信に対応しました。</li><li>ChatGPTの有料プラン等へ順次提供され、無料版向けには音声のみの「Quip」が用意されます。</li><li>開発者向けAPIも提供され、料金は時間制で音声は毎分0.05ドル、映像共有中は毎分0.07ドルです。</li></ul><p class="impact"><b>影響</b>映像認識や音声対話機能をアプリに導入したい開発者や、ChatGPTで視覚支援等を使いたい利用者が対象です。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>全二重（フルデュプレックス）</dt><dd>送信と受信を同時に並行して行うことができる通信方式のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.itmedia.co.jp/news/article/2612/19/2000004199/" target="_blank" rel="noopener noreferrer">Googleが高効率な新AIモデル「Gemini Helium」を発表</a></h3>
+<p class="orig">原題: Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/19/2000004199/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-19</p>
+<ul class="points"><li>処理速度とコスト効率を重視した汎用モデルで、無料版を含むGeminiアプリ等で順次利用できます。</li><li>ベンチマーク評価で同クラス首位となり、前世代と比べ出力トークン数を40％以上削減可能です。</li><li>間接的プロンプトインジェクションへの攻撃成功率が3.7％から1.3％に低下し、安全性も向上しました。</li></ul><p class="impact"><b>影響</b>高速・低コストなモデルを使いたい開発者や、無料版Geminiで日常タスクを処理したい一般ユーザーが利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プロンプトインジェクション</dt><dd>悪意ある指示を入力し、AIに開発者の意図しない動作をさせる攻撃手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://dev.meta.ai/models/muse-glimmer" target="_blank" rel="noopener noreferrer">Metaが30Bオープンモデル「Muse Glimmer 1.5」を公開</a></h3>
+<p class="orig">原題: Muse Glimmer 1.5 | Meta</p>
+<p class="src">出典: <a href="https://dev.meta.ai/models/muse-glimmer" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-19</p>
+<ul class="points"><li>一般的なGPUやMacで動作する300億パラメータのマルチモーダルモデルで、エージェントやコーディングに優れます。</li><li>画面認識やツール実行に対応し、長時間のセッションでも状態やメモリを保持して自律動作できます。</li><li>重みはApache 2.0で公開され、ローカル環境で微調整や量子化、デプロイが可能です。</li></ul><p class="impact"><b>影響</b>ローカル環境でエージェントやコーディング支援を動かしたい開発者やMac/GPUユーザーが活用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>量子化</dt><dd>モデルの数値の精度を下げてデータ量を減らし、動作を軽量化・高速化する手法。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/19/2000004206/" target="_blank" rel="noopener noreferrer">OpenAIが「GPT-Live-1.2」を発表、映像と音声を同時処理</a></h3>
+<p class="orig">原題: OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/19/2000004206/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-19</p>
+<ul class="points"><li>音声の聞き取りと発話に加え、リアルタイムの映像認識を並行処理する全二重通信に対応しました。</li><li>ChatGPTの有料プラン等へ順次提供され、無料版向けには音声のみの「Quip」が用意されます。</li><li>開発者向けAPIも提供され、料金は時間制で音声は毎分0.05ドル、映像共有中は毎分0.07ドルです。</li></ul><p class="impact"><b>影響</b>映像認識や音声対話機能をアプリに導入したい開発者や、ChatGPTで視覚支援等を使いたい利用者が対象です。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>全二重（フルデュプレックス）</dt><dd>送信と受信を同時に並行して行うことができる通信方式のこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/19/2000004199/" target="_blank" rel="noopener noreferrer">Googleが高効率な新AIモデル「Gemini Helium」を発表</a></h3>
+<p class="orig">原題: Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/19/2000004199/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-19</p>
+<ul class="points"><li>処理速度とコスト効率を重視した汎用モデルで、無料版を含むGeminiアプリ等で順次利用できます。</li><li>ベンチマーク評価で同クラス首位となり、前世代と比べ出力トークン数を40％以上削減可能です。</li><li>間接的プロンプトインジェクションへの攻撃成功率が3.7％から1.3％に低下し、安全性も向上しました。</li></ul><p class="impact"><b>影響</b>高速・低コストなモデルを使いたい開発者や、無料版Geminiで日常タスクを処理したい一般ユーザーが利用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プロンプトインジェクション</dt><dd>悪意ある指示を入力し、AIに開発者の意図しない動作をさせる攻撃手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://dev.meta.ai/models/muse-glimmer" target="_blank" rel="noopener noreferrer">Metaが30Bオープンモデル「Muse Glimmer 1.5」を公開</a></h3>
+<p class="orig">原題: Muse Glimmer 1.5 | Meta</p>
+<p class="src">出典: <a href="https://dev.meta.ai/models/muse-glimmer" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-19</p>
+<ul class="points"><li>一般的なGPUやMacで動作する300億パラメータのマルチモーダルモデルで、エージェントやコーディングに優れます。</li><li>画面認識やツール実行に対応し、長時間のセッションでも状態やメモリを保持して自律動作できます。</li><li>重みはApache 2.0で公開され、ローカル環境で微調整や量子化、デプロイが可能です。</li></ul><p class="impact"><b>影響</b>ローカル環境でエージェントやコーディング支援を動かしたい開発者やMac/GPUユーザーが活用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>量子化</dt><dd>モデルの数値の精度を下げてデータ量を減らし、動作を軽量化・高速化する手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">AnthropicがClaudeによるAI研究への安全対策を強化</a></h3>
+<p class="orig">原題: Expanding our safeguards on AI research</p>
+<p class="src">出典: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">Anthropic News</a> · 2026-12-18</p>
+<ul class="points"><li>次期Opus以降、大規模言語モデル（LLM）の事前学習に関する研究利用をブロックする制限を導入します。</li><li>公開モデルが急速にAI開発能力を高めないよう訓練方法を調整し、Opus 5.5水準に抑えます。</li><li>金融や不正検知などLLM以外の研究は対象外で、ブロック時は旧モデルへ引き継いで継続可能です。</li></ul><p class="impact"><b>影響</b>Claudeを使って大規模言語モデルの事前学習や研究開発を行っているAI研究者が制限の対象となります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>事前学習（プリトレーニング）</dt><dd>膨大なデータを用いてモデルに言語の基礎知識やパターンを習得させる初期の学習工程。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://exawizards.com/column/ai-trend/news-12-19-2026/" target="_blank" rel="noopener noreferrer">AnthropicがAI向けの新言語Rattleを公開した</a></h3>
+<p class="orig">原題: 「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞</p>
+<p class="src">出典: <a href="https://exawizards.com/column/ai-trend/news-12-19-2026/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-19</p>
+<ul class="points"><li>AIがプログラムと証明を書き、専用ソフトで自動チェックします。</li><li>予備実験では高速版の解凍速度が既存ソフトの約1.5倍に達しました。</li><li>形式検証の利用拡大に伴い、人間の役割は仕様の決定が主になります。</li></ul><p class="impact"><b>影響</b>ソフトに何をさせたいかを決め、意図が仕様に漏れなく反映されているか確かめる必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>形式検証</dt><dd>プログラムが仕様どおりに正しく動くことを数学的に証明する技術。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener noreferrer">Claude Codeのv2.1.353でMCPのSkillsが一般提供を開始</a></h3>
+<p class="orig">原題: v2.1.353</p>
+<p class="src">出典: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener noreferrer">Claude Code</a> · 2026-12-19</p>
+<ul class="points"><li>MCPサーバーのSkillsが正式に一般公開（GA）となりました。</li><li>今後提供終了予定のClaude Opus 4.1に関する警告が追加されました。</li><li>端末での画像サムネイル表示やファイル操作等の不具合が修正されました。</li></ul><p class="impact"><b>影響</b>Claude Opus 4.1の利用者は、/modelコマンドを使って切り替える必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>AIモデルが外部のツールやデータソースと接続するための規格。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/ai_lab_0358/articles/ddb19954e77618" target="_blank" rel="noopener noreferrer">Claude Codeの導入手順や有料プランの利用要件が解説される</a></h3>
+<p class="orig">原題: Claude Code入門｜インストール・認証・最初のセッションを公式ドキュメントで整理</p>
+<p class="src">出典: <a href="https://zenn.dev/ai_lab_0358/articles/ddb19954e77618" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-19</p>
+<ul class="points"><li>Claudeの有料プランやConsole等のアカウントが必要となります。</li><li>OSごとの専用コマンドで導入し、初回起動時にブラウザで認証します。</li><li>起動したフォルダが作業範囲となり、権限モードで実行範囲を調整できます。</li></ul><p class="impact"><b>影響</b>導入者は作業フォルダへ移動後に起動し、提示された変更内容を確認して承認する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ターミナル</dt><dd>文字を入力してコンピューターに指示を出し、操作を行う画面やツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/zuck3r/articles/266535a8b4a6b4" target="_blank" rel="noopener noreferrer">Claude Codeのセキュリティ確認コマンドの仕組みが解説される</a></h3>
+<p class="orig">原題: 【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像</p>
+<p class="src">出典: <a href="https://zenn.dev/zuck3r/articles/266535a8b4a6b4" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-19</p>
+<ul class="points"><li>差分に入った新規の問題を抽出し、誤検知を防ぐ方針で設計されています。</li><li>探す役と疑う役に処理を分け、信頼度8未満の指摘は除外されます。</li><li>組込版ではコミットされていない変更差分が対象外となります。</li></ul><p class="impact"><b>影響</b>組込版でレビューを実施する人は、確認したい変更を事前にコミットしておく必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>誤検知</dt><dd>問題が存在しないにもかかわらず、誤って異常として報告してしまうこと。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank" rel="noopener noreferrer">GitHub Copilot Fusionのモデル選定の仕組みなどが公開</a></h3>
+<p class="orig">原題: How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</p>
+<p class="src">出典: <a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-18</p>
+<ul class="points"><li>タスクの要求や設定レベルに応じ、最適なモデルや組み合わせを自動で選択します。</li><li>実行には単一モデル、カスケード、批評の3つのパターンが用意されています。</li><li>全プランで追加料金なしで利用でき、呼び出した各モデルの標準料金のみ発生します。</li></ul><p class="impact"><b>影響</b>特定のモデルを直接指定したい開発者は、モデルピッカーから手動で選択する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>カスケード</dt><dd>軽量なモデルの出力を別のモデルが審査・昇格させる多段的な処理方式。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/" target="_blank" rel="noopener noreferrer">AWSがKiroの評価ベンチマークにある欠陥の検知手法を発表</a></h3>
+<p class="orig">原題: Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-19</p>
+<ul class="points"><li>エージェント評価用のタスクに解答漏洩や不安定な環境などの欠陥があるとスコアが歪みます。</li><li>ロールアウト前後の2段階で自動チェックを行い欠陥を修復するレフェリーシステムを構築しました。</li><li>事前の実行チェックやレッドチーミングにより、エージェントが抜け穴を悪用するのを防ぎます。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ロールアウト</dt><dd>AIエージェントが評価タスクに対して実際に試行を行うプロセスのこと。</dd><dt>レッドチーミング</dt><dd>システムの脆弱性や抜け穴を見つけるために意図的に攻撃や悪用を試みる検証手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/" target="_blank" rel="noopener noreferrer">Kiroに安全性をLLMで判定し自動承認する新機能が登場</a></h3>
+<p class="orig">原題: Approve for me：安全性と自律性のバランスを取る</p>
+<p class="src">出典: <a href="https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/" target="_blank" rel="noopener noreferrer">AWS 日本語ブログ</a> · 2026-12-19</p>
+<ul class="points"><li>確認待ちによる作業遅延を減らすため、自律性と安全性を両立する新ポリシーが追加されました。</li><li>LLMを用いた分類器が操作を個別に審査し、安全なものは自動承認、危険なものはブロックします。</li><li>新効果evaluateは優先度が最も低く設定され、ユーザーの既存ルールを覆しません。</li></ul><p class="impact"><b>影響</b>承認確認の手間を減らしたい利用者は、Kiroの設定ファイルや専用スイッチから機能を有効化できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>MCP</dt><dd>Model Context Protocolの略で、AIモデルが外部ツールやデータと接続するための仕様。</dd><dt>分類器</dt><dd>入力されたデータが特定の条件やカテゴリに合致するかを判定する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/test_myname/articles/live-1-2-sample" target="_blank" rel="noopener noreferrer">GPT-Live-1.2とMCPでAIにゲームを遊ばせる検証が公開</a></h3>
+<p class="orig">原題: GPT-Live-1.2にMCPを接続して、AIにアクションゲームをプレイさせてみた</p>
+<p class="src">出典: <a href="https://zenn.dev/test_myname/articles/live-1-2-sample" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-19</p>
+<ul class="points"><li>高速な音声モデルに画面共有を見せ、MCP経由でアクションゲームを操作させる実験が行われました。</li><li>ジャンプ操作は成功したものの、荷物の所持確認や微細な移動の停止位置合わせに苦戦しました。</li><li>検証に用いられた「Live MCP Console」はMITライセンスのOSSとして公開されています。</li></ul><p class="impact"><b>影響</b>同様の連携を試したい利用者は、公開されたリポジトリを導入してツールの動作を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>OSS</dt><dd>ソースコードが無償公開され、自由に改変や再配布が認められているソフトウェア。</dd><dt>stdio</dt><dd>標準入出力を指し、プログラム同士が文字ベースでデータをやり取りする基本的な経路。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/tonbi_attack/articles/ai-budget-coding" target="_blank" rel="noopener noreferrer">月10ドル台のAIサブスクを複数併用して試行回数を確保</a></h3>
+<p class="orig">原題: AI貧民のAIコーディング：10ドル台のサブスクを回して日数を稼ぐ</p>
+<p class="src">出典: <a href="https://zenn.dev/tonbi_attack/articles/ai-budget-coding" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-19</p>
+<ul class="points"><li>高価な上位プランを避け、月10ドル台のサービスを回す運用を紹介した。</li><li>OpenKodoやCommand Code等の残枠を見ながら作業先を切り替える。</li><li>DeepSeekを主に対話、Muse Emberを定型処理用として使い分けている。</li></ul><p class="impact"><b>影響</b>限られた予算でAIコーディングを多く試したい個人開発者が運用の参考にできる。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>ローカルLLM</dt><dd>外部のクラウドサービスを使わず、手元のPCなどの端末上で直接動作させる大規模言語モデル。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available" target="_blank" rel="noopener noreferrer">Spring AMQPの修正版が複数バージョンで公開</a></h3>
+<p class="orig">原題: Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available</p>
+<p class="src">出典: <a href="https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available" target="_blank" rel="noopener noreferrer">Spring Blog</a> · 2026-12-18</p>
+<ul class="points"><li>Spring AMQPのバージョン4.2.1、4.1.4、4.0.8が利用可能になった。</li><li>提供元の記事本文にはライセンスや商標表記のみが記載されている。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Spring AMQP</dt><dd>JavaのSpringフレームワークで、AMQPに基づくメッセージング処理を実装するためのライブラリ。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/onapon/articles/s1-06-sales-data-utilization" target="_blank" rel="noopener noreferrer">手書きタグ補正アプリをAI任せで開発しコードが肥大化</a></h3>
+<p class="orig">原題: 【第6回・前編】「手書きタグ補正Webアプリ」の理想と現実。バイブコーディングで育った3,700行のapp.js 🚀</p>
+<p class="src">出典: <a href="https://zenn.dev/onapon/articles/s1-06-sales-data-utilization" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2026-12-19</p>
+<ul class="points"><li>手書きタグの情報を人間が商品マスタと紐付けるWeb画面を開発した。</li><li>商品知識の不足や作業の煩雑さにより、手作業でのデータ補正が停滞した。</li><li>AIに指示して機能追加を重ねた結果、app.jsが3,700行を超えて肥大化した。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>バイブコーディング</dt><dd>人間が自然言語で指示を出し、実装コードの大部分をAIエージェントに生成させる開発スタイル。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/" target="_blank" rel="noopener noreferrer">AWS Control Tower AFT 1.25.0が欧州ソブリンクラウドに対応</a></h3>
+<p class="orig">原題: AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-19</p>
+<ul class="points"><li>Terraformによるアカウント管理ツールAFTのバージョン1.25.0が公開された。</li><li>新規アカウント作成時のVPC自動構成やcontrols-only OUへの払い出しに対応した。</li><li>CLIのチェックサム検証や依存関係ロックファイルの強制などセキュリティ機能が加わった。</li></ul><p class="impact"><b>影響</b>AFTを利用するインフラ管理者は、GitHubのリリースノートで更新内容の詳細を確認できる。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>VPC</dt><dd>クラウド上に論理的に分離された専用の仮想ネットワーク環境を構築する仕組み。</dd><dt>サプライチェーンセキュリティ</dt><dd>ソフトウェアの開発から配備に至る一連の工程で、不正な改変や依存関係の脅威を防ぐ安全対策。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://zenn.dev/levtech/articles/99358abbdbb87f" target="_blank" rel="noopener noreferrer">EC2の踏み台サーバー群をECS Fargateへ集約移行</a></h3>
+<p class="orig">原題: ECS Fargate の踏み台に移行した話</p>
+<p class="src">出典: <a href="https://zenn.dev/levtech/articles/99358abbdbb87f" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-19</p>
+<ul class="points"><li>Amazon Linux 2の終了を機に7台のEC2踏み台をECSコンテナへ移行した</li><li>SSH鍵と22番ポートを廃止し接続経路をAWS CLIとSSMに統一した</li><li>Ansible実行環境を踏み台から分離し責務と監査ログを整理した</li></ul><p class="impact"><b>影響</b>利用者はAWS CLIやSSMプラグインを導入し、提供される接続スクリプトを使って作業する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>踏み台サーバー</dt><dd>内部ネットワークにある安全なサーバーへ接続するための中継用サーバーのこと。</dd><dt>ECS Fargate</dt><dd>サーバーの管理を意識せずにコンテナを実行できるAWSのクラウドサービス。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/" target="_blank" rel="noopener noreferrer">GitLabが耐量子暗号SSH鍵に全プランで対応</a></h3>
+<p class="orig">原題: Gitlab.com now supports post-quantum SSH keys</p>
+<p class="src">出典: <a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-19</p>
+<ul class="points"><li>将来の量子コンピューターによる暗号解読に対抗できるSSH接続に対応した</li><li>GitLab 19.7からssh-mldsa44-ed25519鍵をサポートしている</li><li>利用にはOpenSSH 10.6以降のバージョンが必要となる</li></ul><p class="impact"><b>影響</b>GitLab.comの利用者はOpenSSH 10.6以降を用意し、耐量子鍵の生成と登録を行うことで利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>耐量子暗号</dt><dd>量子コンピューターでも容易に解読できないよう設計された新しい暗号アルゴリズム。</dd><dt>公開鍵暗号</dt><dd>公開鍵と秘密鍵のペアを使い、通信の暗号化や身元確認を行う技術方式。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://gigazine.net/news/20261219-electron-tesla-valve/" target="_blank" rel="noopener noreferrer">テスラバルブ形状の半導体で電子の流れの整流に成功</a></h3>
+<p class="orig">原題: ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に</p>
+<p class="src">出典: <a href="https://gigazine.net/news/20261219-electron-tesla-valve/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-19</p>
+<ul class="points"><li>100年以上前の可動部品がない逆止弁構造を微細な半導体流路に応用した</li><li>幅5μmの流路で逆方向の電気抵抗が順方向の最大約40倍に達した</li><li>極低温で観測され電子同士の衝突による流体のような運動が示された</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>テスラバルブ</dt><dd>可動部分を持たず、流路の形状の工夫だけで流体の逆流を防ぐ装置のこと。</dd><dt>二次元電子ガス</dt><dd>半導体の境界面などに閉じ込められ、平面上を自由に動ける電子集団の状態。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/" target="_blank" rel="noopener noreferrer">AIデータセンターのガス発電導入でメタン排出急増の懸念</a></h3>
+<p class="orig">原題: The shocking methane math of the data center boom</p>
+<p class="src">出典: <a href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/" target="_blank" rel="noopener noreferrer">MIT Technology Review</a> · 2026-12-18</p>
+<ul class="points"><li>AI向け電力不足と送電網接続の遅れから自家発電用のレシプロエンジン採用が進む</li><li>送電網電力と比べ1MWhあたりの温室効果ガスが70%増えるとの試算がある</li><li>燃焼室の構造上、未燃焼のメタンが漏れ出るメタン差分が排出の主因とされる</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>レシプロエンジン</dt><dd>燃料の燃焼によりピストンを往復運動させて動力を生み出す一般的な内燃機関。</dd><dt>メタン</dt><dd>天然ガスの主成分で、二酸化炭素より強力な温室効果を持つ気体。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-19/">← 2026-12-19</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（81）</summary><ul><li><a href="../2026-12-20/">2026-12-20</a></li><li><a href="../2026-12-19/">2026-12-19</a></li><li><a href="../2026-12-18/">2026-12-18</a></li><li><a href="../2026-12-17/">2026-12-17</a></li><li><a href="../2026-12-16/">2026-12-16</a></li><li><a href="../2026-12-15/">2026-12-15</a></li><li><a href="../2026-12-14/">2026-12-14</a></li><li><a href="../2026-12-13/">2026-12-13</a></li><li><a href="../2026-12-12/">2026-12-12</a></li><li><a href="../2026-12-11/">2026-12-11</a></li><li><a href="../2026-12-10/">2026-12-10</a></li><li><a href="../2026-12-09/">2026-12-09</a></li><li><a href="../2026-12-08/">2026-12-08</a></li><li><a href="../2026-12-07/">2026-12-07</a></li><li><a href="../2026-12-06/">2026-12-06</a></li><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>

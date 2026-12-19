@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T20:17:27.309Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T09:13:57.000Z",
+      "summary": "音声の聞き取りと発話に加え、リアルタイムの映像認識を並行処理する全二重通信に対応しました。ChatGPTの有料プラン等へ順次提供され、無料版向けには音声のみの「Quip」が用意されます。開発者向けAPIも提供され、料金は時間制で音声は毎分0.05ドル、映像共有中は毎分0.07ドルです。",
+      "headline": "OpenAIが「GPT-Live-1.2」を発表、映像と音声を同時処理",
+      "points": [
+        "音声の聞き取りと発話に加え、リアルタイムの映像認識を並行処理する全二重通信に対応しました。",
+        "ChatGPTの有料プラン等へ順次提供され、無料版向けには音声のみの「Quip」が用意されます。",
+        "開発者向けAPIも提供され、料金は時間制で音声は毎分0.05ドル、映像共有中は毎分0.07ドルです。"
+      ],
+      "impact": "映像認識や音声対話機能をアプリに導入したい開発者や、ChatGPTで視覚支援等を使いたい利用者が対象です。",
+      "glossary": [
+        {
+          "term": "全二重（フルデュプレックス）",
+          "explanation": "送信と受信を同時に並行して行うことができる通信方式のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T22:33:36.000Z",
+      "summary": "処理速度とコスト効率を重視した汎用モデルで、無料版を含むGeminiアプリ等で順次利用できます。ベンチマーク評価で同クラス首位となり、前世代と比べ出力トークン数を40％以上削減可能です。間接的プロンプトインジェクションへの攻撃成功率が3.7％から1.3％に低下し、安全性も向上しました。",
+      "headline": "Googleが高効率な新AIモデル「Gemini Helium」を発表",
+      "points": [
+        "処理速度とコスト効率を重視した汎用モデルで、無料版を含むGeminiアプリ等で順次利用できます。",
+        "ベンチマーク評価で同クラス首位となり、前世代と比べ出力トークン数を40％以上削減可能です。",
+        "間接的プロンプトインジェクションへの攻撃成功率が3.7％から1.3％に低下し、安全性も向上しました。"
+      ],
+      "impact": "高速・低コストなモデルを使いたい開発者や、無料版Geminiで日常タスクを処理したい一般ユーザーが利用できます。",
+      "glossary": [
+        {
+          "term": "プロンプトインジェクション",
+          "explanation": "悪意ある指示を入力し、AIに開発者の意図しない動作をさせる攻撃手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "title": "Muse Glimmer 1.5 | Meta",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T23:19:25.000Z",
+      "summary": "一般的なGPUやMacで動作する300億パラメータのマルチモーダルモデルで、エージェントやコーディングに優れます。画面認識やツール実行に対応し、長時間のセッションでも状態やメモリを保持して自律動作できます。重みはApache 2.0で公開され、ローカル環境で微調整や量子化、デプロイが可能です。",
+      "headline": "Metaが30Bオープンモデル「Muse Glimmer 1.5」を公開",
+      "points": [
+        "一般的なGPUやMacで動作する300億パラメータのマルチモーダルモデルで、エージェントやコーディングに優れます。",
+        "画面認識やツール実行に対応し、長時間のセッションでも状態やメモリを保持して自律動作できます。",
+        "重みはApache 2.0で公開され、ローカル環境で微調整や量子化、デプロイが可能です。"
+      ],
+      "impact": "ローカル環境でエージェントやコーディング支援を動かしたい開発者やMac/GPUユーザーが活用できます。",
+      "glossary": [
+        {
+          "term": "量子化",
+          "explanation": "モデルの数値の精度を下げてデータ量を減らし、動作を軽量化・高速化する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "source": "Anthropic News",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "次期Opus以降、大規模言語モデル（LLM）の事前学習に関する研究利用をブロックする制限を導入します。公開モデルが急速にAI開発能力を高めないよう訓練方法を調整し、Opus 5.5水準に抑えます。金融や不正検知などLLM以外の研究は対象外で、ブロック時は旧モデルへ引き継いで継続可能です。",
+      "headline": "AnthropicがClaudeによるAI研究への安全対策を強化",
+      "points": [
+        "次期Opus以降、大規模言語モデル（LLM）の事前学習に関する研究利用をブロックする制限を導入します。",
+        "公開モデルが急速にAI開発能力を高めないよう訓練方法を調整し、Opus 5.5水準に抑えます。",
+        "金融や不正検知などLLM以外の研究は対象外で、ブロック時は旧モデルへ引き継いで継続可能です。"
+      ],
+      "impact": "Claudeを使って大規模言語モデルの事前学習や研究開発を行っているAI研究者が制限の対象となります。",
+      "glossary": [
+        {
+          "term": "事前学習（プリトレーニング）",
+          "explanation": "膨大なデータを用いてモデルに言語の基礎知識やパターンを習得させる初期の学習工程。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
+      "title": "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - AI新聞",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T08:10:44.000Z",
+      "summary": "AIがプログラムと証明を書き、専用ソフトで自動チェックします。予備実験では高速版の解凍速度が既存ソフトの約1.5倍に達しました。形式検証の利用拡大に伴い、人間の役割は仕様の決定が主になります。",
+      "headline": "AnthropicがAI向けの新言語Rattleを公開した",
+      "points": [
+        "AIがプログラムと証明を書き、専用ソフトで自動チェックします。",
+        "予備実験では高速版の解凍速度が既存ソフトの約1.5倍に達しました。",
+        "形式検証の利用拡大に伴い、人間の役割は仕様の決定が主になります。"
+      ],
+      "impact": "ソフトに何をさせたいかを決め、意図が仕様に漏れなく反映されているか確かめる必要があります。",
+      "glossary": [
+        {
+          "term": "形式検証",
+          "explanation": "プログラムが仕様どおりに正しく動くことを数学的に証明する技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "title": "v2.1.353",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "summary": "MCPサーバーのSkillsが正式に一般公開（GA）となりました。今後提供終了予定のClaude Opus 4.1に関する警告が追加されました。端末での画像サムネイル表示やファイル操作等の不具合が修正されました。",
+      "headline": "Claude Codeのv2.1.353でMCPのSkillsが一般提供を開始",
+      "points": [
+        "MCPサーバーのSkillsが正式に一般公開（GA）となりました。",
+        "今後提供終了予定のClaude Opus 4.1に関する警告が追加されました。",
+        "端末での画像サムネイル表示やファイル操作等の不具合が修正されました。"
+      ],
+      "impact": "Claude Opus 4.1の利用者は、/modelコマンドを使って切り替える必要があります。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルが外部のツールやデータソースと接続するための規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/ai_lab_0358/articles/ddb19954e77618",
+      "title": "Claude Code入門｜インストール・認証・最初のセッションを公式ドキュメントで整理",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T05:40:42.000Z",
+      "summary": "Claudeの有料プランやConsole等のアカウントが必要となります。OSごとの専用コマンドで導入し、初回起動時にブラウザで認証します。起動したフォルダが作業範囲となり、権限モードで実行範囲を調整できます。",
+      "headline": "Claude Codeの導入手順や有料プランの利用要件が解説される",
+      "points": [
+        "Claudeの有料プランやConsole等のアカウントが必要となります。",
+        "OSごとの専用コマンドで導入し、初回起動時にブラウザで認証します。",
+        "起動したフォルダが作業範囲となり、権限モードで実行範囲を調整できます。"
+      ],
+      "impact": "導入者は作業フォルダへ移動後に起動し、提示された変更内容を確認して承認する必要があります。",
+      "glossary": [
+        {
+          "term": "ターミナル",
+          "explanation": "文字を入力してコンピューターに指示を出し、操作を行う画面やツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/zuck3r/articles/266535a8b4a6b4",
+      "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T08:56:58.000Z",
+      "summary": "差分に入った新規の問題を抽出し、誤検知を防ぐ方針で設計されています。探す役と疑う役に処理を分け、信頼度8未満の指摘は除外されます。組込版ではコミットされていない変更差分が対象外となります。",
+      "headline": "Claude Codeのセキュリティ確認コマンドの仕組みが解説される",
+      "points": [
+        "差分に入った新規の問題を抽出し、誤検知を防ぐ方針で設計されています。",
+        "探す役と疑う役に処理を分け、信頼度8未満の指摘は除外されます。",
+        "組込版ではコミットされていない変更差分が対象外となります。"
+      ],
+      "impact": "組込版でレビューを実施する人は、確認したい変更を事前にコミットしておく必要があります。",
+      "glossary": [
+        {
+          "term": "誤検知",
+          "explanation": "問題が存在しないにもかかわらず、誤って異常として報告してしまうこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "source": "GitHub Blog（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "summary": "タスクの要求や設定レベルに応じ、最適なモデルや組み合わせを自動で選択します。実行には単一モデル、カスケード、批評の3つのパターンが用意されています。全プランで追加料金なしで利用でき、呼び出した各モデルの標準料金のみ発生します。",
+      "headline": "GitHub Copilot Fusionのモデル選定の仕組みなどが公開",
+      "points": [
+        "タスクの要求や設定レベルに応じ、最適なモデルや組み合わせを自動で選択します。",
+        "実行には単一モデル、カスケード、批評の3つのパターンが用意されています。",
+        "全プランで追加料金なしで利用でき、呼び出した各モデルの標準料金のみ発生します。"
+      ],
+      "impact": "特定のモデルを直接指定したい開発者は、モデルピッカーから手動で選択する必要があります。",
+      "glossary": [
+        {
+          "term": "カスケード",
+          "explanation": "軽量なモデルの出力を別のモデルが審査・昇格させる多段的な処理方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/",
+      "title": "Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T03:57:01.000Z",
+      "summary": "エージェント評価用のタスクに解答漏洩や不安定な環境などの欠陥があるとスコアが歪みます。ロールアウト前後の2段階で自動チェックを行い欠陥を修復するレフェリーシステムを構築しました。事前の実行チェックやレッドチーミングにより、エージェントが抜け穴を悪用するのを防ぎます。",
+      "headline": "AWSがKiroの評価ベンチマークにある欠陥の検知手法を発表",
+      "points": [
+        "エージェント評価用のタスクに解答漏洩や不安定な環境などの欠陥があるとスコアが歪みます。",
+        "ロールアウト前後の2段階で自動チェックを行い欠陥を修復するレフェリーシステムを構築しました。",
+        "事前の実行チェックやレッドチーミングにより、エージェントが抜け穴を悪用するのを防ぎます。"
+      ],
+      "glossary": [
+        {
+          "term": "ロールアウト",
+          "explanation": "AIエージェントが評価タスクに対して実際に試行を行うプロセスのこと。"
+        },
+        {
+          "term": "レッドチーミング",
+          "explanation": "システムの脆弱性や抜け穴を見つけるために意図的に攻撃や悪用を試みる検証手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/",
+      "title": "Approve for me：安全性と自律性のバランスを取る",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T23:29:24.000Z",
+      "summary": "確認待ちによる作業遅延を減らすため、自律性と安全性を両立する新ポリシーが追加されました。LLMを用いた分類器が操作を個別に審査し、安全なものは自動承認、危険なものはブロックします。新効果evaluateは優先度が最も低く設定され、ユーザーの既存ルールを覆しません。",
+      "headline": "Kiroに安全性をLLMで判定し自動承認する新機能が登場",
+      "points": [
+        "確認待ちによる作業遅延を減らすため、自律性と安全性を両立する新ポリシーが追加されました。",
+        "LLMを用いた分類器が操作を個別に審査し、安全なものは自動承認、危険なものはブロックします。",
+        "新効果evaluateは優先度が最も低く設定され、ユーザーの既存ルールを覆しません。"
+      ],
+      "impact": "承認確認の手間を減らしたい利用者は、Kiroの設定ファイルや専用スイッチから機能を有効化できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "Model Context Protocolの略で、AIモデルが外部ツールやデータと接続するための仕様。"
+        },
+        {
+          "term": "分類器",
+          "explanation": "入力されたデータが特定の条件やカテゴリに合致するかを判定する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/test_myname/articles/live-1-2-sample",
+      "title": "GPT-Live-1.2にMCPを接続して、AIにアクションゲームをプレイさせてみた",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T05:06:48.000Z",
+      "summary": "高速な音声モデルに画面共有を見せ、MCP経由でアクションゲームを操作させる実験が行われました。ジャンプ操作は成功したものの、荷物の所持確認や微細な移動の停止位置合わせに苦戦しました。検証に用いられた「Live MCP Console」はMITライセンスのOSSとして公開されています。",
+      "headline": "GPT-Live-1.2とMCPでAIにゲームを遊ばせる検証が公開",
+      "points": [
+        "高速な音声モデルに画面共有を見せ、MCP経由でアクションゲームを操作させる実験が行われました。",
+        "ジャンプ操作は成功したものの、荷物の所持確認や微細な移動の停止位置合わせに苦戦しました。",
+        "検証に用いられた「Live MCP Console」はMITライセンスのOSSとして公開されています。"
+      ],
+      "impact": "同様の連携を試したい利用者は、公開されたリポジトリを導入してツールの動作を確認できます。",
+      "glossary": [
+        {
+          "term": "OSS",
+          "explanation": "ソースコードが無償公開され、自由に改変や再配布が認められているソフトウェア。"
+        },
+        {
+          "term": "stdio",
+          "explanation": "標準入出力を指し、プログラム同士が文字ベースでデータをやり取りする基本的な経路。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/tonbi_attack/articles/ai-budget-coding",
+      "title": "AI貧民のAIコーディング：10ドル台のサブスクを回して日数を稼ぐ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T06:49:22.000Z",
+      "summary": "高価な上位プランを避け、月10ドル台のサービスを回す運用を紹介した。OpenKodoやCommand Code等の残枠を見ながら作業先を切り替える。DeepSeekを主に対話、Muse Emberを定型処理用として使い分けている。",
+      "headline": "月10ドル台のAIサブスクを複数併用して試行回数を確保",
+      "points": [
+        "高価な上位プランを避け、月10ドル台のサービスを回す運用を紹介した。",
+        "OpenKodoやCommand Code等の残枠を見ながら作業先を切り替える。",
+        "DeepSeekを主に対話、Muse Emberを定型処理用として使い分けている。"
+      ],
+      "impact": "限られた予算でAIコーディングを多く試したい個人開発者が運用の参考にできる。",
+      "glossary": [
+        {
+          "term": "ローカルLLM",
+          "explanation": "外部のクラウドサービスを使わず、手元のPCなどの端末上で直接動作させる大規模言語モデル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
+      "title": "Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Spring AMQPのバージョン4.2.1、4.1.4、4.0.8が利用可能になった。提供元の記事本文にはライセンスや商標表記のみが記載されている。",
+      "headline": "Spring AMQPの修正版が複数バージョンで公開",
+      "points": [
+        "Spring AMQPのバージョン4.2.1、4.1.4、4.0.8が利用可能になった。",
+        "提供元の記事本文にはライセンスや商標表記のみが記載されている。"
+      ],
+      "glossary": [
+        {
+          "term": "Spring AMQP",
+          "explanation": "JavaのSpringフレームワークで、AMQPに基づくメッセージング処理を実装するためのライブラリ。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://zenn.dev/onapon/articles/s1-06-sales-data-utilization",
+      "title": "【第6回・前編】「手書きタグ補正Webアプリ」の理想と現実。バイブコーディングで育った3,700行のapp.js 🚀",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-19T11:57:49.000Z",
+      "summary": "手書きタグの情報を人間が商品マスタと紐付けるWeb画面を開発した。商品知識の不足や作業の煩雑さにより、手作業でのデータ補正が停滞した。AIに指示して機能追加を重ねた結果、app.jsが3,700行を超えて肥大化した。",
+      "headline": "手書きタグ補正アプリをAI任せで開発しコードが肥大化",
+      "points": [
+        "手書きタグの情報を人間が商品マスタと紐付けるWeb画面を開発した。",
+        "商品知識の不足や作業の煩雑さにより、手作業でのデータ補正が停滞した。",
+        "AIに指示して機能追加を重ねた結果、app.jsが3,700行を超えて肥大化した。"
+      ],
+      "glossary": [
+        {
+          "term": "バイブコーディング",
+          "explanation": "人間が自然言語で指示を出し、実装コードの大部分をAIエージェントに生成させる開発スタイル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-18T22:43:00.000Z",
+      "summary": "Terraformによるアカウント管理ツールAFTのバージョン1.25.0が公開された。新規アカウント作成時のVPC自動構成やcontrols-only OUへの払い出しに対応した。CLIのチェックサム検証や依存関係ロックファイルの強制などセキュリティ機能が加わった。",
+      "headline": "AWS Control Tower AFT 1.25.0が欧州ソブリンクラウドに対応",
+      "points": [
+        "Terraformによるアカウント管理ツールAFTのバージョン1.25.0が公開された。",
+        "新規アカウント作成時のVPC自動構成やcontrols-only OUへの払い出しに対応した。",
+        "CLIのチェックサム検証や依存関係ロックファイルの強制などセキュリティ機能が加わった。"
+      ],
+      "impact": "AFTを利用するインフラ管理者は、GitHubのリリースノートで更新内容の詳細を確認できる。",
+      "glossary": [
+        {
+          "term": "VPC",
+          "explanation": "クラウド上に論理的に分離された専用の仮想ネットワーク環境を構築する仕組み。"
+        },
+        {
+          "term": "サプライチェーンセキュリティ",
+          "explanation": "ソフトウェアの開発から配備に至る一連の工程で、不正な改変や依存関係の脅威を防ぐ安全対策。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+      "title": "ECS Fargate の踏み台に移行した話",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-18T17:23:21.000Z",
+      "summary": "Amazon Linux 2の終了を機に7台のEC2踏み台をECSコンテナへ移行したSSH鍵と22番ポートを廃止し接続経路をAWS CLIとSSMに統一したAnsible実行環境を踏み台から分離し責務と監査ログを整理した",
+      "headline": "EC2の踏み台サーバー群をECS Fargateへ集約移行",
+      "points": [
+        "Amazon Linux 2の終了を機に7台のEC2踏み台をECSコンテナへ移行した",
+        "SSH鍵と22番ポートを廃止し接続経路をAWS CLIとSSMに統一した",
+        "Ansible実行環境を踏み台から分離し責務と監査ログを整理した"
+      ],
+      "impact": "利用者はAWS CLIやSSMプラグインを導入し、提供される接続スクリプトを使って作業する必要があります。",
+      "glossary": [
+        {
+          "term": "踏み台サーバー",
+          "explanation": "内部ネットワークにある安全なサーバーへ接続するための中継用サーバーのこと。"
+        },
+        {
+          "term": "ECS Fargate",
+          "explanation": "サーバーの管理を意識せずにコンテナを実行できるAWSのクラウドサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "source": "Hacker News",
+      "genre": "infra",
+      "publishedAt": "2026-12-19T03:32:27Z",
+      "summary": "将来の量子コンピューターによる暗号解読に対抗できるSSH接続に対応したGitLab 19.7からssh-mldsa44-ed25519鍵をサポートしている利用にはOpenSSH 10.6以降のバージョンが必要となる",
+      "headline": "GitLabが耐量子暗号SSH鍵に全プランで対応",
+      "points": [
+        "将来の量子コンピューターによる暗号解読に対抗できるSSH接続に対応した",
+        "GitLab 19.7からssh-mldsa44-ed25519鍵をサポートしている",
+        "利用にはOpenSSH 10.6以降のバージョンが必要となる"
+      ],
+      "impact": "GitLab.comの利用者はOpenSSH 10.6以降を用意し、耐量子鍵の生成と登録を行うことで利用できます。",
+      "glossary": [
+        {
+          "term": "耐量子暗号",
+          "explanation": "量子コンピューターでも容易に解読できないよう設計された新しい暗号アルゴリズム。"
+        },
+        {
+          "term": "公開鍵暗号",
+          "explanation": "公開鍵と秘密鍵のペアを使い、通信の暗号化や身元確認を行う技術方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://gigazine.net/news/20261219-electron-tesla-valve/",
+      "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-19T08:07:43.000Z",
+      "summary": "100年以上前の可動部品がない逆止弁構造を微細な半導体流路に応用した幅5μmの流路で逆方向の電気抵抗が順方向の最大約40倍に達した極低温で観測され電子同士の衝突による流体のような運動が示された",
+      "headline": "テスラバルブ形状の半導体で電子の流れの整流に成功",
+      "points": [
+        "100年以上前の可動部品がない逆止弁構造を微細な半導体流路に応用した",
+        "幅5μmの流路で逆方向の電気抵抗が順方向の最大約40倍に達した",
+        "極低温で観測され電子同士の衝突による流体のような運動が示された"
+      ],
+      "glossary": [
+        {
+          "term": "テスラバルブ",
+          "explanation": "可動部分を持たず、流路の形状の工夫だけで流体の逆流を防ぐ装置のこと。"
+        },
+        {
+          "term": "二次元電子ガス",
+          "explanation": "半導体の境界面などに閉じ込められ、平面上を自由に動ける電子集団の状態。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "title": "The shocking methane math of the data center boom",
+      "source": "MIT Technology Review",
+      "genre": "tech",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "summary": "AI向け電力不足と送電網接続の遅れから自家発電用のレシプロエンジン採用が進む送電網電力と比べ1MWhあたりの温室効果ガスが70%増えるとの試算がある燃焼室の構造上、未燃焼のメタンが漏れ出るメタン差分が排出の主因とされる",
+      "headline": "AIデータセンターのガス発電導入でメタン排出急増の懸念",
+      "points": [
+        "AI向け電力不足と送電網接続の遅れから自家発電用のレシプロエンジン採用が進む",
+        "送電網電力と比べ1MWhあたりの温室効果ガスが70%増えるとの試算がある",
+        "燃焼室の構造上、未燃焼のメタンが漏れ出るメタン差分が排出の主因とされる"
+      ],
+      "glossary": [
+        {
+          "term": "レシプロエンジン",
+          "explanation": "燃料の燃焼によりピストンを往復運動させて動力を生み出す一般的な内燃機関。"
+        },
+        {
+          "term": "メタン",
+          "explanation": "天然ガスの主成分で、二酸化炭素より強力な温室効果を持つ気体。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 111,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 36165,
+    "outputTokens": 11579
+  },
+  "offline": false
+}
