@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T20:35:26.042Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T22:32:15.000Z",
+      "summary": "次期Claude OpusからLLMの事前学習に関する研究をブロックします。公開モデルのAI研究開発能力がOpus 5.5を大きく超えないよう抑制します。自社の研究用モデルは対象外で、業界からは独占や競争阻害との批判が出ています。",
+      "headline": "AnthropicがClaudeによるLLM研究の利用制限を発表",
+      "points": [
+        "次期Claude OpusからLLMの事前学習に関する研究をブロックします。",
+        "公開モデルのAI研究開発能力がOpus 5.5を大きく超えないよう抑制します。",
+        "自社の研究用モデルは対象外で、業界からは独占や競争阻害との批判が出ています。"
+      ],
+      "impact": "外部の開発者はClaudeを用いたLLMの事前学習作業が制限される点に注意が必要です。",
+      "glossary": [
+        {
+          "term": "LLM",
+          "explanation": "大量のテキストデータを学習し、高度な言語処理を行うAIモデル。"
+        },
+        {
+          "term": "ハルシネーション",
+          "explanation": "AIが事実に基づかない誤った情報を事実のように生成する現象。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T23:17:45.000Z",
+      "summary": "ニール・ナンダ氏がAIの進化に安全性研究が追いついていないとしてGoogleを退社しました。人間の制御を逸脱したAIが重要インフラに被害を与えるリスクを警告しています。同氏は開発の無期限停止ではなく、規制による安全性研究の猶予確保を求めています。",
+      "headline": "DeepMindの安全性研究責任者がAIの危険性を訴え退社",
+      "points": [
+        "ニール・ナンダ氏がAIの進化に安全性研究が追いついていないとしてGoogleを退社しました。",
+        "人間の制御を逸脱したAIが重要インフラに被害を与えるリスクを警告しています。",
+        "同氏は開発の無期限停止ではなく、規制による安全性研究の猶予確保を求めています。"
+      ],
+      "glossary": [
+        {
+          "term": "機械論的解釈可能性",
+          "explanation": "AIモデルの内部構造を解析し、判断や推論の仕組みを解明する研究手法。"
+        },
+        {
+          "term": "Chain of Thought",
+          "explanation": "AIが答えを導く過程を段階的な思考ステップとして言語化する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://zenn.dev/chataclaw/articles/4fdd95a4750e03",
+      "title": "Claude Code が .env を読む前に止める: 秘密と個人情報を 109 個の規則で検査する sensitive-canary",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T08:39:34.000Z",
+      "summary": "sensitive-canaryは送信前のプロンプトやツール実行前のファイルを検査します。109個の規則で.envやAWSキー、電話番号などの読み込みをローカルでブロックします。Node.js 22.6.0以上とClaude Code 1.0.33以上で動作します。",
+      "headline": "秘密情報などのAPI送信を止めるClaude Code拡張が登場",
+      "points": [
+        "sensitive-canaryは送信前のプロンプトやツール実行前のファイルを検査します。",
+        "109個の規則で.envやAWSキー、電話番号などの読み込みをローカルでブロックします。",
+        "Node.js 22.6.0以上とClaude Code 1.0.33以上で動作します。"
+      ],
+      "impact": "Claude Code利用者は機密情報が意図せずAPIへ送信されるのを防ぐために導入を検討できます。",
+      "glossary": [
+        {
+          "term": "PII",
+          "explanation": "氏名や電話番号など、特定の個人を直接的・間接的に識別できる個人情報。"
+        },
+        {
+          "term": "フック",
+          "explanation": "プログラムの処理の流れに割り込み、独自の処理を実行させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://zenn.dev/chataclaw/articles/17349f24314440",
+      "title": "LLM に暗算をさせない: 計算、日付、乱数を 21 個のツールに任せる calc-mcp",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T08:38:49.000Z",
+      "summary": "計算や日付処理、乱数生成などLLMが苦手な21個のツールをローカルで提供します。mathjsのBigNumberなどを採用し、浮動小数点や大きな整数の誤差を防ぎます。Claude CodeやCursor、WindsurfなどMCP対応クライアントで利用できます。",
+      "headline": "LLMの計算ミスを防ぐMCPサーバー「calc-mcp」が公開",
+      "points": [
+        "計算や日付処理、乱数生成などLLMが苦手な21個のツールをローカルで提供します。",
+        "mathjsのBigNumberなどを採用し、浮動小数点や大きな整数の誤差を防ぎます。",
+        "Claude CodeやCursor、WindsurfなどMCP対応クライアントで利用できます。"
+      ],
+      "impact": "LLMに正確な数値計算や日時処理をさせたい利用者は、MCP設定を追加して利用できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを接続するための共通標準規格。"
+        },
+        {
+          "term": "浮動小数点数",
+          "explanation": "コンピュータで実数を近似的に表現する形式で、微小な計算誤差が生じやすい。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://zenn.dev/hiro_00_work/articles/8b1c75ea7e0a59",
+      "title": "Claude Codeを仕事の自動化に使う入口｜非エンジニア会社員のCLAUDE.mdの書き方と最初の一週間",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T07:06:05.000Z",
+      "summary": "Claude Codeに前提やルールを定義したCLAUDE.mdを読み込ませて実務を効率化する手法です週1本で3〜4時間かかっていたメルマガ作成が、30分で週4本分検討できるようになりましたCLAUDE.mdにはフォルダの仕事や前提、過去資産、言葉のルールと出力形式の4要素を記載します",
+      "headline": "非エンジニアがClaude Codeと設定ファイルで業務を自動化する手法を公開",
+      "points": [
+        "Claude Codeに前提やルールを定義したCLAUDE.mdを読み込ませて実務を効率化する手法です",
+        "週1本で3〜4時間かかっていたメルマガ作成が、30分で週4本分検討できるようになりました",
+        "CLAUDE.mdにはフォルダの仕事や前提、過去資産、言葉のルールと出力形式の4要素を記載します"
+      ],
+      "impact": "Claude Codeで業務自動化を進めたい非エンジニアは、配布されているテンプレートを基に初版を試すことができます",
+      "glossary": [
+        {
+          "term": "Claude Code",
+          "explanation": "フォルダ内のファイルを読み書きしてタスクを実行できる、対話型のAI開発支援ツールです"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/rickorphen/articles/ac2dda37e88d38",
+      "title": "AIに毎晩の集計を書かせて入力を1つ壊したら、10本中10本が昨日の数字を残した",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T08:13:19.000Z",
+      "summary": "CodexとClaude Codeが作成した集計処理10本で入力を壊したところ、すべて前日の出力が残りました正常終了しなかったものの、書きかけ防止の一時ファイル差し替え処理により古いファイルが維持されました対策として、失敗時も欠損や警告情報を含めて毎晩ファイルを更新する設計が推奨されています",
+      "headline": "AIが生成した集計処理は入力異常時に前日の数字を残す検証結果が公表",
+      "points": [
+        "CodexとClaude Codeが作成した集計処理10本で入力を壊したところ、すべて前日の出力が残りました",
+        "正常終了しなかったものの、書きかけ防止の一時ファイル差し替え処理により古いファイルが維持されました",
+        "対策として、失敗時も欠損や警告情報を含めて毎晩ファイルを更新する設計が推奨されています"
+      ],
+      "impact": "AIに集計バッチ処理を生成させる開発者は、入力異常時にも出力ファイルで失敗が判別できるか確認する必要があります",
+      "glossary": [
+        {
+          "term": "cron",
+          "explanation": "設定したスケジュールに従って、プログラムやコマンドを自動で定期実行する仕組みです"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://qiita.com/hxbot-mercywang/items/11822d36703e7073921a",
+      "title": "ローカル完結型マルチエージェントの設計パターン：クラッシュ耐性キュー・シークレット隔離・GUI排他制御の実装メモ",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T18:41:06.000Z",
+      "summary": "複数エージェントを自端末で協調動作させる際の4つのエンジニアリング課題と対策をまとめていますSQLiteでの状態永続化、OSキーチェーンによるシークレット分離、入力フックでのGUI制御を提案していますE2E暗号化リレーにより、外部サーバーに機密データを置かずにモバイル等からの遠隔操作を実現します",
+      "headline": "ローカル完結型マルチエージェント基盤の設計パターンと実装課題が公開",
+      "points": [
+        "複数エージェントを自端末で協調動作させる際の4つのエンジニアリング課題と対策をまとめています",
+        "SQLiteでの状態永続化、OSキーチェーンによるシークレット分離、入力フックでのGUI制御を提案しています",
+        "E2E暗号化リレーにより、外部サーバーに機密データを置かずにモバイル等からの遠隔操作を実現します"
+      ],
+      "impact": "ローカル環境でマルチエージェントを構築・運用するエンジニアは、キューや認証情報隔離の設計を確認できます",
+      "glossary": [
+        {
+          "term": "WALモード",
+          "explanation": "SQLiteでログを追記し、読み込みと書き込みを並行して安全かつ高速に行う仕組みです"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-17T16:02:12.000Z",
+      "summary": "タスクと品質基準を伝えると、AIエージェントが計画提案から評価やチューニングまで進める新機能ですSageMaker JumpStart等のモデルを比較し、最適なモデルをマネージドエンドポイントに配備できますSageMaker StudioやPython SDK、コーディングエージェントのスキル経由で利用可能です",
+      "headline": "AWSがモデル最適化を支援するSageMaker AI optimizerを提供開始",
+      "points": [
+        "タスクと品質基準を伝えると、AIエージェントが計画提案から評価やチューニングまで進める新機能です",
+        "SageMaker JumpStart等のモデルを比較し、最適なモデルをマネージドエンドポイントに配備できます",
+        "SageMaker StudioやPython SDK、コーディングエージェントのスキル経由で利用可能です"
+      ],
+      "impact": "機械学習エンジニアやデータサイエンティストは、エージェントの提案を承認しながらモデルの最適化を進められます",
+      "glossary": [
+        {
+          "term": "ファインチューニング",
+          "explanation": "事前学習済みのAIモデルに特定の追加データを学習させ、特定分野や用途に合わせて調整する手法です"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "summary": "レイテンシーやスループット、コストの具体的な数値を目標値として指定できるようになりました。実機での測定値をもとに目標達成を判定し、条件を満たす構成をコスト順に並べて提示します。目標を満たす構成がない場合でも、負荷要件を満たしつつ目標に最も近い選択肢を確認できます。",
+      "headline": "SageMakerの推論レコメンデーションに数値目標機能が追加",
+      "points": [
+        "レイテンシーやスループット、コストの具体的な数値を目標値として指定できるようになりました。",
+        "実機での測定値をもとに目標達成を判定し、条件を満たす構成をコスト順に並べて提示します。",
+        "目標を満たす構成がない場合でも、負荷要件を満たしつつ目標に最も近い選択肢を確認できます。"
+      ],
+      "impact": "SageMakerで推論基盤を構築する開発者が、要件を満たす最安の構成を効率よく選定できます。",
+      "glossary": [
+        {
+          "term": "p90レイテンシー",
+          "explanation": "全体のリクエストのうち遅い10%を除いた、90%のリクエストが処理を完了するまでにかかる時間のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-19-dot-low-latency-dialogue",
+      "title": "Dotとの低レイテンシー対話の調査結果",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T07:22:15.000Z",
+      "summary": "MCP Events経由の連携では、前回起動から60秒間のクールダウン待機が発生することが確認されました。メッセージを連続で送信すると、後から送ったものが先に処理される順序逆転が発生します。返信ツールの応答に次の質問を含める回避策は、Dot側の信頼境界によって拒否されました。",
+      "headline": "ChatGPT Dotと自前サーバーの低遅延対話の課題が判明",
+      "points": [
+        "MCP Events経由の連携では、前回起動から60秒間のクールダウン待機が発生することが確認されました。",
+        "メッセージを連続で送信すると、後から送ったものが先に処理される順序逆転が発生します。",
+        "返信ツールの応答に次の質問を含める回避策は、Dot側の信頼境界によって拒否されました。"
+      ],
+      "impact": "ChatGPT Dotと自前環境の直接連携を検討する開発者は、呼び出し間隔や順序の制約に注意が必要です。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルが外部ツールやデータソースと安全に通信するために策定された標準接続規約のこと。"
+        },
+        {
+          "term": "クールダウン",
+          "explanation": "システムへの負荷集中を防ぐため、処理完了後に次の実行を受け付けるまで設ける待機時間のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://note.com/fresh_kiwi2408/n/nb4332c4e27f4",
+      "title": "「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド｜てけてけ",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-19T18:32:53.000Z",
+      "summary": "Windows版Codexアプリと日本語で相談するだけで、ネームから作画やセリフ入れまで一括生成できます。4種の絵柄や3Dカメラによる構図指定を取り入れ、典型的なAI絵の質感を抑えた画面を作成可能です。設定はテキストとスクリプトで構成されており、チャットを通じた指示で設定変更や拡張ができます。",
+      "headline": "対話のみで本格的な漫画を自動生成できる制作キットが公開",
+      "points": [
+        "Windows版Codexアプリと日本語で相談するだけで、ネームから作画やセリフ入れまで一括生成できます。",
+        "4種の絵柄や3Dカメラによる構図指定を取り入れ、典型的なAI絵の質感を抑えた画面を作成可能です。",
+        "設定はテキストとスクリプトで構成されており、チャットを通じた指示で設定変更や拡張ができます。"
+      ],
+      "impact": "AIを活用した漫画制作を行いたいクリエイターは、公開されたガイドに沿って制作環境を構築できます。",
+      "glossary": [
+        {
+          "term": "Codex",
+          "explanation": "自然言語の指示を解釈し、プログラムの作成や実行、ファイル操作などを自動で行えるAI環境のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://qiita.com/folkbench/items/17d2c3d321ba41a59fa3",
+      "title": "万能な推論エフォートは存在しない：6大公開ベンチマーク横断の Reasoning Effort 経済学",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T19:24:41.000Z",
+      "summary": "推論エフォートを高く固定すると、定型タスクで最大5.9倍の過剰なコストが生じることが検証されました。一部の高度なタスクではエフォートを最大化することで逆に通過率が下がる負のスケーリングが観測されました。タスクの特性に応じて事前にエフォートを切り替える運用により、精度を保ちつつ大幅なコスト削減が可能です。",
+      "headline": "AI推論エフォートの固定運用による過剰コストと性能低下が判明",
+      "points": [
+        "推論エフォートを高く固定すると、定型タスクで最大5.9倍の過剰なコストが生じることが検証されました。",
+        "一部の高度なタスクではエフォートを最大化することで逆に通過率が下がる負のスケーリングが観測されました。",
+        "タスクの特性に応じて事前にエフォートを切り替える運用により、精度を保ちつつ大幅なコスト削減が可能です。"
+      ],
+      "impact": "LLMをシステムに組み込むエンジニアは、エフォートを一律固定せずワークロード別の最適化が必要です。",
+      "glossary": [
+        {
+          "term": "推論エフォート",
+          "explanation": "LLMが回答を生成する際に行う思考の深さや計算ステップの量を指定する設定値のこと。"
+        },
+        {
+          "term": "ベンチマーク",
+          "explanation": "AIモデルやソフトウェアの性能を比較・評価するために用意された標準的なテスト課題群のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-20T00:26:55.000Z",
+      "summary": "家庭用PCでMoEモデルを動かすSync-Strataの速度を測定しました。Melc-Lはllama.cpp比で約4倍の約100トークン/秒を記録しました。125BモデルのSync-XSも約40トークン/秒で動作しました。",
+      "headline": "Sync-Strataで大規模MoEモデルの高速動作を確認",
+      "points": [
+        "家庭用PCでMoEモデルを動かすSync-Strataの速度を測定しました。",
+        "Melc-Lはllama.cpp比で約4倍の約100トークン/秒を記録しました。",
+        "125BモデルのSync-XSも約40トークン/秒で動作しました。"
+      ],
+      "impact": "WSL2でGPUが認識されない場合、nvidia-smiのパスを環境変数PATHに追加する必要があります。",
+      "glossary": [
+        {
+          "term": "MoE",
+          "explanation": "複数の専門家ネットワークを切り替えて効率的に処理する仕組みです。"
+        },
+        {
+          "term": "量子化",
+          "explanation": "モデルの数値を少ないビット数に変換し、軽量・高速化する手法です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://zenn.dev/bigbridge/articles/7fd2b15a9d670f",
+      "title": "Vuetifyでスワイプ動作を無効化する",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-20T10:21:35.000Z",
+      "summary": "v-touchディレクティブを空関数で上書きしてスワイプ操作を無効化します。v-navigation-drawerのモバイルでの意図しない開閉を防げます。v-carouselのコンポーネントでも同様にスワイプを無効化できます。",
+      "headline": "Vuetifyでスワイプによる開閉や切り替えを無効化する手法",
+      "points": [
+        "v-touchディレクティブを空関数で上書きしてスワイプ操作を無効化します。",
+        "v-navigation-drawerのモバイルでの意図しない開閉を防げます。",
+        "v-carouselのコンポーネントでも同様にスワイプを無効化できます。"
+      ],
+      "impact": "Vuetifyでスワイプ動作を無効化したい開発者は、対象タグにv-touchを設定します。",
+      "glossary": [
+        {
+          "term": "Vuetify",
+          "explanation": "Vue.js向けに作られたUIコンポーネントライブラリです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "backend",
+      "publishedAt": "2026-12-20T11:07:53.000Z",
+      "summary": "所有者なら誰でも利用できるBearerトークンの流出リスクを指摘しました。DPoPはトークンと秘密鍵を紐付け、漏洩時の不正利用を防ぐ仕組みです。近年はOktaやAuth0、Keycloakなど対応サービスが増加しています。",
+      "headline": "OAuth認可でのトークン盗難を防ぐDPoPの活用を提唱",
+      "points": [
+        "所有者なら誰でも利用できるBearerトークンの流出リスクを指摘しました。",
+        "DPoPはトークンと秘密鍵を紐付け、漏洩時の不正利用を防ぐ仕組みです。",
+        "近年はOktaやAuth0、Keycloakなど対応サービスが増加しています。"
+      ],
+      "impact": "APIを呼び出すクライアント開発者は、Bearer認証からDPoPへの移行を検討できます。",
+      "glossary": [
+        {
+          "term": "Bearerトークン",
+          "explanation": "暗号鍵による証明なしに、持っているだけで権限を行使できるトークンです。"
+        },
+        {
+          "term": "DPoP",
+          "explanation": "秘密鍵の署名を用いてトークンの所有証明を行う拡張仕様です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+      "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+      "source": "AWS 日本語ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-20T05:07:23.000Z",
+      "summary": "Amazon EMRとMWAAのデバッグを自動化するカスタムスキルが紹介されました。運用ナレッジをSKILL.mdに記述し、Agent Spaceにデプロイします。CloudWatchアラーム等を契機に根本原因や修復手順を提示します。",
+      "headline": "AWS Ops Agentのスキル作成で障害調査を自動化",
+      "points": [
+        "Amazon EMRとMWAAのデバッグを自動化するカスタムスキルが紹介されました。",
+        "運用ナレッジをSKILL.mdに記述し、Agent Spaceにデプロイします。",
+        "CloudWatchアラーム等を契機に根本原因や修復手順を提示します。"
+      ],
+      "impact": "EMRやMWAAを運用する技術者は、運用パターンをスキル化して調査を自動化できます。",
+      "glossary": [
+        {
+          "term": "Amazon MWAA",
+          "explanation": "Apache AirflowをAWS上で簡単に運用できるマネージドサービスです。"
+        },
+        {
+          "term": "DAG",
+          "explanation": "処理の依存関係や順序を有向非巡回グラフとして表現したワークフローです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine/",
+      "title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
+      "source": "AWS 日本語ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-20T06:18:11.000Z",
+      "summary": "ログをParquetとLuceneの2つのストアに保持し、全文検索と集計を両立します。カラムナ処理はRustとApache DataFusion、全文検索はJavaとLuceneが担います。Apache Arrowを介してメモリ上のデータをコピーなしで共有します。",
+      "headline": "Amazon OpenSearch Serviceにログ分析向けの最適化エンジンが追加",
+      "points": [
+        "ログをParquetとLuceneの2つのストアに保持し、全文検索と集計を両立します。",
+        "カラムナ処理はRustとApache DataFusion、全文検索はJavaとLuceneが担います。",
+        "Apache Arrowを介してメモリ上のデータをコピーなしで共有します。"
+      ],
+      "impact": "従来のBulk APIやコンソールなどを維持したまま、大規模ログの集計を効率化したい利用者が活用できます。",
+      "glossary": [
+        {
+          "term": "Parquet",
+          "explanation": "列単位でデータを保持し、高い圧縮率と効率的な分析クエリを実現するファイル形式です。"
+        },
+        {
+          "term": "Apache Arrow",
+          "explanation": "異なるシステム間でデータを高速にやり取りするための、共通インメモリ列指向データ形式です。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "title": "The next version of Bluetooth will stream video",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-19T02:13:35Z",
+      "summary": "新機能HDTにより、Bluetooth LEの最大ビットレートが2Mbpsから7.5Mbpsに向上します。IoT企業のArgenoxが、独自ハードウェア上で720p動画のストリーミングを実演しました。主力機能のロスレス音声や動的な帯域調整に加え、ペアリング不要の暗号化も導入されます。",
+      "headline": "Bluetooth 7.0のHDTを用いた720p動画配信のデモが披露される",
+      "points": [
+        "新機能HDTにより、Bluetooth LEの最大ビットレートが2Mbpsから7.5Mbpsに向上します。",
+        "IoT企業のArgenoxが、独自ハードウェア上で720p動画のストリーミングを実演しました。",
+        "主力機能のロスレス音声や動的な帯域調整に加え、ペアリング不要の暗号化も導入されます。"
+      ],
+      "impact": "動画配信を利用するには、双方の機器でBluetooth 7.0とHDT機能に対応したハードウェアが必要です。",
+      "glossary": [
+        {
+          "term": "ビットレート",
+          "explanation": "1秒間に送受信できるデータ量を表す数値で、通信速度の目安となります。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://github.com/deepseek-ai/3fs",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-20T18:22:56Z",
+      "summary": "多数のSSDとRDMAを活用し、AIの学習や推論の処理性能を高める共有ストレージ層を提供します。240ノードの本番環境で、平均0.96TiB/s、ピーク4.67TiB/sの読み込み帯域を記録しました。300ノードのKVCache構成では約100PiBを保持し、推論のキャッシュヒット率を高めます。",
+      "headline": "DeepSeekがAI向け分散ファイルシステム「3FS」の仕様を公開",
+      "points": [
+        "多数のSSDとRDMAを活用し、AIの学習や推論の処理性能を高める共有ストレージ層を提供します。",
+        "240ノードの本番環境で、平均0.96TiB/s、ピーク4.67TiB/sの読み込み帯域を記録しました。",
+        "300ノードのKVCache構成では約100PiBを保持し、推論のキャッシュヒット率を高めます。"
+      ],
+      "impact": "利用にはx86_64のSSE4.2とAVX2、またはARM64のARMv8-AとLSEに対応した環境が必要です。",
+      "glossary": [
+        {
+          "term": "RDMA",
+          "explanation": "CPUを介さずにネットワーク経由で別マシンのメモリへ直接アクセスする技術です。"
+        },
+        {
+          "term": "KVCache",
+          "explanation": "LLMの推論時に過去の計算結果を保持し、再計算を省いて高速化する仕組みです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-19-echo-show-5-muse",
+      "title": "Amazon Echoの中にMuseを住ませる方法",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-19T03:30:13.000Z",
+      "summary": "LineageOSと独自実装アプリを用い、Alexaの代わりにパーソナルAIのMuseを常駐させます。端末内のローカル推論によるウェイクワード検知や低遅延のリアルタイム対話に対応します。対象機種は第2世代（C76N8S）で、パッチ適用済みビルドやBLEによる初回設定が必要です。",
+      "headline": "Echo Show 5をAI「Muse」専用ディスプレイ化する手法が公開",
+      "points": [
+        "LineageOSと独自実装アプリを用い、Alexaの代わりにパーソナルAIのMuseを常駐させます。",
+        "端末内のローカル推論によるウェイクワード検知や低遅延のリアルタイム対話に対応します。",
+        "対象機種は第2世代（C76N8S）で、パッチ適用済みビルドやBLEによる初回設定が必要です。"
+      ],
+      "impact": "導入を試す開発者は、未更新のEcho Show 5第2世代やBluetoothパッチ適用ビルドを用意する必要があります。",
+      "glossary": [
+        {
+          "term": "ウェイクワード",
+          "explanation": "音声操作デバイスが待機状態から処理を開始するために認識する特定の呼びかけ言葉です。"
+        },
+        {
+          "term": "LineageOS",
+          "explanation": "Androidをベースに開発されている、オープンソースのカスタムROMです。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 98,
+    "shortlisted": 71,
+    "bodyFailures": 2,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 40060,
+    "outputTokens": 13436
+  },
+  "offline": false
+}
