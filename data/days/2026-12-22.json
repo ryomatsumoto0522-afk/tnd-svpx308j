@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T23:36:59.110Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "source": "Anthropic News",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Opus 5.6とSonnet 5.6の2モデルを前世代と同じ価格で提供開始しました。視覚や空間認識が向上し、Sonnet 5.6はclaude.ai無料プランの標準になります。生物学やサイバーセキュリティなどの高リスク領域には厳格なセーフガードが導入されます。",
+      "headline": "AnthropicがAIモデルClaude Opus 5.6とSonnet 5.6を公開",
+      "points": [
+        "Opus 5.6とSonnet 5.6の2モデルを前世代と同じ価格で提供開始しました。",
+        "視覚や空間認識が向上し、Sonnet 5.6はclaude.ai無料プランの標準になります。",
+        "生物学やサイバーセキュリティなどの高リスク領域には厳格なセーフガードが導入されます。"
+      ],
+      "impact": "対象の有料プラン利用者は、12月21日から1月3日まで利用上限が最大2倍に引き上げられます。",
+      "glossary": [
+        {
+          "term": "セーフガード",
+          "explanation": "AIモデルが悪用されたり危険な回答を出力したりするのを防ぐ安全機能のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T22:16:42.000Z",
+      "summary": "AnthropicがClaude Opus 5.6とClaude Sonnet 5.6を価格据え置きで公開しました。FrontierCode 2.0でOpus 5.6が57.6％、Sonnet 5.6が52.1％を記録しました。APIでは思考機能のオフ指定がエラーになるなど移行時の仕様変更があります。",
+      "headline": "AnthropicがClaude新モデルOpus 5.6とSonnet 5.6を公開",
+      "points": [
+        "AnthropicがClaude Opus 5.6とClaude Sonnet 5.6を価格据え置きで公開しました。",
+        "FrontierCode 2.0でOpus 5.6が57.6％、Sonnet 5.6が52.1％を記録しました。",
+        "APIでは思考機能のオフ指定がエラーになるなど移行時の仕様変更があります。"
+      ],
+      "impact": "Enterpriseプランの管理者は、利用開始に向けて手動でモデルを有効にする必要があります。",
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "AIが自然言語を処理する際にテキストを分割する最小の単位。"
+        },
+        {
+          "term": "アライメント",
+          "explanation": "AIの出力や挙動を人間の意図、倫理規範、安全性に合致させる調整のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI News",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "OpenAIが脆弱性の発見やパッチ作成に特化したGPT-6.2 Cyberを発表しました。ExploitBench Plusで82.7％を達成し、バイナリの解析やパッチ適用に対応します。Daybreak Red顧客に提供され、GPT-6.3 Astraの拒否制限も緩和されます。",
+      "headline": "OpenAIがセキュリティ特化型モデルGPT-6.2 Cyberを発表",
+      "points": [
+        "OpenAIが脆弱性の発見やパッチ作成に特化したGPT-6.2 Cyberを発表しました。",
+        "ExploitBench Plusで82.7％を達成し、バイナリの解析やパッチ適用に対応します。",
+        "Daybreak Red顧客に提供され、GPT-6.3 Astraの拒否制限も緩和されます。"
+      ],
+      "impact": "Daybreakの利用者は、新モデルへのアクセスを申請してセキュリティ業務に利用できます。",
+      "glossary": [
+        {
+          "term": "ゼロデイ脆弱性",
+          "explanation": "修正プログラムや回避策が提供される前に存在する、未修正のセキュリティ欠陥。"
+        },
+        {
+          "term": "ファームウェア",
+          "explanation": "ハードウェアを制御するために電子機器内部の回路へあらかじめ組み込まれた基本ソフトウェア。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "title": "v2.1.354",
+      "source": "Claude Code",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "summary": "Claude Code v2.1.354が公開され、Opus 5.6とSonnet 5.6に対応しました。保存された5.5系の選択は原則5.6系へ引き継がれ、努力レベルはmediumから始まります。コネクターとのファイル送受信機能や、サンドボックスの権限確認設定が追加されました。",
+      "headline": "Claude Code v2.1.354が公開され最新の5.6系に対応",
+      "points": [
+        "Claude Code v2.1.354が公開され、Opus 5.6とSonnet 5.6に対応しました。",
+        "保存された5.5系の選択は原則5.6系へ引き継がれ、努力レベルはmediumから始まります。",
+        "コネクターとのファイル送受信機能や、サンドボックスの権限確認設定が追加されました。"
+      ],
+      "impact": "Enterpriseプランの管理者は、新モデルを使用可能にするための有効化設定を行う必要があります。",
+      "glossary": [
+        {
+          "term": "サンドボックス",
+          "explanation": "外部のシステムに悪影響を与えないよう、安全に隔離された実行環境のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T19:58:28.000Z",
+      "summary": "Amazon BedrockなどでOpus 5.6とSonnet 5.6の提供が始まりました。Opus 5.6は空間認識が向上し、長時間のコード監査や3D開発に対応します。Sonnet 5.6は日常の業務や画像からのコード生成などの作業が強化されました。",
+      "headline": "AWSがClaude Opus 5.6とSonnet 5.6の提供を開始",
+      "points": [
+        "Amazon BedrockなどでOpus 5.6とSonnet 5.6の提供が始まりました。",
+        "Opus 5.6は空間認識が向上し、長時間のコード監査や3D開発に対応します。",
+        "Sonnet 5.6は日常の業務や画像からのコード生成などの作業が強化されました。"
+      ],
+      "impact": "Amazon Bedrockを使う開発者は、AWSの管理ツールを適用しながら新モデルを利用できます。",
+      "glossary": [
+        {
+          "term": "Amazon Bedrock",
+          "explanation": "複数の基盤モデルをAPI経由で安全に利用できるAWSのマネージドサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "source": "AWS What's New",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T20:25:00.000Z",
+      "summary": "AWS GovCloudのBedrockでSonnet 5.6とOpus 5.6が利用可能になりました。Sonnet 5.6は一般提供され、Opus 5.6は対象の顧客向けに提供されます。データをGovCloud内に保持しつつGuardrailsなどの管理機能を使えます。",
+      "headline": "AWS GovCloud上のBedrockでClaude 5.6系が提供開始",
+      "points": [
+        "AWS GovCloudのBedrockでSonnet 5.6とOpus 5.6が利用可能になりました。",
+        "Sonnet 5.6は一般提供され、Opus 5.6は対象の顧客向けに提供されます。",
+        "データをGovCloud内に保持しつつGuardrailsなどの管理機能を使えます。"
+      ],
+      "impact": "AWS GovCloudを利用する組織は、コンソールから両モデルを業務に導入できます。",
+      "glossary": [
+        {
+          "term": "AWS GovCloud",
+          "explanation": "米国の政府機関や厳格な規制要件を満たすために設計された隔離されたAWS環境。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "source": "Anthropic News",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "AnthropicがClaudeの訓練方針を示す憲法の改定版v2を公開しました。文書が大幅に簡略化されたほか、CC0ライセンスで誰でも自由に利用可能です。新たに複数のAIエージェント間で自律的に協調する際の行動基準が追加されました。",
+      "headline": "AnthropicがAIの行動規範「Claudeの憲法」改定版を公開",
+      "points": [
+        "AnthropicがClaudeの訓練方針を示す憲法の改定版v2を公開しました。",
+        "文書が大幅に簡略化されたほか、CC0ライセンスで誰でも自由に利用可能です。",
+        "新たに複数のAIエージェント間で自律的に協調する際の行動基準が追加されました。"
+      ],
+      "impact": "Claudeの日常的な動作に大きな変更はなく、利用者はCC0のもと憲法を自由に活用できます。",
+      "glossary": [
+        {
+          "term": "CC0",
+          "explanation": "作品の著作権を放棄し、誰でも自由に利用できるようにするパブリックドメインのライセンス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/ai_lab_0358/articles/ddb595421a4707",
+      "title": "MCP入門｜Claude Codeに外部ツールを接続する方法を公式ドキュメントで整理",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T11:44:13.000Z",
+      "summary": "Claude Codeに外部ツールをつなぐオープン標準MCPの基本が解説されました。接続方式は推奨のHTTPとstdioがあり、コマンドで簡単に追加できます。設定は3つのスコープから選び、チーム共有時は.mcp.jsonを用います。",
+      "headline": "Claude CodeにMCPで外部ツールを接続する公式手順の解説",
+      "points": [
+        "Claude Codeに外部ツールをつなぐオープン標準MCPの基本が解説されました。",
+        "接続方式は推奨のHTTPとstdioがあり、コマンドで簡単に追加できます。",
+        "設定は3つのスコープから選び、チーム共有時は.mcp.jsonを用います。"
+      ],
+      "impact": "Claude Codeの利用者は、接続先サーバーの信頼性を確認した上で連携設定を行います。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIを外部のデータやツールと接続するためのオープンソースの標準プロトコル。"
+        },
+        {
+          "term": "stdio",
+          "explanation": "プログラム間で標準入出力を通じてデータを直接受け渡すローカルな通信方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/masaki_murano/articles/c18a4e366abe80",
+      "title": "RubyMineからClaude Codeが快適に使えるようになっていた — ACPという仕組みのおかげ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T11:10:16.000Z",
+      "summary": "RubyMine 2026.3にJetBrains Airが同梱され、PC内のClaude Codeを自動検出して動かせる。エディタとエージェントをつなぐACPにより、専用連携なしで既存の設定や契約のまま動作する。Zedが策定したACPはJetBrainsと共同運営中で、VS Codeは独自方針のため公式未対応。",
+      "headline": "RubyMineがACPに対応しClaude Codeを直接利用可能に",
+      "points": [
+        "RubyMine 2026.3にJetBrains Airが同梱され、PC内のClaude Codeを自動検出して動かせる。",
+        "エディタとエージェントをつなぐACPにより、専用連携なしで既存の設定や契約のまま動作する。",
+        "Zedが策定したACPはJetBrainsと共同運営中で、VS Codeは独自方針のため公式未対応。"
+      ],
+      "impact": "RubyMineユーザーは特別な設定をせず、既存のClaude Code環境や契約のままIDE上でAI機能を利用できます。",
+      "glossary": [
+        {
+          "term": "ACP",
+          "explanation": "エディタとAIコーディングエージェント間の通信を標準化するオープンなプロトコル。"
+        },
+        {
+          "term": "LSP",
+          "explanation": "開発ツールと言語処理系を分離し、コード補完などの機能を共通化するプロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/mmmot/articles/claude-duet-dev-review-guide",
+      "title": "Claude Duet を開発で使い倒す ─ オーケストレーター運用とコードレビュー完全ガイド",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T10:46:38.000Z",
+      "summary": "依頼前に作業を始めるClaude Duetのウェイトリストが解除され、150か国以上で提供が開始された。デフォルトでClaude Opus 5.5を使い、事前の作業確認の削減やClaude Codeとの統合強化が行われた。2027年1月8日PTまで毎週500ドルのプロモーションクレジットがProやTeamなどの加入者に付与される。",
+      "headline": "自律型AIエージェントClaude Duetが正式公開",
+      "points": [
+        "依頼前に作業を始めるClaude Duetのウェイトリストが解除され、150か国以上で提供が開始された。",
+        "デフォルトでClaude Opus 5.5を使い、事前の作業確認の削減やClaude Codeとの統合強化が行われた。",
+        "2027年1月8日PTまで毎週500ドルのプロモーションクレジットがProやTeamなどの加入者に付与される。"
+      ],
+      "impact": "対象プランの利用者は付与されたプロモーションクレジットを活用し、GitHub連携やコードレビューの自動化を試せます。",
+      "glossary": [
+        {
+          "term": "GA",
+          "explanation": "一般提供（General Availability）の略で、製品や機能が正式リリースされた状態のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/hifn/articles/ai-bot-model-fallback",
+      "title": "自作AI秘書Botを止めない！Claude枠切れを自動検知してGeminiへフォールバックする仕組み【agy × Python】",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T11:00:05.000Z",
+      "summary": "Claudeの利用制限に達した際、エラーを検知して即座にGemini 3.8 Flashへ自動で処理を切り替える。エラー文字列から復帰時刻を算出し、枠が回復するまで自動スキップすることで無駄なAPI呼び出しを防ぐ。開始90秒以内の失敗や明らかな枠切れ時のみフォールバックさせ、コードの破損を防ぐガードを設けている。",
+      "headline": "自作AI秘書BotでClaude枠切れ時にGeminiへ切り替える基盤を構築",
+      "points": [
+        "Claudeの利用制限に達した際、エラーを検知して即座にGemini 3.8 Flashへ自動で処理を切り替える。",
+        "エラー文字列から復帰時刻を算出し、枠が回復するまで自動スキップすることで無駄なAPI呼び出しを防ぐ。",
+        "開始90秒以内の失敗や明らかな枠切れ時のみフォールバックさせ、コードの破損を防ぐガードを設けている。"
+      ],
+      "glossary": [
+        {
+          "term": "フォールバック",
+          "explanation": "システムで障害や制限が発生した際に、代替の機能や手段に切り替えて処理を維持すること。"
+        },
+        {
+          "term": "レート制限",
+          "explanation": "サービスの過負荷を防ぐため、一定時間内に実行できるAPI呼び出しの回数を制限する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://gigazine.net/news/20261221-omp/",
+      "title": "無料でオープンソースのAIコーディングエージェント「omp」、IDE相当のコード解析・デバッグ機能を内蔵しWSL不要のWindowsネイティブで動作",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-21T14:01:58.000Z",
+      "summary": "Stencil Labsが約8万行のRust製コアで構築されたオープンソースのAIエージェントompを公開した。独自のBash 5.3エンジンやLSP・DAP連携を内蔵し、WSLなしでIDE相当の解析やデバッグが行える。60以上のAIプロバイダーに対応し、行ハッシュを用いた編集方式で出力トークンの削減などを実現している。",
+      "headline": "WSL不要のWindows対応AI開発エージェントompが登場",
+      "points": [
+        "Stencil Labsが約8万行のRust製コアで構築されたオープンソースのAIエージェントompを公開した。",
+        "独自のBash 5.3エンジンやLSP・DAP連携を内蔵し、WSLなしでIDE相当の解析やデバッグが行える。",
+        "60以上のAIプロバイダーに対応し、行ハッシュを用いた編集方式で出力トークンの削減などを実現している。"
+      ],
+      "impact": "Windowsで環境構築の手間なくAIエージェントを試したい開発者は、PowerShellから導入して活用できます。",
+      "glossary": [
+        {
+          "term": "WSL",
+          "explanation": "Windows上でLinux環境を直接動作させることができる機能。"
+        },
+        {
+          "term": "DAP",
+          "explanation": "開発ツールとデバッガー間の通信を標準化し、共通の手順でデバッグ操作を行うための規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://inside.java/2026/12/21/beyond-java-vector-api/",
+      "title": "Beyond Java’s Vector API: A Quest for a Lower Level API",
+      "source": "Inside Java",
+      "genre": "backend",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "JavaOne 2026の講演でVector APIのこれまでの歩みと課題が振り返られましたFFM APIやjextractと連携しハードウェアに近づく新たな手法が示されましたProject PanamaやBabylonによる自動ベクトル化などの取り組みも紹介されました",
+      "headline": "JavaのVector APIの限界と低レベル連携の展望が公開されました",
+      "points": [
+        "JavaOne 2026の講演でVector APIのこれまでの歩みと課題が振り返られました",
+        "FFM APIやjextractと連携しハードウェアに近づく新たな手法が示されました",
+        "Project PanamaやBabylonによる自動ベクトル化などの取り組みも紹介されました"
+      ],
+      "glossary": [
+        {
+          "term": "Vector API",
+          "explanation": "CPUのSIMD命令を活用して高速な並列計算を行うためのJava API"
+        },
+        {
+          "term": "FFM API",
+          "explanation": "Javaプログラムから外部のネイティブコードやメモリを安全に呼び出すAPI"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://zenn.dev/annrie/articles/18f2e2d49d3253",
+      "title": "Nuxt 4.6.4 から本番のエラーページに説明が出ない：createError の投げ直し方と、swr がキャッシュしなくなった応答",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-21T08:07:47.000Z",
+      "summary": "Nuxt 4.6.4ではcreateError以外のエラー詳細がServer Errorに置き換わりますfetchの失敗でもAPIのURLや詳細が隠されるため意図した値の投げ直しが必要ですセキュリティ勧告対応としてnitropack 2.13.6の取り込みなども行われました",
+      "headline": "Nuxt 4.6.4で本番のエラー表示とキャッシュ仕様が変更されました",
+      "points": [
+        "Nuxt 4.6.4ではcreateError以外のエラー詳細がServer Errorに置き換わります",
+        "fetchの失敗でもAPIのURLや詳細が隠されるため意図した値の投げ直しが必要です",
+        "セキュリティ勧告対応としてnitropack 2.13.6の取り込みなども行われました"
+      ],
+      "impact": "Nuxtを利用する開発者は、本番でエラー文を画面表示したい場合にcreateErrorで値を明示的に渡す必要があります。",
+      "glossary": [
+        {
+          "term": "createError",
+          "explanation": "NuxtでHTTP状態コードや独自メッセージを含むエラーを生成する関数"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/annrie/articles/b3af965f3fc770",
+      "title": "Nuxt 5 に備える：Nuxt 4.7 のまま Nitro v3 を試して、直す所を洗い出す",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-21T06:56:40.000Z",
+      "summary": "Nuxt 4.7にNitro v3を導入して必要なパッケージや設定変更を洗い出せますnuxt.config.tsでnitroLegacyをfalseにすると修正が必要なAPIの警告が出ます修正したサーバーコードは現行のNitro v2でもそのまま動作可能です",
+      "headline": "Nuxt 4.7で次期Nitro v3を先行検証する手順が紹介されました",
+      "points": [
+        "Nuxt 4.7にNitro v3を導入して必要なパッケージや設定変更を洗い出せます",
+        "nuxt.config.tsでnitroLegacyをfalseにすると修正が必要なAPIの警告が出ます",
+        "修正したサーバーコードは現行のNitro v2でもそのまま動作可能です"
+      ],
+      "impact": "Nuxt 5への移行を検討する開発者は、Nuxt 4.7環境でNitro v3を試して互換性のないコードを事前に修正できます。",
+      "glossary": [
+        {
+          "term": "Nitro",
+          "explanation": "Nuxtのサーバーサイド処理やビルド出力を担当するサーバーエンジン"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "source": "AWS 機械学習ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-21T21:20:55.000Z",
+      "summary": "保存されたセッションからデータセットを生成し専門家の評価と比較できます専門家の基準と乖離がある場合にのみLLM評価器のプロンプトを調整します属性や評価スコアによるセッション抽出が可能で本番トレースの手動収集が不要です",
+      "headline": "AWSがBedrock AgentCoreでのLLM評価器の調整手法を公開",
+      "points": [
+        "保存されたセッションからデータセットを生成し専門家の評価と比較できます",
+        "専門家の基準と乖離がある場合にのみLLM評価器のプロンプトを調整します",
+        "属性や評価スコアによるセッション抽出が可能で本番トレースの手動収集が不要です"
+      ],
+      "impact": "Bedrockでエージェントを運用するチームは、実データから生成したデータセットを用いてLLM評価器を専門家の判断に合わせられます。",
+      "glossary": [
+        {
+          "term": "LLM-as-a-judge",
+          "explanation": "大規模言語モデルを評価器として使い、システムの応答や動作を自動採点する手法"
+        },
+        {
+          "term": "SME",
+          "explanation": "特定分野や業務において専門的な知識や判断力を持つ専門家のこと"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-21T19:48:44.000Z",
+      "summary": "レガシーETLワークフローをAIが解析して移行を自動化する。移行コストを最大80%削減し移行期間を約50%短縮できる。基盤モデルにAmazon BedrockのClaudeを採用した。",
+      "headline": "SnapLogicがAWSを活用したETL移行ツールSLIMを発表",
+      "points": [
+        "レガシーETLワークフローをAIが解析して移行を自動化する。",
+        "移行コストを最大80%削減し移行期間を約50%短縮できる。",
+        "基盤モデルにAmazon BedrockのClaudeを採用した。"
+      ],
+      "impact": "レガシーな統合基盤を利用する企業は、低コストで迅速な移行手段として検討できます。",
+      "glossary": [
+        {
+          "term": "ETL",
+          "explanation": "データの抽出（Extract）、変換（Transform）、書き出し（Load）を行う処理のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "source": "AWS 機械学習ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-21T18:57:41.000Z",
+      "summary": "AWSの技術支援を受け長文対応の小型セキュリティモデルを開発した。最大256Kトークンの入力に対応し推論コストや遅延を抑制する。TrendAI Vision Oneプラットフォームの脅威検知に適用される。",
+      "headline": "TrendAIが長文解析に特化した小型セキュリティLLMを開発",
+      "points": [
+        "AWSの技術支援を受け長文対応の小型セキュリティモデルを開発した。",
+        "最大256Kトークンの入力に対応し推論コストや遅延を抑制する。",
+        "TrendAI Vision Oneプラットフォームの脅威検知に適用される。"
+      ],
+      "glossary": [
+        {
+          "term": "テレメトリ",
+          "explanation": "機器やシステムから遠隔で自動的に収集される稼働状況や監視データのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-21T12:54:46Z",
+      "summary": "ケンブリッジ大学が追加のロボット義指に対する脳の適応性を実証した。触覚センサー非搭載でも皮膚の接触刺激から物体の質感を識別できた。1週間の訓練で脳のマップに本物の指のように取り込まれることが判明した。",
+      "headline": "ロボット義指に人間の脳が即座に適応することが研究で判明",
+      "points": [
+        "ケンブリッジ大学が追加のロボット義指に対する脳の適応性を実証した。",
+        "触覚センサー非搭載でも皮膚の接触刺激から物体の質感を識別できた。",
+        "1週間の訓練で脳のマップに本物の指のように取り込まれることが判明した。"
+      ],
+      "glossary": [
+        {
+          "term": "体性感覚野",
+          "explanation": "触覚や温度感覚、痛覚や身体の位置情報などを処理する大脳皮質の領域のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "複数人でAIエージェントを共同構築・実行できる基盤を公開した。シードラウンドでUSVやAccelなどから2500万ドルを調達した。必要なツールを即座に生成して共同編集後に終了する運用が可能になる。",
+      "headline": "Earendilがエージェント向けOSのPi Roamを公開",
+      "points": [
+        "複数人でAIエージェントを共同構築・実行できる基盤を公開した。",
+        "シードラウンドでUSVやAccelなどから2500万ドルを調達した。",
+        "必要なツールを即座に生成して共同編集後に終了する運用が可能になる。"
+      ],
+      "glossary": [
+        {
+          "term": "ハーネス",
+          "explanation": "AIモデルに指示の背景情報や外部ツールを提供し、連携動作させるソフトウェア。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 159,
+    "shortlisted": 80,
+    "bodyFailures": 2,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 33897,
+    "outputTokens": 15506
+  },
+  "offline": false
+}
