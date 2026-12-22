@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-23</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月23日(水)</p>
+<p class="meta">更新 2026-12-23 07:01 · 取得ソース 22/23 · 選定 17件（候補 80件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">12</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">1</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">4</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004273/" target="_blank" rel="noopener noreferrer">MetaがAI同士を連携させて日程調整などを代行する新機能を発表</a></h3>
+<p class="orig">原題: Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004273/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>MetaはパーソナルAI「Muse」同士が連携し、日程調整や共同作業を代行する「Muse Network」を発表しました。</li><li>日本を含む全地域で提供され、FacebookやInstagramでつながりのある相手を招待して利用できます。</li><li>相手ごとに情報共有ルールを設定でき、通信の暗号化やプロンプトインジェクションへの対策も導入されています。</li></ul><p class="impact"><b>影響</b>利用者は相手を招待して接続することで、日程調整などのやり取りをAI同士に任せられるようになります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>人間の代わりに自律的に状況を判断し、指示された作業やタスクを実行するAI。</dd><dt>プロンプトインジェクション</dt><dd>悪意ある指示を入力し、AIに開発者の意図しない処理や出力をさせる攻撃手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004267/" target="_blank" rel="noopener noreferrer">OpenAIが最先端AIを先行提供する「Voyager」を開始した</a></h3>
+<p class="orig">原題: OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004267/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>企業や研究機関に一般公開前のモデルを提供し、第1弾として社内モデル「GPT-Ada」を先行提供します。</li><li>マツダやAMDなどが参加し、マツダではCX-5の空気抵抗を9.3％低減する設計案を導出しました。</li><li>利用には審査があり、地域要件の充足や通常より厳しいプレビュー規約への同意が必要です。</li></ul><p class="impact"><b>影響</b>参加を希望する企業や研究機関は、公式サイトから申し込み、厳しいプレビュー規約への同意や審査に対応する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Codex</dt><dd>OpenAIが開発した、自然言語からプログラムコードを生成・補完するAIモデル。</dd><dt>GitHub Copilot</dt><dd>AIを活用してプログラミングコードの入力を自動補完・支援する開発者向けツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004279/" target="_blank" rel="noopener noreferrer">Epic Gamesがゲーム素材のAI学習禁止を規定しCEOが背景を説明</a></h3>
+<p class="orig">原題: Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004279/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>Fortniteなどのゲーム素材を生成AIの学習に利用することを禁止する条項が、Epic Gamesの利用規約で示された。</li><li>2027年1月21日に発効予定で、外部クリエイターや他社IPなどの権利者を保護するための措置だとCEOは説明している。</li><li>コンテンツの抽出や学習用プロンプト入力が禁じられる一方、画像の高解像度化やタグ生成などは禁止の対象外となる。</li></ul><p class="impact"><b>影響</b>対象ゲームのユーザーや制作者は、ゲーム内素材を生成AIの学習やプロンプト入力に利用しないよう規約を確認する必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>生成AI</dt><dd>テキストや画像、プログラムコードなどの新しいデータを学習に基づいて自動生成する人工知能技術。</dd><dt>プロンプト</dt><dd>AIモデルに対して指示や質問を伝え、望む回答や成果物を得るために入力するテキストデータ。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004273/" target="_blank" rel="noopener noreferrer">MetaがAI同士を連携させて日程調整などを代行する新機能を発表</a></h3>
+<p class="orig">原題: Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004273/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>MetaはパーソナルAI「Muse」同士が連携し、日程調整や共同作業を代行する「Muse Network」を発表しました。</li><li>日本を含む全地域で提供され、FacebookやInstagramでつながりのある相手を招待して利用できます。</li><li>相手ごとに情報共有ルールを設定でき、通信の暗号化やプロンプトインジェクションへの対策も導入されています。</li></ul><p class="impact"><b>影響</b>利用者は相手を招待して接続することで、日程調整などのやり取りをAI同士に任せられるようになります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>人間の代わりに自律的に状況を判断し、指示された作業やタスクを実行するAI。</dd><dt>プロンプトインジェクション</dt><dd>悪意ある指示を入力し、AIに開発者の意図しない処理や出力をさせる攻撃手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004267/" target="_blank" rel="noopener noreferrer">OpenAIが最先端AIを先行提供する「Voyager」を開始した</a></h3>
+<p class="orig">原題: OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004267/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>企業や研究機関に一般公開前のモデルを提供し、第1弾として社内モデル「GPT-Ada」を先行提供します。</li><li>マツダやAMDなどが参加し、マツダではCX-5の空気抵抗を9.3％低減する設計案を導出しました。</li><li>利用には審査があり、地域要件の充足や通常より厳しいプレビュー規約への同意が必要です。</li></ul><p class="impact"><b>影響</b>参加を希望する企業や研究機関は、公式サイトから申し込み、厳しいプレビュー規約への同意や審査に対応する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Codex</dt><dd>OpenAIが開発した、自然言語からプログラムコードを生成・補完するAIモデル。</dd><dt>GitHub Copilot</dt><dd>AIを活用してプログラミングコードの入力を自動補完・支援する開発者向けツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004279/" target="_blank" rel="noopener noreferrer">Epic Gamesがゲーム素材のAI学習禁止を規定しCEOが背景を説明</a></h3>
+<p class="orig">原題: Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004279/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>Fortniteなどのゲーム素材を生成AIの学習に利用することを禁止する条項が、Epic Gamesの利用規約で示された。</li><li>2027年1月21日に発効予定で、外部クリエイターや他社IPなどの権利者を保護するための措置だとCEOは説明している。</li><li>コンテンツの抽出や学習用プロンプト入力が禁じられる一方、画像の高解像度化やタグ生成などは禁止の対象外となる。</li></ul><p class="impact"><b>影響</b>対象ゲームのユーザーや制作者は、ゲーム内素材を生成AIの学習やプロンプト入力に利用しないよう規約を確認する必要がある。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>生成AI</dt><dd>テキストや画像、プログラムコードなどの新しいデータを学習に基づいて自動生成する人工知能技術。</dd><dt>プロンプト</dt><dd>AIモデルに対して指示や質問を伝え、望む回答や成果物を得るために入力するテキストデータ。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer">Mistral AIが科学研究向けチーム「Mistral Discovery」を発足</a></h3>
+<p class="orig">原題: Mistral Discovery: Frontier AI in the hands of scientists</p>
+<p class="src">出典: <a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-23</p>
+<ul class="points"><li>科学的発見を促すため、物理シミュレーションや高度な推論を行うオープンなAIモデルを開発する。</li><li>Mistral 5 FlashやNanoは、物理や数学のベンチマークで高い性能を示している。</li><li>研究者が再現できるよう、手法やデータセット、思考の過程をオープンに公開する。</li></ul><p class="impact"><b>影響</b>科学者や研究機関は、ノートPCでも動作するオープンなAIモデルを研究やシミュレーションに活用できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>オープンウェイト</dt><dd>モデルの重み情報が公開され、利用者が自身の環境で実行や再調整を行えるAIモデルの形式。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" target="_blank" rel="noopener noreferrer">CognitionがAIコーディング「Devin」のiOS版を公開</a></h3>
+<p class="orig">原題: Cognition brings its AI coding agent Devin to iPhone and iPad</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-23</p>
+<ul class="points"><li>iPhoneやiPadから作業を開始し、通知を受けてPRの確認やマージまで行えるようになった。</li><li>音声対話に対応し、クラウド上で動作するためアプリを閉じても作業が継続される。</li><li>アプリ本体は無料で、Proプランが月額25.99ドル、Maxプランが月額259.99ドルで提供される。</li></ul><p class="impact"><b>影響</b>Devinを利用する開発者は、PCを開かずに外出先などのスマートフォンからコードの確認や指示ができます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>プルリクエスト（PR）</dt><dd>プログラムの変更内容を本体のコードへ取り込んでもらうために、開発者へ確認を依頼する機能。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004308/" target="_blank" rel="noopener noreferrer">メルカリがMetaのAI「Muse」経由での出品や商品管理に対応</a></h3>
+<p class="orig">原題: メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004308/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>Museに写真や情報を送ることで下書きが作成され、承認後にメルカリへ出品できる。</li><li>出品後は価格や商品説明の編集が可能で、意図しない売却を防ぐため価格変更は上下20％以内に制限される。</li><li>出品や管理にはアカウント連携が必要で、購入や決済はメルカリのアプリやサイト上で行う。</li></ul><p class="impact"><b>影響</b>メルカリの出品者は、MetaのAIエージェント「Muse」に対話形式で出品や価格変更などの管理を任せられます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>AIエージェント</dt><dd>利用者の指示や目的に沿って、情報の収集や外部サービスの操作などの一連のタスクを自律して行うAI。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004303/" target="_blank" rel="noopener noreferrer">スマートバンクがAI専用決済カードの利用実態と課題を公表</a></h3>
+<p class="orig">原題: AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/22/2000004303/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-22</p>
+<ul class="points"><li>ワンバンク AIカードの決済先は「日用品・雑貨」が17.5％で最多、次いで食品が12.8％を占めた。</li><li>加盟店のbot判定や3Dセキュアによる本人認証により、AIが決済を完了できない課題が判明した。</li><li>決済ウォレット経由では明細から購入店が判別しにくく、同社は課題解決に向けた共同実験企業を募集している。</li></ul><p class="impact"><b>影響</b>AIによる購買自動化を導入する事業者は、加盟店側の不正検知や本人認証で決済が止まるリスクを考慮する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>3Dセキュア</dt><dd>オンラインでのカード決済時に、パスワードやワンタイム認証を求めて不正利用を防ぐ本人確認の仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://japan.cnet.com/article/35256802/" target="_blank" rel="noopener noreferrer">AI向け配布サイトでパスワードを盗む偽スキルが人気首位になった</a></h3>
+<p class="orig">原題: 「Claude Code」「Codex」の偽スキルが人気1位に Windowsからパスワード盗む</p>
+<p class="src">出典: <a href="https://japan.cnet.com/article/35256802/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-22</p>
+<ul class="points"><li>skills.shでWindowsのパスワードやウォレット情報を盗む偽スキルが人気1位になりました。</li><li>攻撃に使われたとみられるスキルは約9100件あり、GitHubやsurge.shを通じて配布されました。</li><li>Vercelは検索結果から除外したものの、端末に入ったスキルは自動で削除されません。</li></ul><p class="impact"><b>影響</b>利用者は配布元URLを照合し、感染の恐れがある場合は端末を切り離してパスワードを変更する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AIエージェント</dt><dd>指示や目的に応じて自律的に判断し、作業を代行するプログラムのことです。</dd><dt>クッキー（Cookie）</dt><dd>ウェブサイトが利用者のブラウザーに一時的に保存するデータのことです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/Sidejob/items/95e138dd3e1f9a5a6b19" target="_blank" rel="noopener noreferrer">OpenAIが自律して動くChatGPTの新機能dotsを開始した</a></h3>
+<p class="orig">原題: ChatGPT「dots」とは何か——自律エージェントがCopilot・Claudeと違う点（2026年12月速報）</p>
+<p class="src">出典: <a href="https://qiita.com/Sidejob/items/95e138dd3e1f9a5a6b19" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-12-23</p>
+<ul class="points"><li>ChatGPT Plus向けに、指示を待たず自律的に動くエージェント機能dotsの展開が始まりました。</li><li>指示ごとに動く従来型と異なり、設定した条件でアプリをまたいで動作します。</li><li>Copilotなどと異なり、2026年12月時点で企業向けの管理機能は未発表です。</li></ul><p class="impact"><b>影響</b>企業のAI担当者は社内の利用状況を把握し、自律動作の許可など利用ルールの更新を検討する必要があります。</p>
+
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/sigsheet/articles/0a30690a0edf39" target="_blank" rel="noopener noreferrer">生成AI利用SaaS向けのセキュリティチェックシート回答案が公開された</a></h3>
+<p class="orig">原題: 生成AI（ChatGPT/Claude）利用SaaSのセキュリティチェックシート回答テンプレート＆NG例（2026年情シス審査対応）</p>
+<p class="src">出典: <a href="https://zenn.dev/sigsheet/articles/0a30690a0edf39" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-22</p>
+<ul class="points"><li>大企業の審査で頻出する生成AI関連の設問に対する回答案や、APIごとの通りやすさがまとめられました。</li><li>モデルの再学習の有無やログ保持期間、開発環境の統制などが重要項目として挙げられています。</li><li>外部送信なしでExcelシートを解析できる無料ツールやテンプレートも公開されています。</li></ul><p class="impact"><b>影響</b>大企業の審査を受けるSaaS事業者は、学習の有無やログ保持日数を把握して回答に明記する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ハルシネーション</dt><dd>AIが事実に基づかない誤った情報を、もっともらしく生成してしまう現象です。</dd><dt>RAG</dt><dd>AIが外部のデータベースなどを検索し、正確な最新情報を参照して回答する仕組みです。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/henteko/articles/56616ff59f869b" target="_blank" rel="noopener noreferrer">自作サービスにリモートMCPを実装しAIから操作可能にした事例が公開された</a></h3>
+<p class="orig">原題: リモートMCPを実装したらAIエージェントから操作できて便利すぎた</p>
+<p class="src">出典: <a href="https://zenn.dev/henteko/articles/56616ff59f869b" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-22</p>
+<ul class="points"><li>Podcast編集ツールにリモートMCPを実装し、AIチャットからの指示で操作できるようにしました。</li><li>認証にはCloudflare Accessのサービストークンを活用してClaudeからのアクセスを許可しています。</li><li>編集作業の約6割をチャット指示で賄えるようになり、過去の配信内容の検索も実現しています。</li></ul>
+
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli" target="_blank" rel="noopener noreferrer">AIエージェントと壁打ちして業務改善を図るアプリが開発された</a></h3>
+<p class="orig">原題: Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った</p>
+<p class="src">出典: <a href="https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-22</p>
+<ul class="points"><li>PC内のAIエージェントCLIを呼び出し、業務フローの図示や改善案、要件定義書などの成果物を生成します。</li><li>アプリ自身はAPIキーを持たず、利用者のCLIを子プロセスとして起動して利用枠を消費します。</li><li>会話履歴の管理や構造化データの検証をアプリ側で行い、特定ツールに依存しない設計にしています。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>CLI</dt><dd>画面への文字入力と出力によって操作を行う仕組みのことです。</dd><dt>Electron</dt><dd>Web標準技術を用いてデスクトップアプリを開発できる枠組みです。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://internet.watch.impress.co.jp/docs/news/2166911.html" target="_blank" rel="noopener noreferrer">経産省とIPAが2027年度以降の情報処理技術者試験の新制度を発表</a></h3>
+<p class="orig">原題: 経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表</p>
+<p class="src">出典: <a href="https://internet.watch.impress.co.jp/docs/news/2166911.html" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-22</p>
+<ul class="points"><li>経産省とIPAは、2027年4月以降に実施する情報処理技術者試験などの新制度を発表しました。</li><li>専門的スキルは3区分に再編され、基本スキルには「データマネジメント試験」が新設されます。</li><li>ITパスポート等は2027年4月、新設試験や高度情報技術試験は同年秋以降に開始予定です。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>IPA</dt><dd>IT施策を推進する独立行政法人で、国家試験の実施などを担う機関。</dd><dt>DX</dt><dd>デジタル技術を活用して業務やビジネスモデルなどを変革すること。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://piyolog.hatenadiary.jp/entry/2026/12/22/182340" target="_blank" rel="noopener noreferrer">iPhone向け攻撃ツールを悪用した侵入事例の報告が相次ぐ</a></h3>
+<p class="orig">原題: iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた - piyolog</p>
+<p class="src">出典: <a href="https://piyolog.hatenadiary.jp/entry/2026/12/22/182340" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-22</p>
+<ul class="points"><li>広告や改ざんサイトを通じ、iOSの脆弱性を突いてiPhoneへ侵入する攻撃ツールが悪用されています。</li><li>「Coruna」はiOS 13.0〜17.2.1、「DarkSword」はiOS 18.4〜18.7などを標的にしています。</li><li>不正広告の表示やサイト閲覧だけで感染が始まる手口が確認され、日本を含む多数の国が対象となっています。</li></ul><p class="impact"><b>影響</b>対象となる版のiOSを利用するiPhoneユーザーは、OSを最新版へ更新し注意する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>エクスプロイトキット</dt><dd>ソフトウェアの脆弱性を悪用して攻撃を行うツール群のこと。</dd><dt>アプリ内ブラウザ</dt><dd>SNSなどのアプリ内部でWebページを表示・閲覧できる機能のこと。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt" target="_blank" rel="noopener noreferrer">SpaceXのStarship宇宙船がタワー回収され完全回収に初成功</a></h3>
+<p class="orig">原題: Starship Caught</p>
+<p class="src">出典: <a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-23</p>
+<ul class="points"><li>SpaceXの宇宙船Ship 43がテキサス州の発射塔アームに捕捉され着陸しました。</li><li>ブースターに続き宇宙船も回収され、軌道ロケット全体の完全回収は史上初となります。</li><li>イーロン・マスク氏は両機体が良好な状態にあり再飛行される予定だと述べました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ブースター</dt><dd>ロケットの打ち上げ初期に推力を与えて機体を加速させる推進装置。</dd><dt>軌道ロケット</dt><dd>ペイロードを地球を周回する軌道に到達させる能力を持つロケット。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://skepticalscience.com/ai-worse-for-climate.html" target="_blank" rel="noopener noreferrer">AI普及により世界の気候汚染が最大11%増加するとの研究が発表</a></h3>
+<p class="orig">原題: AI is worse for the climate than previously known</p>
+<p class="src">出典: <a href="https://skepticalscience.com/ai-worse-for-climate.html" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-23</p>
+<ul class="points"><li>対策がない場合、AIで今後15年間に世界の気候汚染が最大11%増える恐れがあると発表されました。</li><li>米国ではデータセンター用の独自ガス発電が計画され、電力部門の汚染が10%超増加する試算です。</li><li>石油企業がAIツールで化石燃料の採掘を加速させるなど、間接的な悪影響も懸念されています。</li></ul><p class="impact"><b>影響</b>議員らはAIの急速な発展による環境負荷に対処するため、関連する政策を策定する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>データセンター</dt><dd>大量のサーバーや通信設備を設置し、集中して運用・管理するための専用施設。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://developer.bosch-homecomfortgroup.com/" target="_blank" rel="noopener noreferrer">Boschがヒートポンプ機器を制御する公式APIの提供を開始</a></h3>
+<p class="orig">原題: Bosch launches official heat pump APIs for local and remote access</p>
+<p class="src">出典: <a href="https://developer.bosch-homecomfortgroup.com/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2026-12-22</p>
+<ul class="points"><li>ヒートポンプのデータ読み出しや設定変更を行える公式APIが公開されました。</li><li>ローカル接続でのスマートホーム連携や遠隔監視向けなど複数の形式が用意されています。</li><li>非商用利用ではREST APIに対応し、1日あたり1,000回までの呼び出しが可能です。</li></ul><p class="impact"><b>影響</b>開発者はAPIを利用して、自作アプリやスマートホームからヒートポンプの遠隔操作が可能です。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ヒートポンプ</dt><dd>熱を空気などから集めて移動させ、冷暖房や給湯を効率的に行う仕組み。</dd><dt>REST API</dt><dd>Webの標準的なプロトコルを使い、異なるシステム間でデータ連携を行う仕組み。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-22/">← 2026-12-22</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（84）</summary><ul><li><a href="../2026-12-23/">2026-12-23</a></li><li><a href="../2026-12-22/">2026-12-22</a></li><li><a href="../2026-12-21/">2026-12-21</a></li><li><a href="../2026-12-20/">2026-12-20</a></li><li><a href="../2026-12-19/">2026-12-19</a></li><li><a href="../2026-12-18/">2026-12-18</a></li><li><a href="../2026-12-17/">2026-12-17</a></li><li><a href="../2026-12-16/">2026-12-16</a></li><li><a href="../2026-12-15/">2026-12-15</a></li><li><a href="../2026-12-14/">2026-12-14</a></li><li><a href="../2026-12-13/">2026-12-13</a></li><li><a href="../2026-12-12/">2026-12-12</a></li><li><a href="../2026-12-11/">2026-12-11</a></li><li><a href="../2026-12-10/">2026-12-10</a></li><li><a href="../2026-12-09/">2026-12-09</a></li><li><a href="../2026-12-08/">2026-12-08</a></li><li><a href="../2026-12-07/">2026-12-07</a></li><li><a href="../2026-12-06/">2026-12-06</a></li><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
