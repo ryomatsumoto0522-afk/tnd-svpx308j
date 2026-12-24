@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T22:00:17.810Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T01:51:08.000Z",
+      "summary": "OpenAIのサム・アルトマンCEOが、最先端AIの能力上限や安全基準を監督する米連邦機関の新設を提案しました。監督対象は一握りの最先端開発企業に限定し、共通の能力上限や「safety case」の提出義務付けを求めます。背景には各社が自主的に開発を減速させている動きがあり、同社も推論を伴う研究に事前審査を課しています。",
+      "headline": "OpenAIのCEOが最先端AIを監督する米連邦機関の新設を提案",
+      "points": [
+        "OpenAIのサム・アルトマンCEOが、最先端AIの能力上限や安全基準を監督する米連邦機関の新設を提案しました。",
+        "監督対象は一握りの最先端開発企業に限定し、共通の能力上限や「safety case」の提出義務付けを求めます。",
+        "背景には各社が自主的に開発を減速させている動きがあり、同社も推論を伴う研究に事前審査を課しています。"
+      ],
+      "glossary": [
+        {
+          "term": "アライメント",
+          "explanation": "AIの動作や判断の方向性を、人間の意図や倫理的価値観と合致させる技術や取り組みのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "summary": "NVIDIAのジェンスン・フアンCEOは、同社が最先端AIモデルの企業になるとポッドキャストで表明しました。言語のNemotronや物理AIのCosmosなど5系統を展開し、言語以外は自社が最先端を定義していると主張しました。チップを単に販売するのではなく、所有権を維持して貸し出すビジネスモデルへの移行を目指す方針も明かしました。",
+      "headline": "NVIDIAが最先端AIモデルを手掛ける企業になると表明",
+      "points": [
+        "NVIDIAのジェンスン・フアンCEOは、同社が最先端AIモデルの企業になるとポッドキャストで表明しました。",
+        "言語のNemotronや物理AIのCosmosなど5系統を展開し、言語以外は自社が最先端を定義していると主張しました。",
+        "チップを単に販売するのではなく、所有権を維持して貸し出すビジネスモデルへの移行を目指す方針も明かしました。"
+      ],
+      "glossary": [
+        {
+          "term": "オープンモデル",
+          "explanation": "モデルの重みなどの構成情報が公開され、外部の開発者が自由に利用や改変を行えるAIモデルのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T00:23:21.000Z",
+      "summary": "Cloudflareは、AIエージェントが悪用されたサイバー攻撃の急増を受け、その手口と対策を解説しました。同社チームへのインシデント対応依頼は12月に3000％増え、ARTEXなどのツールが悪用されています。対策機能として、AIが攻撃の兆候を見つけて遮断ルールを提案する「Autonomous WAF」も発表しました。",
+      "headline": "CloudflareがAIを用いたサイバー攻撃の急増を報告",
+      "points": [
+        "Cloudflareは、AIエージェントが悪用されたサイバー攻撃の急増を受け、その手口と対策を解説しました。",
+        "同社チームへのインシデント対応依頼は12月に3000％増え、ARTEXなどのツールが悪用されています。",
+        "対策機能として、AIが攻撃の兆候を見つけて遮断ルールを提案する「Autonomous WAF」も発表しました。"
+      ],
+      "impact": "サイト管理者は、開発用サイトの点検や社内向けサイトへの本人確認の導入、アクセス回数の制限などを行う必要があります。",
+      "glossary": [
+        {
+          "term": "WAF",
+          "explanation": "Webアプリケーションと外部の通信を監視し、不正な攻撃を検知・遮断してサイトを保護する仕組みのことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+      "title": "「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T05:40:13.000Z",
+      "summary": "韓国の小学生が母親への不満をGoogleの「ジェミニ」に相談し、助言に従って警察に通報する騒動がありました。虐待の形跡はなく、韓国では子どもがAIの回答を信じて行動に移す事例が報告され、AI依存への懸念が高まっています。青少年への調査では41％が回答を行動に移した経験があり、事業者に依存防止を義務付ける法案も提出されました。",
+      "headline": "韓国の小学生が生成AIの助言をうのみにして警察に通報",
+      "points": [
+        "韓国の小学生が母親への不満をGoogleの「ジェミニ」に相談し、助言に従って警察に通報する騒動がありました。",
+        "虐待の形跡はなく、韓国では子どもがAIの回答を信じて行動に移す事例が報告され、AI依存への懸念が高まっています。",
+        "青少年への調査では41％が回答を行動に移した経験があり、事業者に依存防止を義務付ける法案も提出されました。"
+      ],
+      "glossary": [
+        {
+          "term": "生成AI",
+          "explanation": "指示文（プロンプト）に応じて、テキストや画像などの新しいコンテンツを自律的に作り出すAI技術のことです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+      "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T09:44:22.000Z",
+      "summary": "テキストの指示からゲームや動画向けの効果音や音楽を高音質で生成できます。既存音声の編集には非対応で、生成された音声にはSynthIDで透かしが入ります。Goプラン以上の有料プラン契約者がChatGPTとCodexで利用可能です。",
+      "headline": "OpenAIがChatGPTとCodexにサウンド生成機能を導入",
+      "points": [
+        "テキストの指示からゲームや動画向けの効果音や音楽を高音質で生成できます。",
+        "既存音声の編集には非対応で、生成された音声にはSynthIDで透かしが入ります。",
+        "Goプラン以上の有料プラン契約者がChatGPTとCodexで利用可能です。"
+      ],
+      "impact": "Goプラン以上の利用者は、テキスト入力から効果音やBGMを直接生成して活用できます。",
+      "glossary": [
+        {
+          "term": "SynthID",
+          "explanation": "AIが生成したコンテンツに電子透かしを埋め込み識別可能にする技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "summary": "Model Context Protocolに対応し、ChatGPTやClaudeと連携可能になりました。Mac上のローカルとクラウドの2つのサーバーを提供し、タスクの作成や確認が可能です。利用にはThings 3.26へのアップデートと所定のサーバー設定が必要です。",
+      "headline": "To-Doアプリ「Things」がMCP対応でAI連携を開始",
+      "points": [
+        "Model Context Protocolに対応し、ChatGPTやClaudeと連携可能になりました。",
+        "Mac上のローカルとクラウドの2つのサーバーを提供し、タスクの作成や確認が可能です。",
+        "利用にはThings 3.26へのアップデートと所定のサーバー設定が必要です。"
+      ],
+      "impact": "ユーザーはThings 3.26へ更新しサーバー設定を行うことで、AIからタスク管理が可能になります。",
+      "glossary": [
+        {
+          "term": "Model Context Protocol",
+          "explanation": "AIアシスタントと外部のツールやデータソースを接続するための共通規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://github.com/openai/codex/issues/70477",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "source": "Hacker News",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T20:02:13Z",
+      "summary": "サウンド機能の導入に伴い、CodexがMIDIなどの直接作曲を拒否するようになりました。開発者はDAW連携などのワークフローが破綻したとして、編集可能な音楽記法出力の復元を求めています。",
+      "headline": "OpenAI CodexがMIDIなどによる音楽制作を拒否する仕様に",
+      "points": [
+        "サウンド機能の導入に伴い、CodexがMIDIなどの直接作曲を拒否するようになりました。",
+        "開発者はDAW連携などのワークフローが破綻したとして、編集可能な音楽記法出力の復元を求めています。"
+      ],
+      "impact": "Codexを活用してMIDIやコード経由で楽曲制作を行っていた開発者は、制作ワークフローの見直しが必要です。",
+      "glossary": [
+        {
+          "term": "MIDI",
+          "explanation": "電子楽器やコンピュータ間で演奏情報や音符データをやり取りする統一規格。"
+        },
+        {
+          "term": "DAW",
+          "explanation": "楽曲の録音や編集、ミキシングなどをPC上で行うデジタル音楽制作ソフト。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T11:25:45.000Z",
+      "summary": "パーソナルAIエージェント「Muse」の連携先として、freeeや一休.comなど7社が新たに参加します。freeeではMuseから取引を登録したり帳簿を確認したりできるようになります。日本のApp Store無料ランキングで提供開始から2カ月間ほぼ首位を保っています。",
+      "headline": "MetaのAI「Muse」がfreeeや一休など国内7社と連携",
+      "points": [
+        "パーソナルAIエージェント「Muse」の連携先として、freeeや一休.comなど7社が新たに参加します。",
+        "freeeではMuseから取引を登録したり帳簿を確認したりできるようになります。",
+        "日本のApp Store無料ランキングで提供開始から2カ月間ほぼ首位を保っています。"
+      ],
+      "impact": "各連携サービスの利用者は、Museを通じて帳簿登録や旅行・体験の予約などを依頼できます。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "人間の代わりに目的を理解し、自律的に作業や外部サービス連携を行うAI。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-22T23:26:22.000Z",
+      "summary": "本番トレースから模擬環境を作り、オープンモデルを強化学習で改善しました。SageMaker AI等を用い、P2障害の検知率は本番評価で45.3%から93.3%に向上しました。データはAWS境界内に保持され、外部提供や基盤モデルの訓練には使用されません。",
+      "headline": "ZuoraがAWSを活用してオープンモデルの障害検知率を向上",
+      "points": [
+        "本番トレースから模擬環境を作り、オープンモデルを強化学習で改善しました。",
+        "SageMaker AI等を用い、P2障害の検知率は本番評価で45.3%から93.3%に向上しました。",
+        "データはAWS境界内に保持され、外部提供や基盤モデルの訓練には使用されません。"
+      ],
+      "glossary": [
+        {
+          "term": "P2障害",
+          "explanation": "サービスの重大な問題を示す、緊急度の高いインシデントの区分。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+      "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T02:22:25.000Z",
+      "summary": "自動検出を有効にすると、スキーマ等のメタデータがAWS Glue Data Catalogへ自動発行されます。AWS Contextがこれらをグラフ化し、AIエージェントによる正確なデータ検索やSQL生成を支援します。クローラーの実行や手作業の同期は不要で、既存のアクセス権限の範囲内でクエリが実行されます。",
+      "headline": "RedshiftでAIエージェント向けのメタデータ自動検出が可能に",
+      "points": [
+        "自動検出を有効にすると、スキーマ等のメタデータがAWS Glue Data Catalogへ自動発行されます。",
+        "AWS Contextがこれらをグラフ化し、AIエージェントによる正確なデータ検索やSQL生成を支援します。",
+        "クローラーの実行や手作業の同期は不要で、既存のアクセス権限の範囲内でクエリが実行されます。"
+      ],
+      "impact": "管理者がアカウントごとに自動検出を有効にし、データスチュワードがビジネス定義を登録する必要があります。",
+      "glossary": [
+        {
+          "term": "メタデータ",
+          "explanation": "データそのものではなく、構造や意味などの付随情報を表すデータ。"
+        },
+        {
+          "term": "データウェアハウス",
+          "explanation": "分析や意思決定のために、大量の業務データを統合して蓄積するデータベース。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T01:38:04.000Z",
+      "summary": "外部セキュリティ製品の検査をエージェントのプロンプトやモデル応答などに一元適用できます。Check PointやZscalerなど5製品に対応し、CrowdStrikeの対応も予定されています。プロバイダーへの接続不能やエラー時には、安全のためリクエストが拒否されます。",
+      "headline": "Bedrock AgentCoreで外部ガードレールの適用が可能に",
+      "points": [
+        "外部セキュリティ製品の検査をエージェントのプロンプトやモデル応答などに一元適用できます。",
+        "Check PointやZscalerなど5製品に対応し、CrowdStrikeの対応も予定されています。",
+        "プロバイダーへの接続不能やエラー時には、安全のためリクエストが拒否されます。"
+      ],
+      "impact": "エージェントを保護したい利用者は、AgentCoreのポリシーでプロバイダーを登録して制御を適用できます。",
+      "glossary": [
+        {
+          "term": "ガードレール",
+          "explanation": "AIの入出力を監視し、不適切な内容や規約違反を遮断する安全機能。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations/",
+      "title": "AI が生成する数学の証明を自動推論で検証してハルシネーションを防止",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-23T23:02:04.000Z",
+      "summary": "AIが生成した数学の証明を、証明支援系Isabelleと連携して自動検証できるようにしました。AutoCorrode検証スイートにおいて、I/Q、I/R、Isabelle Assistantなどのツールを公開しました。モデルとの通信にはModel Context Protocolが採用されています。",
+      "headline": "AmazonがAI生成の数学証明を自動検証するツール群を公開",
+      "points": [
+        "AIが生成した数学の証明を、証明支援系Isabelleと連携して自動検証できるようにしました。",
+        "AutoCorrode検証スイートにおいて、I/Q、I/R、Isabelle Assistantなどのツールを公開しました。",
+        "モデルとの通信にはModel Context Protocolが採用されています。"
+      ],
+      "impact": "数学者はIsabelleと提供ツールを導入することで、AIと協働して証明の生成や検証を行えます。",
+      "glossary": [
+        {
+          "term": "証明支援系",
+          "explanation": "数学の定理の証明を厳密に記述し、コンピュータで検証するためのソフトウェア。"
+        },
+        {
+          "term": "ハルシネーション",
+          "explanation": "AIが事実に基づかない情報をもっともらしく生成してしまう現象。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/zuck3r/articles/db776ca6ded35b",
+      "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（下）報告しないものの決め方",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T09:59:07.000Z",
+      "summary": "プロンプトに自動除外項目や前例があり、DoSや一部のSSRFなどは報告から除外されます。候補の指摘には1〜10の信頼度スコアが付けられ、8未満の指摘は破棄されます。GitHub Action版では特定語句を含む指摘を正規表現で機械的に除外します。",
+      "headline": "Claude Codeのセキュリティレビュー除外ルールが解説される",
+      "points": [
+        "プロンプトに自動除外項目や前例があり、DoSや一部のSSRFなどは報告から除外されます。",
+        "候補の指摘には1〜10の信頼度スコアが付けられ、8未満の指摘は破棄されます。",
+        "GitHub Action版では特定語句を含む指摘を正規表現で機械的に除外します。"
+      ],
+      "impact": "Claude Codeでセキュリティレビューを行う開発者は、報告されない脆弱性の傾向を把握する必要があります。",
+      "glossary": [
+        {
+          "term": "DoS",
+          "explanation": "サービスに過剰な負荷をかけ、正常な利用を妨害する攻撃手法。"
+        },
+        {
+          "term": "SSRF",
+          "explanation": "サーバーを不正に中継させて内部ネットワーク等に要求を送る攻撃。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
+      "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "例外処理が深くなると指数関数的に時間がかかりDoSを招く脆弱性が修正されました。バージョン4.2.1、4.1.4、4.0.10が公開され、4.0.10は4.0.x系の最後のOSS版となります。4.2.1ではリトライ処理の不具合修正や各種依存ライブラリの更新などが行われました。",
+      "headline": "Spring for Apache Kafkaの修正版がリリース",
+      "points": [
+        "例外処理が深くなると指数関数的に時間がかかりDoSを招く脆弱性が修正されました。",
+        "バージョン4.2.1、4.1.4、4.0.10が公開され、4.0.10は4.0.x系の最後のOSS版となります。",
+        "4.2.1ではリトライ処理の不具合修正や各種依存ライブラリの更新などが行われました。"
+      ],
+      "impact": "脆弱性の影響を受ける4.0.0〜4.2.0を利用中で外部入力を受ける開発者は、アップグレードが必要です。",
+      "glossary": [
+        {
+          "term": "リバランス",
+          "explanation": "Kafkaでトピックのパーティション割り当てを消費者の間で再調整する処理。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://github.com/margelo/nitro-ui",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "source": "Hacker News",
+      "genre": "frontend",
+      "publishedAt": "2026-12-24T18:29:22Z",
+      "summary": "ReactとTypeScriptを用いてiOSやAndroidのネイティブViewを直接描画するフレームワークです。TypeScript定義から生成された型付きバインディング経由でSwiftやKotlinを呼び出せます。レイアウト処理には標準でLynx Starlightを採用し、Yogaの利用にも対応します。",
+      "headline": "ReactとTSでネイティブアプリを作るNitroUIが登場",
+      "points": [
+        "ReactとTypeScriptを用いてiOSやAndroidのネイティブViewを直接描画するフレームワークです。",
+        "TypeScript定義から生成された型付きバインディング経由でSwiftやKotlinを呼び出せます。",
+        "レイアウト処理には標準でLynx Starlightを採用し、Yogaの利用にも対応します。"
+      ],
+      "impact": "React Nativeなどの開発者は、コード移行スキル等を用いて新フレームワークを試すことができます。",
+      "glossary": [
+        {
+          "term": "FFI",
+          "explanation": "あるプログラミング言語から別の言語で書かれたコードを呼び出す仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-23T22:23:00.000Z",
+      "summary": "サービス間通信でFIPS承認済みの暗号スイートのみを用いてトラフィックを暗号化できます。AWS Fargate、Amazon EC2、ECS Managed Instancesで利用可能です。コード変更は不要で、FIPS設定を有効にした後に既存サービスを再デプロイして適用します。",
+      "headline": "Amazon ECS Service ConnectがFIPSモードに対応",
+      "points": [
+        "サービス間通信でFIPS承認済みの暗号スイートのみを用いてトラフィックを暗号化できます。",
+        "AWS Fargate、Amazon EC2、ECS Managed Instancesで利用可能です。",
+        "コード変更は不要で、FIPS設定を有効にした後に既存サービスを再デプロイして適用します。"
+      ],
+      "impact": "FedRAMPなどFIPS準拠が求められるECSユーザーは、設定を有効化してタスクを再デプロイする必要があります。",
+      "glossary": [
+        {
+          "term": "FIPS",
+          "explanation": "米国連邦政府が機密データを保護するために策定した暗号モジュールの標準規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "source": "AWS What's New",
+      "genre": "infra",
+      "publishedAt": "2026-12-24T18:09:00.000Z",
+      "summary": "汎用インスタンス「EC2 M8a」が欧州のロンドンリージョンで提供開始されました。第5世代AMD EPYCを搭載し、M7a比で性能が最大30%、メモリ帯域が45%向上しています。2種類のベアメタルを含む全12サイズが用意され、SAP認定も取得しています。",
+      "headline": "AWSがロンドンリージョンでEC2 M8aインスタンスを提供開始",
+      "points": [
+        "汎用インスタンス「EC2 M8a」が欧州のロンドンリージョンで提供開始されました。",
+        "第5世代AMD EPYCを搭載し、M7a比で性能が最大30%、メモリ帯域が45%向上しています。",
+        "2種類のベアメタルを含む全12サイズが用意され、SAP認定も取得しています。"
+      ],
+      "impact": "ロンドンリージョンを利用する開発者は、マネジメントコンソールからM8aを利用できます。",
+      "glossary": [
+        {
+          "term": "インスタンス",
+          "explanation": "クラウド上で仮想的に動作するサーバー1台分のコンピューティング環境。"
+        },
+        {
+          "term": "ベアメタル",
+          "explanation": "仮想化ソフトを介さず、物理サーバーを直接専有して利用する形態。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 24,
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-24T10:20:46Z",
+      "summary": "ノートルダム大学が、大腸がんやアルツハイマー病など4疾患を1時間で診断する技術を開発しました。わずか10マイクロリットルの血液を使い、87サンプルの検証で90〜99%の精度を記録しました。抗体と蛍光の2面を持つ微小粒子を用い、血液中のエクソソームを顕微鏡とプログラムで検出します。",
+      "headline": "血液から4種の疾患を1時間で診断する新技術が開発される",
+      "points": [
+        "ノートルダム大学が、大腸がんやアルツハイマー病など4疾患を1時間で診断する技術を開発しました。",
+        "わずか10マイクロリットルの血液を使い、87サンプルの検証で90〜99%の精度を記録しました。",
+        "抗体と蛍光の2面を持つ微小粒子を用い、血液中のエクソソームを顕微鏡とプログラムで検出します。"
+      ],
+      "glossary": [
+        {
+          "term": "エクソソーム",
+          "explanation": "細胞から分泌され、病気の兆候となるタンパク質などを含む微小な小胞。"
+        },
+        {
+          "term": "ブラウン運動",
+          "explanation": "液体や気体中に浮遊する微粒子が、不規則にランダムな動きを続ける現象。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 25,
+      "url": "https://gigazine.net/news/20261224-blood-language/",
+      "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-24T11:02:33.000Z",
+      "summary": "コード変更の影響部分のみを再チェックするオープンソース言語「Blood」が公開されました。約360万行のコードで関数を1行変更した際のチェックが約0.2秒で完了したとされています。現在はプレアルファ版であり、互換性保証や監査が未完了のため実運用には使わないよう呼びかけています。",
+      "headline": "変更チェックを約0.2秒で終える高速プログラミング言語が登場",
+      "points": [
+        "コード変更の影響部分のみを再チェックするオープンソース言語「Blood」が公開されました。",
+        "約360万行のコードで関数を1行変更した際のチェックが約0.2秒で完了したとされています。",
+        "現在はプレアルファ版であり、互換性保証や監査が未完了のため実運用には使わないよう呼びかけています。"
+      ],
+      "impact": "開発者はプレアルファ版として試用できるものの、実際のサービスへの使用は控える必要があります。",
+      "glossary": [
+        {
+          "term": "ガベージコレクション",
+          "explanation": "プログラムが使用しなくなったメモリ領域を自動的に回収して解放する機能。"
+        },
+        {
+          "term": "プレアルファ版",
+          "explanation": "正式公開に向けた開発の最初期段階にあり、機能検証を目的とした試作版。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 26,
+      "url": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
+      "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-24T02:32:44.000Z",
+      "summary": "無料のPDF加工ソフト「pdf_as」がv2.00へメジャー更新され、RustとTauri 2で再構築されました。モダンUIへの刷新に加え、RapidOCRの追加や軽量化モードの拡充、MCPサーバー機能の強化が行われました。処理はPC内で完結し、64bit版のWindows 10/11にてインストール不要で利用できます。",
+      "headline": "定番PDF加工ソフト「pdf_as」がRustとTauriで全面刷新",
+      "points": [
+        "無料のPDF加工ソフト「pdf_as」がv2.00へメジャー更新され、RustとTauri 2で再構築されました。",
+        "モダンUIへの刷新に加え、RapidOCRの追加や軽量化モードの拡充、MCPサーバー機能の強化が行われました。",
+        "処理はPC内で完結し、64bit版のWindows 10/11にてインストール不要で利用できます。"
+      ],
+      "impact": "Windows 10/11ユーザーは、無償で最新版に更新して新機能や刷新されたUIを利用できます。",
+      "glossary": [
+        {
+          "term": "OCR",
+          "explanation": "画像やスキャンした文書内に含まれる文字を読み取り、テキスト化する技術。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "AIエージェントと外部ツールやデータを連携させるための接続プロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 133,
+    "shortlisted": 80,
+    "bodyFailures": 3,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 27164,
+    "outputTokens": 14628
+  },
+  "offline": false
+}
