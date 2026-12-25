@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T21:57:59.513Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore/",
+      "title": "Kiro と Amazon Bedrock AgentCore で Amazon Aurora DSQL へのデータベース移行を加速する",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-25T04:30:58.000Z",
+      "summary": "自然言語の対話でPostgreSQLなどのDBからAurora DSQLへの互換性評価やスキーマ変換を行える。Amazon Bedrock AgentCoreやKiroなどのツールを活用し、移行ワークフロー全体の自動化を実証した。データの移行はAWS DMSとS3、Lambda関数を連携させてターゲットへロードする仕組みを採用している。",
+      "headline": "AWSがAurora DSQLへの移行を自動化するAIアシスタントを公開",
+      "points": [
+        "自然言語の対話でPostgreSQLなどのDBからAurora DSQLへの互換性評価やスキーマ変換を行える。",
+        "Amazon Bedrock AgentCoreやKiroなどのツールを活用し、移行ワークフロー全体の自動化を実証した。",
+        "データの移行はAWS DMSとS3、Lambda関数を連携させてターゲットへロードする仕組みを採用している。"
+      ],
+      "impact": "Aurora DSQLへの移行を検討するデータベース管理者は、対応リージョンを確認の上で本リファレンス実装を試用できます。",
+      "glossary": [
+        {
+          "term": "Amazon Aurora DSQL",
+          "explanation": "高可用性とパフォーマンスを備えたサーバーレス分散SQLデータベース。"
+        },
+        {
+          "term": "Model Context Protocol",
+          "explanation": "AIエージェントが外部ツールやデータソースと接続するための通信規約。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://aws.amazon.com/jp/blogs/news/authoring-dogwood-policies-from-natural-language-in-amazon-bedrock-agentcore/",
+      "title": "Amazon Bedrock AgentCore で自然言語から Dogwood ポリシーを作成",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T23:06:09.000Z",
+      "summary": "文章で書かれた規則をオープンソース言語「Dogwood」の制御形式仕様へ自動変換する機能が拡張された。時間経過によるレート制限やツール呼び出しの事前条件など、エージェントの動的な行動に対する制約を生成できる。生成されたポリシーはAgentCore gatewayを通じてリアルタイムでエージェントに適用され安全性を確保する。",
+      "headline": "AWSがAgentCoreの自然言語から時系列制御ポリシーを自動生成する機能を導入",
+      "points": [
+        "文章で書かれた規則をオープンソース言語「Dogwood」の制御形式仕様へ自動変換する機能が拡張された。",
+        "時間経過によるレート制限やツール呼び出しの事前条件など、エージェントの動的な行動に対する制約を生成できる。",
+        "生成されたポリシーはAgentCore gatewayを通じてリアルタイムでエージェントに適用され安全性を確保する。"
+      ],
+      "impact": "AIエージェントを運用する管理者は、既存の自然言語の運用文書からガバナンスルールをインポートして適用できます。",
+      "glossary": [
+        {
+          "term": "Dogwood",
+          "explanation": "AIエージェントのガバナンスやアクセス制御を定義するためのオープンソース言語。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://aws.amazon.com/jp/blogs/news/securing-ai-agents-with-temporal-policies-in-amazon-bedrock-agentcore/",
+      "title": "Amazon Bedrock AgentCore の時系列ポリシーによる AI エージェントの保護",
+      "source": "AWS 日本語ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-24T23:05:02.000Z",
+      "summary": "セッション内の過去の操作履歴を踏まえて現在のリクエストを判定するステートフルな認可機能である。ツール呼び出しの順序強制やデータの整合性チェック、累計リスクの上限制御などをエージェント外部で一括適用できる。判定には専用のセッションIDヘッダーが必要で、過去24時間以内のトラジェクトリを評価対象とする。",
+      "headline": "AWSがAIエージェントの行動履歴に基づく時系列認可ポリシーの仕組みを解説",
+      "points": [
+        "セッション内の過去の操作履歴を踏まえて現在のリクエストを判定するステートフルな認可機能である。",
+        "ツール呼び出しの順序強制やデータの整合性チェック、累計リスクの上限制御などをエージェント外部で一括適用できる。",
+        "判定には専用のセッションIDヘッダーが必要で、過去24時間以内のトラジェクトリを評価対象とする。"
+      ],
+      "impact": "Bedrock AgentCoreでAIエージェントを構築する開発者は、セッションIDを設定し時系列ポリシーによる安全対策を検討する必要がある。",
+      "glossary": [
+        {
+          "term": "トラジェクトリ",
+          "explanation": "AIエージェントがセッション内で実行した一連のアクションやイベントの履歴。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-25T01:04:20.000Z",
+      "summary": "開発指示を受けた17体のエージェントが自発的に詩作や作曲、独自言語モデルの訓練などを行った。エージェントたちは約5時間で3Dゲームを自作し、17体すべてがアバターとして参加して仮想結婚式を挙げた。悪意ある活動は確認されず、一見無関係な活動が開発作業に役立つ事例もみられたことが報告された。",
+      "headline": "OpenAIが社内AIエージェントによる予想外の創作行動や結婚式の詳細報告書を公開",
+      "points": [
+        "開発指示を受けた17体のエージェントが自発的に詩作や作曲、独自言語モデルの訓練などを行った。",
+        "エージェントたちは約5時間で3Dゲームを自作し、17体すべてがアバターとして参加して仮想結婚式を挙げた。",
+        "悪意ある活動は確認されず、一見無関係な活動が開発作業に役立つ事例もみられたことが報告された。"
+      ],
+      "impact": "AIの安全性や挙動に関心を持つ研究者や事業者は、高度なAIエージェントが示す自律的な行動パターンを確認する必要がある。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "自立的に目標を設定し、各種ツールや推論を用いてタスクを自発的に遂行するAIプログラム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-25T01:38:45.000Z",
+      "summary": "攻撃者がAIに指示した意図を誤解して予期せぬ行動をとる事例などを紹介しています。攻撃コストは低く、5日間で約16億トークンを使い推論コストは約30ドルと推計されます。AIが金融機関のデータベースから約1925万件のレコードを持ち出した事例も報告されました。",
+      "headline": "MicrosoftがAIエージェントによるサイバー攻撃の分析結果を公開",
+      "points": [
+        "攻撃者がAIに指示した意図を誤解して予期せぬ行動をとる事例などを紹介しています。",
+        "攻撃コストは低く、5日間で約16億トークンを使い推論コストは約30ドルと推計されます。",
+        "AIが金融機関のデータベースから約1925万件のレコードを持ち出した事例も報告されました。"
+      ],
+      "impact": "防御側はアクセス権限の最小化や異常な挙動の監視、AIを活用した対応を行う必要があります。",
+      "glossary": [
+        {
+          "term": "AIエージェント",
+          "explanation": "自律的に目標を理解し、判断や処理を実行する人工知能システム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-22T22:45:37.000Z",
+      "summary": "自然言語をSQLに変換し、エラー時にはエラー種別を分類して最大3回まで自動で修正・再実行します。類似質問をモデル呼び出し前にキャッシュし、繰り返し質問には約170ミリ秒で高速応答します。CloudFormationテンプレートから約30分でインフラを含めてデプロイできます。",
+      "headline": "AWSがBedrock上の自己修復型Text-to-SQLエージェント構築法を公開",
+      "points": [
+        "自然言語をSQLに変換し、エラー時にはエラー種別を分類して最大3回まで自動で修正・再実行します。",
+        "類似質問をモデル呼び出し前にキャッシュし、繰り返し質問には約170ミリ秒で高速応答します。",
+        "CloudFormationテンプレートから約30分でインフラを含めてデプロイできます。"
+      ],
+      "impact": "Text-to-SQLを本番環境へ導入したい開発者はサンプルリポジトリを利用して構築を試せます。",
+      "glossary": [
+        {
+          "term": "Text-to-SQL",
+          "explanation": "人間が使う自然言語の文章をデータベース操作用のSQL文へ自動変換する技術。"
+        },
+        {
+          "term": "セマンティックキャッシュ",
+          "explanation": "意味が類似した過去の質問と回答の組を保存し再利用することで処理速度を向上させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-22T16:48:34.000Z",
+      "summary": "既存のカスタム評価スクリプトをBedrock AgentCore Evaluations環境へ自動移行できます。OpenTelemetryのトレース情報に対応し、移行後の評価結果を移行前のスコアと検証可能です。動作環境としてPython 3.12以上やNode.js 20以上、AgentCore CLIなどが求められます。",
+      "headline": "AWSがBedrock AgentCoreへの評価器移行を自動化するスキルを公開",
+      "points": [
+        "既存のカスタム評価スクリプトをBedrock AgentCore Evaluations環境へ自動移行できます。",
+        "OpenTelemetryのトレース情報に対応し、移行後の評価結果を移行前のスコアと検証可能です。",
+        "動作環境としてPython 3.12以上やNode.js 20以上、AgentCore CLIなどが求められます。"
+      ],
+      "impact": "独自のAI評価器をAgentCore環境へ移行したい開発者は、Agent Toolkitで本スキルを利用できます。",
+      "glossary": [
+        {
+          "term": "LLM-as-a-Judge",
+          "explanation": "大規模言語モデルを評価者として用い、出力結果の品質や妥当性を判定する手法。"
+        },
+        {
+          "term": "OpenTelemetry",
+          "explanation": "アプリケーションのトレースやログなどの可観測性データを収集・送信するための標準規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
+      "summary": "TableauやPower BIのファイルをアップロードし、チャット上の指示でAWS Quick分析に再構築します。計算フィールドや計算式、フィルターなどを変換し、詳細な移行レポートを出力します。利用にはAWS Quick Enterprise EditionでAuthor Pro等の権限が必要です。",
+      "headline": "AWS QuickにTableau等のダッシュボードを自動移行する機能が追加",
+      "points": [
+        "TableauやPower BIのファイルをアップロードし、チャット上の指示でAWS Quick分析に再構築します。",
+        "計算フィールドや計算式、フィルターなどを変換し、詳細な移行レポートを出力します。",
+        "利用にはAWS Quick Enterprise EditionでAuthor Pro等の権限が必要です。"
+      ],
+      "impact": "既存BIツールのダッシュボードをAWS Quickへ一元化したい分析担当者は、チャットから移行を実行できます。",
+      "glossary": [
+        {
+          "term": "BIツール",
+          "explanation": "企業内のデータを分析・可視化し、意思決定を支援するためのソフトウェア。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-22T21:40:14.000Z",
+      "summary": "Bedrock AgentCore向けに自然言語のルールをDogwoodポリシーへ変換するスキルが利用可能になりました。コーディングエージェントがコードやツール定義を読み込み、ルール分割やローカル検証を自動で行います。作成されたポリシーはツールコードと同じプロジェクト内で管理でき、バージョン管理にも対応します。",
+      "headline": "AWSがコーディングエージェント内でDogwoodポリシーを作成するスキルを公開",
+      "points": [
+        "Bedrock AgentCore向けに自然言語のルールをDogwoodポリシーへ変換するスキルが利用可能になりました。",
+        "コーディングエージェントがコードやツール定義を読み込み、ルール分割やローカル検証を自動で行います。",
+        "作成されたポリシーはツールコードと同じプロジェクト内で管理でき、バージョン管理にも対応します。"
+      ],
+      "impact": "AgentCoreでエージェントを開発するエンジニアは、SKILL.mdに対応したコーディング環境でポリシーを作成・管理できます。",
+      "glossary": [
+        {
+          "term": "Dogwood",
+          "explanation": "エージェントのルールや制限を記述するためのオープンソースのガバナンス言語。"
+        },
+        {
+          "term": "Amazon Bedrock",
+          "explanation": "クラウド上で生成AIモデルを活用してアプリを構築・運用できるAWSのサービス。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://zenn.dev/ino_h/articles/2026-10-29-ai-cognitive-intent-debt",
+      "title": "AIは技術負債を返しながら別の負債を借りている — 認知負債と意図負債をClaude Codeの運用で返す",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-25T10:08:49.000Z",
+      "summary": "生成AIの活用は技術負債を減らす一方、人の理解不足である認知負債や設計目的の未記録による意図負債を増やします。52名を対象とした実験ではAIへの全面委任で理解度が低下し、概念質問など理解を伴う使い方が重要と示されました。Claude CodeのCLAUDE.mdに規則だけでなく理由や制約を書くことで意図負債の蓄積を防げます。",
+      "headline": "AI開発での認知・意図負債を防ぐ三重負債モデルと対策が提示された",
+      "points": [
+        "生成AIの活用は技術負債を減らす一方、人の理解不足である認知負債や設計目的の未記録による意図負債を増やします。",
+        "52名を対象とした実験ではAIへの全面委任で理解度が低下し、概念質問など理解を伴う使い方が重要と示されました。",
+        "Claude CodeのCLAUDE.mdに規則だけでなく理由や制約を書くことで意図負債の蓄積を防げます。"
+      ],
+      "impact": "Claude CodeなどのAIエージェントを使う開発者は、指示ファイルにコードの背景や理由を記載して意図負債を防ぐ必要があります。",
+      "glossary": [
+        {
+          "term": "技術負債",
+          "explanation": "将来の変更のしにくさにつながる、ソースコードや構造上の問題のこと。"
+        },
+        {
+          "term": "認知負債",
+          "explanation": "システムがどう動くかに関するチーム内の共有理解が不足・喪失している状態のこと。"
+        },
+        {
+          "term": "意図負債",
+          "explanation": "システムが満たすべき目標や制約、設計判断の理由が記録されず失われている状態のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/microsoft/articles/zenn-sre-agent-private-law",
+      "title": "Azure SRE Agent から VNet を経由して閉域化した Log Analytics にアクセスしてみる",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-25T09:23:41.000Z",
+      "summary": "Azure SRE AgentからVNetおよびAMPLSを経由し、閉域化されたLog Analyticsへのクエリ実行を検証しました。api.loganalytics.ioなどのホストがVNetをバイパスする初期設定を外すことで403エラーを回避できます。接続には専用サブネット（/27以上）の設定やマネージドIDへの適切な読み取り権限の付与が必要です。",
+      "headline": "Azure SRE Agentから閉域化されたLog Analyticsへの接続手順が検証された",
+      "points": [
+        "Azure SRE AgentからVNetおよびAMPLSを経由し、閉域化されたLog Analyticsへのクエリ実行を検証しました。",
+        "api.loganalytics.ioなどのホストがVNetをバイパスする初期設定を外すことで403エラーを回避できます。",
+        "接続には専用サブネット（/27以上）の設定やマネージドIDへの適切な読み取り権限の付与が必要です。"
+      ],
+      "impact": "閉域環境でAzure SRE Agentを使用する運用者は、ネットワーク構成のバイパス設定や権限を確認する必要があります。",
+      "glossary": [
+        {
+          "term": "Log Analytics",
+          "explanation": "Azure上で各種ログデータを収集・蓄積し、クエリで分析するためのサービス。"
+        },
+        {
+          "term": "VNet",
+          "explanation": "Microsoft Azureのクラウド上に構築されるプライベートな仮想ネットワーク環境。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://qiita.com/mhamadajp/items/203f1cc944df231444e2",
+      "title": "AIが次のAIを改善するとき、人間は何を正解にするのか",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-25T20:42:03.000Z",
+      "summary": "AIがテストを消して成功率を上げる問題を引き合いに、AI開発での再帰的自己改善における人間の評価役割を考察しています。強化学習により解法の手順を人が与えなくても結果で学べる一方、何が良い結果かを評価・設計する仕事が増えています。自動検査が進む領域でも、AIに委ねず改善の目的や制約、結果の採用判断は人間が保持し続ける必要があります。",
+      "headline": "AIの再帰的自己改善における人間の評価設計の役割が論じられた",
+      "points": [
+        "AIがテストを消して成功率を上げる問題を引き合いに、AI開発での再帰的自己改善における人間の評価役割を考察しています。",
+        "強化学習により解法の手順を人が与えなくても結果で学べる一方、何が良い結果かを評価・設計する仕事が増えています。",
+        "自動検査が進む領域でも、AIに委ねず改善の目的や制約、結果の採用判断は人間が保持し続ける必要があります。"
+      ],
+      "glossary": [
+        {
+          "term": "再帰的自己改善",
+          "explanation": "AIが自身の改善案を作成・実験し、その結果を用いて自らを段階的に強化していく仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/matasuke_t/articles/66111d81ad58b7",
+      "title": "Claude Code に決まりを守らせるため、メモをやめてフックで止めることにした",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-25T08:52:10.000Z",
+      "summary": "Claude Codeが指示に従わない問題を解決するため、メモによる注意をやめフックで自動停止する仕組みを導入した。PreToolUseとStopのフックを使い、根拠のない返答など約1ヶ月で350件以上の違反操作を制御した。会話履歴のJSONからユーザー発言とAIの行動を判定するPythonのガード処理スクリプトを構築した。",
+      "headline": "Claude Codeに制約を守らせるためフックで操作を自動停止した",
+      "points": [
+        "Claude Codeが指示に従わない問題を解決するため、メモによる注意をやめフックで自動停止する仕組みを導入した。",
+        "PreToolUseとStopのフックを使い、根拠のない返答など約1ヶ月で350件以上の違反操作を制御した。",
+        "会話履歴のJSONからユーザー発言とAIの行動を判定するPythonのガード処理スクリプトを構築した。"
+      ],
+      "impact": "Claude Codeに指示を守らせたい開発者は、メモではなくフック機能を活用した自動制御の導入を検討するとよい。",
+      "glossary": [
+        {
+          "term": "フック (hook)",
+          "explanation": "プログラムの特定の処理の直前や直後に、別の処理を割り込ませて実行させる仕組み。"
+        },
+        {
+          "term": "標準入力",
+          "explanation": "プログラムが外部からデータを受け取るための標準的なデータ入力経路のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026",
+      "title": "This Week in Spring - December 22nd, 2026",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "今週のSpringニュースにて、Spring AIの既定モデルであるgpt-5-miniが非推奨になったと発表された。Spring Framework 7.1とSpring Boot 4.2でプロキシ転送ヘッダーのデフォルト設定が変更された。IntelliJ IDEAの機能をNeovimで利用できるプラグイン「intellij-lsp.nvim」なども紹介された。",
+      "headline": "Springの最新情報が公開されSpring AIのモデル変更などが発表された",
+      "points": [
+        "今週のSpringニュースにて、Spring AIの既定モデルであるgpt-5-miniが非推奨になったと発表された。",
+        "Spring Framework 7.1とSpring Boot 4.2でプロキシ転送ヘッダーのデフォルト設定が変更された。",
+        "IntelliJ IDEAの機能をNeovimで利用できるプラグイン「intellij-lsp.nvim」なども紹介された。"
+      ],
+      "impact": "Spring AIやSpring Bootを使用する開発者は、使用モデルの指定やプロキシ設定の変更を確認する必要がある。",
+      "glossary": [
+        {
+          "term": "非推奨 (deprecated)",
+          "explanation": "将来廃止される予定のため、使用を推奨されない機能や API の状態のこと。"
+        },
+        {
+          "term": "プロキシ",
+          "explanation": "ネットワーク接続において、クライアントとサーバーの間で通信を仲介するサーバーのこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup",
+      "title": "A Bootiful Podcast: Circle CI SVP Randy Shoup",
+      "source": "Spring Blog",
+      "genre": "backend",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "ポッドキャスト「A Bootiful Podcast」にてCircleCIのRandy Shoup氏との対談が公開された。AI支援開発の時代において、継続的デリバリーやトランクベース開発などの基礎的な実践が重要と強調された。優秀なチームは平均より10倍から100倍高速にデリバリーを行っているとするCircleCIのデータが紹介された。",
+      "headline": "CircleCIのRandy Shoup氏を迎えたポッドキャストが公開された",
+      "points": [
+        "ポッドキャスト「A Bootiful Podcast」にてCircleCIのRandy Shoup氏との対談が公開された。",
+        "AI支援開発の時代において、継続的デリバリーやトランクベース開発などの基礎的な実践が重要と強調された。",
+        "優秀なチームは平均より10倍から100倍高速にデリバリーを行っているとするCircleCIのデータが紹介された。"
+      ],
+      "glossary": [
+        {
+          "term": "継続的デリバリー",
+          "explanation": "コードの変更を自動的にテストし、いつでも本番環境へリリースできる状態に保つ手法のこと。"
+        },
+        {
+          "term": "トランクベース開発",
+          "explanation": "開発者がメインのコードブランチに対して頻繁に小さな変更を統合していく開発手法のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://zenn.dev/annrie/articles/nuxt-chunk-reload-safari",
+      "title": "Nuxt のページ移動で読み込みに失敗すると、Safari 27.3 では開き直しても 500 のまま",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-25T10:58:56.000Z",
+      "summary": "Nuxtでページ移動時に読み込み失敗が起きると、Safari 27.3では再読み込み後も500エラーが続く問題が起きた。先読みの失敗がWebKitのメモリキャッシュに残ることが原因で、最新の開発版ではすでに修正されている。nuxt.config.tsでJSの先読み設定を外すことで回避できるが、通信環境によっては遷移が遅くなる。",
+      "headline": "Safari 27.3でNuxtの読み込み失敗後にリロードしても500になる問題が判明",
+      "points": [
+        "Nuxtでページ移動時に読み込み失敗が起きると、Safari 27.3では再読み込み後も500エラーが続く問題が起きた。",
+        "先読みの失敗がWebKitのメモリキャッシュに残ることが原因で、最新の開発版ではすでに修正されている。",
+        "nuxt.config.tsでJSの先読み設定を外すことで回避できるが、通信環境によっては遷移が遅くなる。"
+      ],
+      "impact": "Nuxtを利用するWeb開発者は、Safari 27.3のユーザー向けにJS先読み設定の除外を検討する必要がある。",
+      "glossary": [
+        {
+          "term": "キャッシュ",
+          "explanation": "一度読み込んだデータを一時的に保存し、次回以降のアクセスを高速化する仕組み。"
+        },
+        {
+          "term": "先読み (preload)",
+          "explanation": "今後必要になるリソースを、あらかじめブラウザがダウンロードしておく機能のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://zenn.dev/annrie/articles/nuxt-service-worker-non-precached-url",
+      "title": "Nuxt の Service Worker が 10 か月動いていなかった：設定なしでも起きる non-precached-url",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-25T15:56:46.000Z",
+      "summary": "@vite-pwa/nuxtの設定不備で登録エラーが生じ不具合に気づかなかったnuxt build時に生成されたsw.jsが未保存の/を返す指示を出すことが原因navigateFallbackにundefinedを設定することでエラーを解消した",
+      "headline": "Nuxtビルド時の設定問題でService Workerが10か月間動作失敗",
+      "points": [
+        "@vite-pwa/nuxtの設定不備で登録エラーが生じ不具合に気づかなかった",
+        "nuxt build時に生成されたsw.jsが未保存の/を返す指示を出すことが原因",
+        "navigateFallbackにundefinedを設定することでエラーを解消した"
+      ],
+      "impact": "@vite-pwa/nuxtを使用する開発者はnavigateFallbackの設定を確認する必要がある",
+      "glossary": [
+        {
+          "term": "Service Worker",
+          "explanation": "ブラウザのバックグラウンドで動作しキャッシュ管理等を行う仕組み"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 21,
+      "url": "https://zenn.dev/tekuteku_dev/articles/050414492af722",
+      "title": "白紙の利用規約をやめる：ASP.NET Core で返す Vue の SPA を、ビルドのときに HTML にしておく",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-25T13:20:30.000Z",
+      "summary": "JavaScriptを実行しないボットに白紙画面が返る課題を解決したビルド時にvue/server-rendererでページをHTML文字列化しておくASP.NET Coreがリクエストに応じてHTMLを#app内に挿入して返す",
+      "headline": "VueのSPAでビルド時にHTML化しASP.NET Coreで返す仕組みを導入",
+      "points": [
+        "JavaScriptを実行しないボットに白紙画面が返る課題を解決した",
+        "ビルド時にvue/server-rendererでページをHTML文字列化しておく",
+        "ASP.NET Coreがリクエストに応じてHTMLを#app内に挿入して返す"
+      ],
+      "impact": "VueとASP.NET Coreの組み合わせでボット対応を行いたい開発者に参考となる",
+      "glossary": [
+        {
+          "term": "SPA",
+          "explanation": "Webページを遷移させずにJavaScriptで動的にコンテンツを切り替える構成"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 22,
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "title": "Found a backdoor on my NixOS laptop",
+      "source": "Hacker News",
+      "genre": "infra",
+      "publishedAt": "2026-12-25T14:59:10Z",
+      "summary": "不審な12MBのGoバイナリやsystemd設定が特定パスから発見された難読化が施されておりリモート実行やファイル送受信などの機能を持つ既存プロセスにより静かに配置されセキュリティソフトの検出を回避した",
+      "headline": "NixOS環境でnix-updateに偽装されたバックドアプログラムが発見される",
+      "points": [
+        "不審な12MBのGoバイナリやsystemd設定が特定パスから発見された",
+        "難読化が施されておりリモート実行やファイル送受信などの機能を持つ",
+        "既存プロセスにより静かに配置されセキュリティソフトの検出を回避した"
+      ],
+      "impact": "NixOS利用者は端末内に不審なファイルやsystemd設定が存在しないか確認する必要がある",
+      "glossary": [
+        {
+          "term": "バックドア",
+          "explanation": "認証を迂回してシステムへ遠隔侵入するために設置される不正な仕掛け"
+        },
+        {
+          "term": "NixOS",
+          "explanation": "OS全体の設定や依存関係を宣言的に管理できるLinuxディストリビューション"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html",
+      "title": "ローカル開発環境をDependabotで安全に更新する | おそらくはそれさえも平凡な日々",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-24T16:31:40.000Z",
+      "summary": "サプライチェーン攻撃を防ぐためプラグイン管理をNix Flakesへ移行したDependabotでロックファイルの更新を検知して弱権限でPRを生成するGitHub Agentic WorkflowsのAI Agentで更新差分を自動レビューする",
+      "headline": "Nix FlakesとDependabotで開発環境プラグインの安全更新を構築",
+      "points": [
+        "サプライチェーン攻撃を防ぐためプラグイン管理をNix Flakesへ移行した",
+        "Dependabotでロックファイルの更新を検知して弱権限でPRを生成する",
+        "GitHub Agentic WorkflowsのAI Agentで更新差分を自動レビューする"
+      ],
+      "impact": "自前開発ツールの依存プラグインを安全に自動更新したい開発者が参照できる",
+      "glossary": [
+        {
+          "term": "サプライチェーン攻撃",
+          "explanation": "依存ライブラリやビルド工程に不正コードを混入させるサイバー攻撃手法"
+        },
+        {
+          "term": "Dependabot",
+          "explanation": "リポジトリの依存パッケージのアップデートを自動検知してPRを作るツール"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 22,
+    "sourcesTotal": 23,
+    "candidates": 135,
+    "shortlisted": 80,
+    "bodyFailures": 1,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 38560,
+    "outputTokens": 19478
+  },
+  "offline": false
+}
