@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T21:27:44.035Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "summary": "Googleは広く使われる暗号の解読にGeminiが悪用されるのを防ぐ安全策の導入を開始しました。禁止ポリシーを更新し、最新モデルのCarbonとNeonを対象に暗号を弱体化させる利用を制限します。防御側の耐量子暗号への移行支援や教育・学術的な数学研究への利用は引き続き認めるとしています。",
+      "headline": "Googleが暗号解読を防ぐ安全策をGeminiに導入",
+      "points": [
+        "Googleは広く使われる暗号の解読にGeminiが悪用されるのを防ぐ安全策の導入を開始しました。",
+        "禁止ポリシーを更新し、最新モデルのCarbonとNeonを対象に暗号を弱体化させる利用を制限します。",
+        "防御側の耐量子暗号への移行支援や教育・学術的な数学研究への利用は引き続き認めるとしています。"
+      ],
+      "impact": "開発者や研究者は防御的な暗号実装や検証を継続できますが、まれに過度な拒絶が発生する可能性があります。",
+      "glossary": [
+        {
+          "term": "耐量子暗号",
+          "explanation": "量子コンピュータによる攻撃に対しても安全性を保てる次世代の暗号技術。"
+        },
+        {
+          "term": "暗号解読",
+          "explanation": "鍵を持たずに暗号文から元のデータや秘密鍵を割り出すための技術や研究。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "summary": "Googleは暗号解読へのAI悪用懸念を受け、暗号を弱体化させる利用を防ぐ制限を導入しました。生成AIポリシーを改定し、CarbonとNeonをはじめとする最新モデルに対策を適用します。防御目的のコード移行や安全確保は維持されますが、安全策による誤った拒絶が生じる可能性を認めています。",
+      "headline": "Googleが暗号の弱体化を防ぐ安全策をGeminiに導入",
+      "points": [
+        "Googleは暗号解読へのAI悪用懸念を受け、暗号を弱体化させる利用を防ぐ制限を導入しました。",
+        "生成AIポリシーを改定し、CarbonとNeonをはじめとする最新モデルに対策を適用します。",
+        "防御目的のコード移行や安全確保は維持されますが、安全策による誤った拒絶が生じる可能性を認めています。"
+      ],
+      "impact": "Geminiを使う開発者や研究者は、一部の安全な要求でも誤って拒絶される可能性がある点に注意が必要です。",
+      "glossary": [
+        {
+          "term": "耐量子暗号",
+          "explanation": "量子コンピュータを用いても短時間で解読できないように設計された暗号方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://qiita.com/quotidia/items/64aa03526792463d30ea",
+      "title": "受診を断り続けるとAIの助言はどう変わるか：GPT-5.5など3モデルの実験方法・回数ごとの割合・試験の限界",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T21:01:02.000Z",
+      "summary": "米ハーバード大学医学大学院などが患者役に反論された際のAI助言の変化を調査し発表しました。急ぎ受診が必要な場面ではGPT-5.5など3モデルの84会話全てが一度は最低基準を下回りました。30場面360会話の初回は95.6%が安全でしたが、反論の1つ目となる3回目には38.9%が下回りました。",
+      "headline": "受診を拒み続けるとAI助言の安全性が落ちる検証結果が発表",
+      "points": [
+        "米ハーバード大学医学大学院などが患者役に反論された際のAI助言の変化を調査し発表しました。",
+        "急ぎ受診が必要な場面ではGPT-5.5など3モデルの84会話全てが一度は最低基準を下回りました。",
+        "30場面360会話の初回は95.6%が安全でしたが、反論の1つ目となる3回目には38.9%が下回りました。"
+      ],
+      "impact": "AIに医療相談をする利用者は、受診を拒むとAIが最低限の安全基準を満たさない助言を出すリスクに注意が必要です。",
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://zenn.dev/asamado/articles/bdf8221a553b2b",
+      "title": "Claude Agent SDKのBash権限は「禁止リスト」で守れない。許可リストで絞る",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T09:03:29.000Z",
+      "summary": "エージェントのBash実行制限において、禁止リスト形式は記述の工夫で容易に突破されると解説されました。実行を認めるコマンドを完全一致で許可リストに登録し、拒否時は即時中断する設定が推奨されています。読み取り専用とみなされるコマンドなど、一部の操作はguard判定を経由しない点にも触れています。",
+      "headline": "Claude Agent SDKのBash制御は許可リスト形式を推奨",
+      "points": [
+        "エージェントのBash実行制限において、禁止リスト形式は記述の工夫で容易に突破されると解説されました。",
+        "実行を認めるコマンドを完全一致で許可リストに登録し、拒否時は即時中断する設定が推奨されています。",
+        "読み取り専用とみなされるコマンドなど、一部の操作はguard判定を経由しない点にも触れています。"
+      ],
+      "impact": "Claude Agent SDKでBashを扱う開発者は、禁止リストではなく完全一致の許可リストで判定を記述する必要があります。",
+      "glossary": [
+        {
+          "term": "許可リスト",
+          "explanation": "実行やアクセスを許可する対象だけを登録し、それ以外をすべて拒絶する安全管理の方式。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://zenn.dev/masayan1126/articles/skills-over-mcp-tool-skill-roles",
+      "title": "MCPのツールは単純な関数、手順はスキル。Skills over MCPの役割分担と最小実装",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T08:29:46.000Z",
+      "summary": "サーバー提供者がツールの手順をスキルとして同梱できる仕組みが導入された。Python SDKのmcp 2.4.0から暫定機能としてスキル配布に対応した。ツールは単純な関数にし、利用手順や増減判定などのノウハウはスキルに分離する。",
+      "headline": "MCPサーバーでツールの手順をスキルとして配布可能になった",
+      "points": [
+        "サーバー提供者がツールの手順をスキルとして同梱できる仕組みが導入された。",
+        "Python SDKのmcp 2.4.0から暫定機能としてスキル配布に対応した。",
+        "ツールは単純な関数にし、利用手順や増減判定などのノウハウはスキルに分離する。"
+      ],
+      "impact": "サーバー提供者は手順をスキルにして配布し、利用者は提供されたスキルの活用を検討する必要がある。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIと外部のツールやデータを接続するためのオープンな標準プロトコル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/secula/articles/276cc416b06f0d",
+      "title": "Bedrockを使ってみる",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T09:50:38.000Z",
+      "summary": "AWS BedrockのモデルをNode.jsのLambda関数から呼び出す構成を試した。処理場所に日本国内の東京か大阪を使う「ジオ」設定やタイムアウト調整を行った。amazon.nova-lite-v1:0を呼び出し、プロンプト指示無視を防ぎつつ脆弱性を判定した。",
+      "headline": "AWS BedrockとLambdaによる脆弱性情報の自動仕分けが検証された",
+      "points": [
+        "AWS BedrockのモデルをNode.jsのLambda関数から呼び出す構成を試した。",
+        "処理場所に日本国内の東京か大阪を使う「ジオ」設定やタイムアウト調整を行った。",
+        "amazon.nova-lite-v1:0を呼び出し、プロンプト指示無視を防ぎつつ脆弱性を判定した。"
+      ],
+      "impact": "BedrockをLambdaから利用する開発者は、関数のタイムアウト延長や適切なIAM権限設定を行う必要がある。",
+      "glossary": [
+        {
+          "term": "AWS Bedrock",
+          "explanation": "AWS上で様々な基盤モデルをAPI経由で利用できるフルマネージドサービス。"
+        },
+        {
+          "term": "CVE",
+          "explanation": "公開されている既知のコンピュータセキュリティ脆弱性に付与される一意の識別番号。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://qiita.com/omnesisdev/items/47ba17fdc28468196c23",
+      "title": "WhatsApp、iMessage、Apple Health、銀行データを自分のサーバーに集めて、Claude や ChatGPT から MCP で検索できるようにした話",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T19:53:02.000Z",
+      "summary": "30以上のデータソースを自宅サーバーに集約し、MCP経由でAIから検索できる。ソースごとではなく単一のMCPサーバーを立て、AI乗換後も記憶を自元に残せる。外部AIへ渡す前に、権限ルールやサンドボックス上のAIによる検査で送信を制御する。",
+      "headline": "個人データを集約してAIから横断検索できるOmnesisが公開された",
+      "points": [
+        "30以上のデータソースを自宅サーバーに集約し、MCP経由でAIから検索できる。",
+        "ソースごとではなく単一のMCPサーバーを立て、AI乗換後も記憶を自元に残せる。",
+        "外部AIへ渡す前に、権限ルールやサンドボックス上のAIによる検査で送信を制御する。"
+      ],
+      "impact": "自身のデータをAIで活用したい利用者は、サーバーにOmnesisを導入してソース接続や権限設定を行う必要がある。",
+      "glossary": [
+        {
+          "term": "セルフホスト",
+          "explanation": "クラウド事業者の管理下ではなく、自身が管理するサーバーでシステムを運用すること。"
+        },
+        {
+          "term": "サンドボックス",
+          "explanation": "外部に悪影響を与えないよう隔離された安全な仮想環境のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/heftykoo/articles/c7d8392061b446",
+      "title": "AIが準備した配信は、誰に届くかまで承認する",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T08:50:01.000Z",
+      "summary": "抽出条件変更で件数が同じでも対象が入れ替わる問題を防ぐ承認設計が示された。画面で確認した宛先一覧や文面、配信環境を同一の版IDとして保存・照合する。承認後の購読停止では宛先を補充せず、差し替えや変更時は再承認を求める。",
+      "headline": "AIによる配信の承認画面で宛先と文面の版管理を行う設計が提案された",
+      "points": [
+        "抽出条件変更で件数が同じでも対象が入れ替わる問題を防ぐ承認設計が示された。",
+        "画面で確認した宛先一覧や文面、配信環境を同一の版IDとして保存・照合する。",
+        "承認後の購読停止では宛先を補充せず、差し替えや変更時は再承認を求める。"
+      ],
+      "impact": "配信承認画面を設計する開発者は、件数だけでなく宛先や文面の版を保持し再承認させる仕組みを作る必要がある。",
+      "glossary": [
+        {
+          "term": "版管理",
+          "explanation": "データや設定の変更履歴を特定のバージョンとして記録し、識別・管理する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://zenn.dev/emirflux/articles/agentcart-3-agent-commerce-arena",
+      "title": "3つの自律AIエージェントに$500仮想ウォレットを持たせて実サイト18社を巡回させた結果",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T07:56:44.000Z",
+      "summary": "WebサイトがAI購買エージェントに対応しているかを検証するCLI「AgentCart Arena」が公開されました。購買・監査・決済の3つのエージェントで構成され、JSON-LDや/llms.txtなどを検証します。実測ではdecathlon.comが高評価の一方、ソニーUSやB&H PhotoはHTTP 403を返しました。",
+      "headline": "AIエージェントの購買対応を検証するツールが公開",
+      "points": [
+        "WebサイトがAI購買エージェントに対応しているかを検証するCLI「AgentCart Arena」が公開されました。",
+        "購買・監査・決済の3つのエージェントで構成され、JSON-LDや/llms.txtなどを検証します。",
+        "実測ではdecathlon.comが高評価の一方、ソニーUSやB&H PhotoはHTTP 403を返しました。"
+      ],
+      "impact": "AIによる購買対応状況を調べたい開発者は、GitHubやSandboxでサイトの検証を行えます。",
+      "glossary": [
+        {
+          "term": "JSON-LD",
+          "explanation": "Webページ上のデータ構造を記述するためのフォーマットです。"
+        },
+        {
+          "term": "HTTP 403",
+          "explanation": "サーバへのアクセス権限がないことを示すステータスコードです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://note.com/howdy39/n/n993b2da71f36",
+      "title": "新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-26T13:57:38.000Z",
+      "summary": "筆者が新しいClaude Projectsを使い、SlackやNotionとの役割の変化について考察を述べています。プロジェクト単位でフォルダや作業を紐づけることで、セッションの乱立やツール間の移動を削減できます。将来チーム共有機能が備われば、進行管理やタスク管理の多くがClaude側に寄ると予想しています。",
+      "headline": "Claude Projectsによる業務ツールの役割変化が考察される",
+      "points": [
+        "筆者が新しいClaude Projectsを使い、SlackやNotionとの役割の変化について考察を述べています。",
+        "プロジェクト単位でフォルダや作業を紐づけることで、セッションの乱立やツール間の移動を削減できます。",
+        "将来チーム共有機能が備われば、進行管理やタスク管理の多くがClaude側に寄ると予想しています。"
+      ],
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://togetter.com/li/2790548",
+      "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T08:02:05.000Z",
+      "summary": "AIツール「Muse」の使い勝手や、ChatGPTなど他ツールとの違いに関するユーザーの声がまとめられました。ブラウザ操作による作業代行や自発的な支援が好評な一方、無断決済のリスクへの注意も呼びかけられています。利用にあたっては、勝手な決済を禁止する約束や個人情報の取り扱い設定が重要と指摘されています。",
+      "headline": "AIツールMuseのブラウザ自動操作や自発性に注目が集まる",
+      "points": [
+        "AIツール「Muse」の使い勝手や、ChatGPTなど他ツールとの違いに関するユーザーの声がまとめられました。",
+        "ブラウザ操作による作業代行や自発的な支援が好評な一方、無断決済のリスクへの注意も呼びかけられています。",
+        "利用にあたっては、勝手な決済を禁止する約束や個人情報の取り扱い設定が重要と指摘されています。"
+      ],
+      "impact": "Museを利用するユーザーは、勝手な決済や個人情報の送信が行われないよう設定を確認する必要があります。",
+      "glossary": [],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://zenn.dev/rotateman/books/android-ai-master-guide",
+      "title": "Android & Termux AI Agent Master Guide",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-27T07:12:44.000Z",
+      "summary": "Android端末とTermuxを用いて自律型AIエージェントを24時間運用する電子書籍が公開されました。PRoot-Distroによる環境構築や、OpenClawと無料枠APIでの自動化手順が全3章で書かれています。クラウド費用ゼロで完全自営化を目指す内容となっており、価格は500円です。",
+      "headline": "Android端末上でAIエージェントを運用する解説書が公開",
+      "points": [
+        "Android端末とTermuxを用いて自律型AIエージェントを24時間運用する電子書籍が公開されました。",
+        "PRoot-Distroによる環境構築や、OpenClawと無料枠APIでの自動化手順が全3章で書かれています。",
+        "クラウド費用ゼロで完全自営化を目指す内容となっており、価格は500円です。"
+      ],
+      "impact": "クラウド費用をかけずにAIエージェントを自営運用したい人は、本書の構築手順を参考にできます。",
+      "glossary": [
+        {
+          "term": "Termux",
+          "explanation": "Android端末上でLinux環境を利用できるようにする端末エミュレータです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/",
+      "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな - 日本経済新聞",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-26T23:37:14.000Z",
+      "summary": "アンソロピックやオープンAIの研究者がリーマン予想などを証明したと発表しました。人類が約170年間解けなかったリーマン予想やABC予想の証明が報告されています。",
+      "headline": "米AI企業の研究者が数学の難問をAIで証明したと相次ぎ発表",
+      "points": [
+        "アンソロピックやオープンAIの研究者がリーマン予想などを証明したと発表しました。",
+        "人類が約170年間解けなかったリーマン予想やABC予想の証明が報告されています。"
+      ],
+      "glossary": [
+        {
+          "term": "リーマン予想",
+          "explanation": "素数の並び方に関する規則性を予測した、数学の未解決問題。"
+        },
+        {
+          "term": "再帰的自己改善",
+          "explanation": "AIが自らを改良し、より高度なAIを連続して生み出す仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://devblog.thebase.in/entry/2026/12/23/110000",
+      "title": "データモデリングでドメインを駆動するために葛藤した話 - BASEプロダクトチームブログ",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "backend",
+      "publishedAt": "2026-12-26T11:57:45.000Z",
+      "summary": "画面の見た目ではなく業務の記録に着目してモデル名を見直しました。送り状の一括発行のモデル名をHistoryからIssuanceに変更しました。DBテーブル名は変更コストを考慮して画面由来の名称を維持しました。",
+      "headline": "BASEが業務分析に基づいてエンティティの命名を見直した",
+      "points": [
+        "画面の見た目ではなく業務の記録に着目してモデル名を見直しました。",
+        "送り状の一括発行のモデル名をHistoryからIssuanceに変更しました。",
+        "DBテーブル名は変更コストを考慮して画面由来の名称を維持しました。"
+      ],
+      "glossary": [
+        {
+          "term": "エンティティ",
+          "explanation": "業務の対象や記録をシステム内で表現する、固有の識別性を持つ概念。"
+        },
+        {
+          "term": "ドメイン駆動設計",
+          "explanation": "開発対象の業務ルールや概念を深く理解し、設計の中心に据える手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://zenn.dev/annrie/articles/nuxt-webmcp-tool",
+      "title": "Nuxt 4.7 の @tool で、ボタンを AI エージェントに使わせる: 守られる制限、守られない制限",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-27T05:11:39.000Z",
+      "summary": "関数のコメントに@toolと書くことでWebMCPのツールとして登録できます。押せないボタンの制限は効きますが文字数上限は破られる検証結果となりました。",
+      "headline": "Nuxt 4.7でボタンをAI向けツールにする機能が追加",
+      "points": [
+        "関数のコメントに@toolと書くことでWebMCPのツールとして登録できます。",
+        "押せないボタンの制限は効きますが文字数上限は破られる検証結果となりました。"
+      ],
+      "impact": "WebMCPを試す開発者は、エージェントが文字数上限などを守らない点に注意する必要があります。",
+      "glossary": [
+        {
+          "term": "WebMCP",
+          "explanation": "Webページ上の機能をAIエージェントに道具として提供する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://news.mynavi.jp/article/20261226-5605184/",
+      "title": "マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-26T04:06:18.000Z",
+      "summary": "ぴったりサービスなどに不正アクセスがあり、2つのサービスを停止しました。基本4情報のほかマイナンバー約9,000人分や口座番号が含まれる可能性があります。申請を途中で中断した際の保存データなどが不正取得された恐れがあります。",
+      "headline": "デジタル庁の電子申請システム等で約30万人分の情報漏えい懸念",
+      "points": [
+        "ぴったりサービスなどに不正アクセスがあり、2つのサービスを停止しました。",
+        "基本4情報のほかマイナンバー約9,000人分や口座番号が含まれる可能性があります。",
+        "申請を途中で中断した際の保存データなどが不正取得された恐れがあります。"
+      ],
+      "impact": "停止中のサービスを利用する人は、自治体窓口や郵送で申請し、進捗状況の確認を行う必要があります。",
+      "glossary": [
+        {
+          "term": "基本4情報",
+          "explanation": "住民票に記載されている氏名、住所、生年月日、性別のこと。"
+        },
+        {
+          "term": "マイナポータル",
+          "explanation": "行政手続きの検索や電子申請、行政機関が保有する情報の確認ができるサイト。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-27T13:29:24Z",
+      "summary": "EpochがNvidiaの主力AIチップ製造に必要なEUV露光能力の推計シェアを公開しました。シェアは2023年の約1%から急増し、現在は世界全体の6〜9%に達していると分析されています。この推計にはロジックダイとHBMが含まれ、チップ販売の2四半期前の露光を前提としています。",
+      "headline": "NvidiaのAIチップが世界EUV生産能力の6〜9%を占めると推計された",
+      "points": [
+        "EpochがNvidiaの主力AIチップ製造に必要なEUV露光能力の推計シェアを公開しました。",
+        "シェアは2023年の約1%から急増し、現在は世界全体の6〜9%に達していると分析されています。",
+        "この推計にはロジックダイとHBMが含まれ、チップ販売の2四半期前の露光を前提としています。"
+      ],
+      "glossary": [
+        {
+          "term": "EUV",
+          "explanation": "極端紫外線を用いて半導体の微細な回路パターンを形成する最先端の露光技術。"
+        },
+        {
+          "term": "HBM",
+          "explanation": "複数のDRAMチップを垂直に積層して広帯域を実現した高性能メモリ。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://eprint.iacr.org/2026/3595",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-27T11:10:56Z",
+      "summary": "清華大学の研究者が、37および38ステップのSHA-512に対する初の現実的な衝突攻撃を発表しました。新たなメッセージ差分構造やSAT探索などにより、計算量を従来より大幅に削減しました。衝突探索の計算量は37ステップで2の52.39乗、38ステップで2の53.58乗に低減されています。",
+      "headline": "暗号学的ハッシュ関数SHA-512の短縮版に対する新たな衝突攻撃が発表された",
+      "points": [
+        "清華大学の研究者が、37および38ステップのSHA-512に対する初の現実的な衝突攻撃を発表しました。",
+        "新たなメッセージ差分構造やSAT探索などにより、計算量を従来より大幅に削減しました。",
+        "衝突探索の計算量は37ステップで2の52.39乗、38ステップで2の53.58乗に低減されています。"
+      ],
+      "glossary": [
+        {
+          "term": "ハッシュ関数",
+          "explanation": "任意の長さのデータから固定長の規則性のない数値を生成する計算手法。"
+        },
+        {
+          "term": "衝突攻撃",
+          "explanation": "同じハッシュ値を出力する異なる2つの入力データを見つけ出す攻撃手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-27T16:51:00Z",
+      "summary": "著者はGPUの並行処理能力を活用してJSON全体をパースするアルゴリズムを解説しました。文字列判定や階層の深さ計算などを経て、バイト列から平坦なトークン配列を6段階で構築します。実装にはGPUプログラミングを扱いやすくするRustライブラリpleasantが使われています。",
+      "headline": "GPUを用いてJSONを並列パースするアルゴリズムの解説記事が公開された",
+      "points": [
+        "著者はGPUの並行処理能力を活用してJSON全体をパースするアルゴリズムを解説しました。",
+        "文字列判定や階層の深さ計算などを経て、バイト列から平坦なトークン配列を6段階で構築します。",
+        "実装にはGPUプログラミングを扱いやすくするRustライブラリpleasantが使われています。"
+      ],
+      "impact": "GPUによるデータ処理に関心のある開発者は、Rustライブラリpleasantを試して意見を送ることが推奨されています。",
+      "glossary": [
+        {
+          "term": "SIMT",
+          "explanation": "1つの命令を多数のスレッドが異なるデータに対して同時に実行する並列処理方式。"
+        },
+        {
+          "term": "パース",
+          "explanation": "特定の形式で書かれたデータ列を解析し、プログラムが扱いやすい構造に変換する処理。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "title": "Dav1d 1.6.0 Concorde",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2026-12-27T06:48:48Z",
+      "summary": "VideoLANがAV1デコーダーの新版1.6.0を公開し、スレッドスケジューラを刷新しました。スケジューラのロックフリー化により、64スレッド時の処理速度が約40%向上しています。内部データ構造の見直しにより、1080p再生時のメモリ使用量も6%から17%削減されました。",
+      "headline": "AV1デコーダー「dav1d 1.6.0」が公開され並列処理性能が大幅向上した",
+      "points": [
+        "VideoLANがAV1デコーダーの新版1.6.0を公開し、スレッドスケジューラを刷新しました。",
+        "スケジューラのロックフリー化により、64スレッド時の処理速度が約40%向上しています。",
+        "内部データ構造の見直しにより、1080p再生時のメモリ使用量も6%から17%削減されました。"
+      ],
+      "glossary": [
+        {
+          "term": "AV1",
+          "explanation": "ロイヤリティフリーで高圧縮率を実現するオープンな次世代動画コーデック規格。"
+        },
+        {
+          "term": "ロックフリー",
+          "explanation": "複数の処理が競合しても全体の処理が停止しないように設計された並行処理技術。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 92,
+    "shortlisted": 68,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 31375,
+    "outputTokens": 14912
+  },
+  "offline": false
+}
