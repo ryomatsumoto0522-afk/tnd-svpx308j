@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2026-12-30</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2026年12月30日(水)</p>
+<p class="meta">更新 2026-12-30 07:43 · 取得ソース 22/23 · 選定 20件（候補 77件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="backend" aria-selected="false" aria-controls="panel-backend">バックエンド<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">2</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">3</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://qiita.com/xeje/items/7ec6392a47d05e25deb2" target="_blank" rel="noopener noreferrer">Googleのテスト環境からGemini 4関連コードが流出</a></h3>
+<p class="orig">原題: GoogleがGemini 4のコード流出を公表。重みは盗まれた？SAIFと海外の議論から学ぶAI防御策</p>
+<p class="src">出典: <a href="https://qiita.com/xeje/items/7ec6392a47d05e25deb2" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>2026年12月24〜25日にGemini 4 HydrogenとCarbonのコードが外部に持ち出されたと公表されました。</li><li>従業員の認証情報の脆弱性を突かれ侵入されましたが、モデル改ざんや顧客データへの不正アクセスは確認されていません。</li><li>親会社Alphabetは重大な事象と判断し、米国証券取引委員会（SEC）へForm 8-Kを開示しました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Form 8-K</dt><dd>米国の上場企業が重大な事象を投資家に速報するための法定開示書類。</dd><dt>モデルの重み</dt><dd>機械学習モデルの学習によって得られる、出力結果を左右する数値パラメータ群。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/" target="_blank" rel="noopener noreferrer">GoogleのAIコード流出を受けFBIが捜査を開始</a></h3>
+<p class="orig">原題: Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞</p>
+<p class="src">出典: <a href="https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-30</p>
+<ul class="points"><li>Googleは生成AI「Gemini」のプログラムコードがサイバー攻撃により流出したと発表しました。</li><li>攻撃者は従業員の認証情報に関わる脆弱性を悪用し、試験用のクラウド環境へ侵入したとされています。</li><li>英紙フィナンシャル・タイムズによると、米連邦捜査局（FBI）が捜査に乗り出しました。</li></ul>
+
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://www.itmedia.co.jp/news/article/2612/29/2000004472/" target="_blank" rel="noopener noreferrer">Claudeアプリの端末情報収集モジュールが削除</a></h3>
+<p class="orig">原題: 「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004472/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-29</p>
+<ul class="points"><li>AnthropicはClaudeアプリで実施していた不正利用対策テストを終了し、関連コードを削除しました。</li><li>未公表のモジュールが端末識別子や設定などを収集していたことが外部開発者の調査で判明しました。</li><li>テスト対象はアカウントの10％未満で、チャット内容や入力テキストは収集していないと説明しています。</li></ul><p class="impact"><b>影響</b>ユーザー側のデータ削除手続きは不要で、デスクトップ版は最新版20.3155.2へ通常自動更新されます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>モジュール</dt><dd>ソフトウェアを構成する、特定の機能ごとに分割・独立されたプログラムの部品。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/xeje/items/7ec6392a47d05e25deb2" target="_blank" rel="noopener noreferrer">Googleのテスト環境からGemini 4関連コードが流出</a></h3>
+<p class="orig">原題: GoogleがGemini 4のコード流出を公表。重みは盗まれた？SAIFと海外の議論から学ぶAI防御策</p>
+<p class="src">出典: <a href="https://qiita.com/xeje/items/7ec6392a47d05e25deb2" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>2026年12月24〜25日にGemini 4 HydrogenとCarbonのコードが外部に持ち出されたと公表されました。</li><li>従業員の認証情報の脆弱性を突かれ侵入されましたが、モデル改ざんや顧客データへの不正アクセスは確認されていません。</li><li>親会社Alphabetは重大な事象と判断し、米国証券取引委員会（SEC）へForm 8-Kを開示しました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Form 8-K</dt><dd>米国の上場企業が重大な事象を投資家に速報するための法定開示書類。</dd><dt>モデルの重み</dt><dd>機械学習モデルの学習によって得られる、出力結果を左右する数値パラメータ群。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/" target="_blank" rel="noopener noreferrer">GoogleのAIコード流出を受けFBIが捜査を開始</a></h3>
+<p class="orig">原題: Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞</p>
+<p class="src">出典: <a href="https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-30</p>
+<ul class="points"><li>Googleは生成AI「Gemini」のプログラムコードがサイバー攻撃により流出したと発表しました。</li><li>攻撃者は従業員の認証情報に関わる脆弱性を悪用し、試験用のクラウド環境へ侵入したとされています。</li><li>英紙フィナンシャル・タイムズによると、米連邦捜査局（FBI）が捜査に乗り出しました。</li></ul>
+
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/29/2000004472/" target="_blank" rel="noopener noreferrer">Claudeアプリの端末情報収集モジュールが削除</a></h3>
+<p class="orig">原題: 「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004472/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-29</p>
+<ul class="points"><li>AnthropicはClaudeアプリで実施していた不正利用対策テストを終了し、関連コードを削除しました。</li><li>未公表のモジュールが端末識別子や設定などを収集していたことが外部開発者の調査で判明しました。</li><li>テスト対象はアカウントの10％未満で、チャット内容や入力テキストは収集していないと説明しています。</li></ul><p class="impact"><b>影響</b>ユーザー側のデータ削除手続きは不要で、デスクトップ版は最新版20.3155.2へ通常自動更新されます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>モジュール</dt><dd>ソフトウェアを構成する、特定の機能ごとに分割・独立されたプログラムの部品。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener noreferrer">Googleが2026年の主要発表60件を総括</a></h3>
+<p class="orig">原題: 60 of our biggest announcements in 2026</p>
+<p class="src">出典: <a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener noreferrer">Google AI Blog</a> · 2026-12-30</p>
+<ul class="points"><li>Googleは2026年に発表した新モデルやハードウェア、製品アップデートなどの主な成果を月ごとにまとめました。</li><li>Geminiの各機能や新モデルに加え、第8世代TPUやノートPCのGooglebookなどの発表を振り返っています。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>TPU</dt><dd>機械学習やAIの処理を高速化するためにGoogleが独自に開発した専用半導体。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener noreferrer">自律型エージェントの安全なモデル接続手法をAWSが公開</a></h3>
+<p class="orig">原題: No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-30</p>
+<ul class="points"><li>人を介さずにOAuth 2.0を用いて短時間のJWTを発行し、エージェントを認証します。</li><li>AgentCore Gatewayを経由し、エージェント自体にAWS認証情報を持たせずにアクセスできます。</li></ul><p class="impact"><b>影響</b>CIや自動化環境でエージェントを自律稼働させる開発者は、認証構成の参考にできます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>JWT</dt><dd>認証情報などを安全に送受信するために電子署名された、JSON形式のトークン。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/" target="_blank" rel="noopener noreferrer">Amazon Bedrockのモデル提供終了への設計対策をAWSが解説</a></h3>
+<p class="orig">原題: Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-29</p>
+<ul class="points"><li>Bedrockの基盤モデルにはActive、Legacy、EOLという3つの状態があります。</li><li>2026年9月7日以降のモデルでは、Legacyの通知期間が最短45日と定められています。</li><li>EOLを迎えたモデルへのリクエストは失敗するため、事前の移行設計が必要です。</li></ul><p class="impact"><b>影響</b>Bedrockを利用する開発者は、モデルのEOL日をリージョンごとに確認し移行に備える必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>EOL</dt><dd>製品やサービスの提供・サポートが完全に終了することを指す用語。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/" target="_blank" rel="noopener noreferrer">AI資産の再利用を促進するReuse Layerの設計をAWSが解説</a></h3>
+<p class="orig">原題: Reuse Layer: What compounds when AI engineers leave the room</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2026-12-30</p>
+<ul class="points"><li>開発資産を収集し、セキュリティ状況などのメタデータを付与して管理する仕組みです。</li><li>キーワードだけでなく意図に基づいた検索や推薦により、適切な資産を発見できます。</li><li>資産の取り込みから推薦までを行う4つのレイヤーで構成されています。</li></ul><p class="impact"><b>影響</b>生成AI開発の資産再利用や内製化を進めるチームは、管理基盤の設計として参考にできます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>IaC</dt><dd>サーバーなどのインフラ構成をコードとして記述し、自動で管理・構築する手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/go_0827/articles/e5b400f14f5207" target="_blank" rel="noopener noreferrer">複数AIを統合操作する窓口にT3 Codeを採用した事例が公開</a></h3>
+<p class="orig">原題: Claude Code・Gemini・CodexをT3 Codeで動かす：AIの窓口を決めるまで（2026年12月）</p>
+<p class="src">出典: <a href="https://zenn.dev/go_0827/articles/e5b400f14f5207" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>T3 Codeを使い、ClaudeやCodexなどの複数AIを1つの画面で操作しています。</li><li>指示や記録はObsidianに保管し、画面アプリを変更しても作業を継続できるようにしました。</li><li>長い作業は新規スレッドに分離し、結果だけを受け取るなどの運用を行っています。</li></ul><p class="impact"><b>影響</b>複数のAIコーディングツールを使い分けたい開発者は、操作環境の一元化の参考にできます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Obsidian</dt><dd>ローカル環境のMarkdownファイルを中心にノートを管理する情報共有ツール。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/rakko_builds/articles/7c39e3a3b9251b" target="_blank" rel="noopener noreferrer">Anthropicのツール「srt」でAIエージェントの権限を制限できる</a></h3>
+<p class="orig">原題: Docker不要でAIエージェントの権限を絞る「sandbox-runtime（srt）」入門</p>
+<p class="src">出典: <a href="https://zenn.dev/rakko_builds/articles/7c39e3a3b9251b" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-29</p>
+<ul class="points"><li>OSの機能を使ってコンテナなしでファイル読み書きや通信を制限します。</li><li>通信や書き込みは原則拒否され、許可するドメインやパスを設定で指定します。</li><li>ローカルのMCPサーバーもコマンド設定の書き換えのみで保護対象にできます。</li></ul><p class="impact"><b>影響</b>AIエージェントやMCPサーバーを使う開発者は、読ませたくないファイルや通信先を整理して設定する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>MCP</dt><dd>LLMと外部ツールやデータを安全に連携させるための共通規格。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/getapipro/articles/4cd470151e82d6" target="_blank" rel="noopener noreferrer">Claude CodeをAPI経由で使う設定手順とトラブル対策が示された</a></h3>
+<p class="orig">原題: Claude Code を API 経由で使うときの設定手順と、404/413/バックグラウンド課金を避ける実務メモ</p>
+<p class="src">出典: <a href="https://zenn.dev/getapipro/articles/4cd470151e82d6" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>ANTHROPIC_BASE_URLの末尾に「/v1」を含めないことが接続の鉄則です。</li><li>背景で呼ばれる軽量モデルは環境変数でHaiku 5.5などに変更できます。</li><li>画像の連続送信による413エラーやキャッシュの課金状況の確認法も解説しています。</li></ul><p class="impact"><b>影響</b>独自のAPIキーやゲートウェイでClaude Codeを運用する開発者は、URL設定や画像サイズを見直す必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Prompt Caching</dt><dd>プロンプトの一部を再利用してAPIコストと応答時間を削減する技術。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/taichiendoh/articles/eval-sampling-knowledge-base-decay-detection" target="_blank" rel="noopener noreferrer">自己増殖ナレッジベースの劣化を防ぐサンプリング定期採点の手法が提案された</a></h3>
+<p class="orig">原題: 公開前ゲートの次に要るのは「増え続けるものの定期採点」― SKILL.mdのeval設計を、自己増殖型ナレッジベースの劣化検知に転用する</p>
+<p class="src">出典: <a href="https://zenn.dev/taichiendoh/articles/eval-sampling-knowledge-base-decay-detection" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>設定ファイルの23.0%で削除済みコードへの言及が残る劣化が報告されています。</li><li>全文ではなく10〜20%程度を無作為抽出し、鮮度や整合性を定期点検します。</li><li>判定基準のずれを防ぐため、人の抜き取り確認を組み込む設計が有効です。</li></ul><p class="impact"><b>影響</b>AIを活用してナレッジベースを運用する人は、作成後も定期的にサンプリング評価する体制を設ける必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>LLM-as-judge</dt><dd>大規模言語モデルを評価役として使い、生成テキストの品質を判定する手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/rakko_builds/articles/acaa66b7730542" target="_blank" rel="noopener noreferrer">フォルダ分割でAIの作業順を制御する「ICM」の設計手法が紹介された</a></h3>
+<p class="orig">原題: AIに必要なのはエージェントの追加ではなく1970年代のUnix？ICMを図解</p>
+<p class="src">出典: <a href="https://zenn.dev/rakko_builds/articles/acaa66b7730542" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>1つのフォルダに1つの仕事を割り当て、Markdownで指示と結果を残します。</li><li>フォルダ番号で作業順を制御し、必要な資料だけをAIに段階的に読ませます。</li><li>設計作成スキルのicm-architectはMITライセンスで利用可能です。</li></ul><p class="impact"><b>影響</b>複雑なタスクをAIに任せたい開発者は、エージェントを増やす前にフォルダ構成と指示書の分割を検討すると有効です。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>Unix哲学</dt><dd>一つの作業をうまくこなす小さな部品を組み合わせるソフトウェアの設計思想。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/yamk/articles/ai-coding-2026-retrospective" target="_blank" rel="noopener noreferrer">2026年のAIコーディング環境の変遷と運用の振り返り</a></h3>
+<p class="orig">原題: 2026年の個人的なAIコーディング環境の振り返り</p>
+<p class="src">出典: <a href="https://zenn.dev/yamk/articles/ai-coding-2026-retrospective" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>年初は自作ツールの保守に追われたが徐々に手放していった。</li><li>仕様書作成を先行させ、AI間で実装とレビューを分業させた。</li><li>ツールを変えつつ、変更規模に応じた役割分担の運用を定着させた。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>オーケストレーション</dt><dd>複数のシステムやツールを統合し、自動的に連携・運用する仕組み。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-backend" role="tabpanel"><h2>バックエンド</h2><article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/podcast/79/" target="_blank" rel="noopener noreferrer">Java文字列テンプレートの課題を解説する音声番組が公開</a></h3>
+<p class="orig">原題: Episode 79 “String Templates Are Hard” [AtA]</p>
+<p class="src">出典: <a href="https://inside.java/podcast/79/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-12-29</p>
+<ul class="points"><li>Java 21と22で導入された機能が23で削除された経緯を説明。</li><li>内部利用で見つかった制約を克服し、将来の再提案を目指している。</li><li>使いやすさや性能、エコシステム統合など複雑な要件を議論した。</li></ul><p class="impact"><b>影響</b>将来の文字列テンプレート再導入に関心がある開発者は、ポッドキャストで詳細を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>プレビュー機能</dt><dd>正式採用前に開発者から意見を募る目的で提供される試験的な機能。</dd><dt>OpenJDK</dt><dd>Javaプラットフォームのオープンソース実装を開発する共同プロジェクト。</dd></dl></details>
+</article>
+<article class="card g-backend">
+<span class="badge">バックエンド</span>
+<h3><a href="https://inside.java/2026/12/26/project-amber-whats-happening/" target="_blank" rel="noopener noreferrer">Project Amberが検討中のJava実験的言語機能が公開</a></h3>
+<p class="orig">原題: What’s happening with Project Amber?</p>
+<p class="src">出典: <a href="https://inside.java/2026/12/26/project-amber-whats-happening/" target="_blank" rel="noopener noreferrer">Inside Java</a> · 2026-12-26</p>
+<ul class="points"><li>通常クラスの非構造化やネストした定数パターンなど5機能を紹介。</li><li>網羅的なパターンマッチング文やプリミティブ型の安全な変換を提案。</li><li>レコードの分解と再構築を簡潔に行う構文の設計課題などを議論した。</li></ul><p class="impact"><b>影響</b>Javaの言語進化に関心がある開発者は、提案された実験的機能の設計や課題を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>パターンマッチング</dt><dd>データの型や構造を照合し、一致した値を取り出すプログラミング機能。</dd><dt>プリミティブ型</dt><dd>数値や真偽値など、オブジェクトではない言語標準の基本的なデータ型。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/" target="_blank" rel="noopener noreferrer">Amazon RDSで停止時間を抑えた暗号化変更に対応</a></h3>
+<p class="orig">原題: Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-30</p>
+<ul class="points"><li>Blue/Green Deploymentsで異なるKMSキーへの暗号化変更が可能になった。</li><li>未暗号化DBの暗号化や暗号化キーの差し替え作業に利用できる。</li><li>AuroraおよびRDSの主要エンジンにおいて全リージョンで利用可能。</li></ul><p class="impact"><b>影響</b>対象DBの暗号化構成を変更したい管理者は、管理コンソール等から最小限の停止時間で移行できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Blue/Green Deployments</dt><dd>新旧2系統の環境を用意し、瞬時に切り替えて停止時間を抑える手法。</dd><dt>AWS KMS</dt><dd>データの暗号化に使う暗号鍵の作成や管理を行うAWSのサービス。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/" target="_blank" rel="noopener noreferrer">EC2がAMI許可設定で組織やOUの指定に対応</a></h3>
+<p class="orig">原題: Amazon EC2 supports Organizations and OUs in Allowed AMIs</p>
+<p class="src">出典: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/" target="_blank" rel="noopener noreferrer">AWS What&#39;s New</a> · 2026-12-30</p>
+<ul class="points"><li>AMIに組織パスを付与し、Allowed AMIsで組織やOU単位の許可設定が可能になりました。</li><li>アカウントを個別管理せず単一設定でガバナンスを適用でき、共有時もパスが保持されます。</li><li>すべてのAWSリージョンにおいて追加料金なしで利用可能です。</li></ul><p class="impact"><b>影響</b>AWSを利用する顧客は、AMIの利用許可設定をアカウントごとではなく組織単位で一括管理できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>AMI</dt><dd>Amazon EC2で仮想サーバーを起動するためのOSや設定情報を含むテンプレート。</dd><dt>OU</dt><dd>AWS Organizationsで複数のAWSアカウントをグループ化して管理する組織単位。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://www.itmedia.co.jp/news/article/2612/29/2000004459/" target="_blank" rel="noopener noreferrer">AIに1年間ECサイトを運営させる研究ベンチマークが発表</a></h3>
+<p class="orig">原題: AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も</p>
+<p class="src">出典: <a href="https://www.itmedia.co.jp/news/article/2612/29/2000004459/" target="_blank" rel="noopener noreferrer">ITmedia NEWS</a> · 2026-12-29</p>
+<ul class="points"><li>Alibabaなどの研究チームが、AIモデルの長期ビジネス運用能力を検証するベンチマークを開発しました。</li><li>18種類のAIに約235万円を与えた実験では、GPT-5.6 Solが資産を約14.3倍に増やし首位でした。</li><li>全90回の試行中10回で資金ショートによる破産が起きるなど、長期運用における脆さも判明しました。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>エスクロー</dt><dd>取引の安全性を高めるため、信頼できる第三者が代金を一時的に預かる決済の仕組み。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">小鵬汽車CEOが人型ロボットの利益が車を超えると予測</a></h3>
+<p class="orig">原題: XPeng CEO says humanoid robots could become more profitable than its cars</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-30</p>
+<ul class="points"><li>中国XPengのCEOが、3〜4年以内に人型ロボット事業の利益が自動車事業を上回るとの見方を示しました。</li><li>2027年1月に人型ロボット「IRON」の量産を開始し、まずは企業向けに展開する計画です。</li><li>自動運転技術の75%がロボットに転用可能で、AIやハードウェアを一体で開発しています。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>VLAシステム</dt><dd>視覚（Vision）、言語（Language）、行動（Action）を統合してロボットを制御するAIモデル。</dd></dl></details>
+</article>
+<article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer">NVIDIAが2026年に139件の投資に参加し影響力を拡大</a></h3>
+<p class="orig">原題: Nvidia’s biggest startup bets since 2023, from AI labs to robots</p>
+<p class="src">出典: <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer">TechCrunch</a> · 2026-12-30</p>
+<ul class="points"><li>NVIDIAは2026年に139件の投資に参加し、製品供給を超えてAIスタートアップへの出資を加速させました。</li><li>OpenAIやAnthropicの巨額調達に参画し、戦略的連携を通じて自社製AI基盤を広げています。</li><li>一方でCEOを巡る問題で株価が急落し、今後の投資活動については厳格に評価する姿勢を示しています。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>VC</dt><dd>高い成長が見込まれる未上場の新興企業に対して資金を出資する投資会社やファンドのこと。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2026-12-29/">← 2026-12-29</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（91）</summary><ul><li><a href="../2026-12-30/">2026-12-30</a></li><li><a href="../2026-12-29/">2026-12-29</a></li><li><a href="../2026-12-28/">2026-12-28</a></li><li><a href="../2026-12-27/">2026-12-27</a></li><li><a href="../2026-12-26/">2026-12-26</a></li><li><a href="../2026-12-25/">2026-12-25</a></li><li><a href="../2026-12-24/">2026-12-24</a></li><li><a href="../2026-12-23/">2026-12-23</a></li><li><a href="../2026-12-22/">2026-12-22</a></li><li><a href="../2026-12-21/">2026-12-21</a></li><li><a href="../2026-12-20/">2026-12-20</a></li><li><a href="../2026-12-19/">2026-12-19</a></li><li><a href="../2026-12-18/">2026-12-18</a></li><li><a href="../2026-12-17/">2026-12-17</a></li><li><a href="../2026-12-16/">2026-12-16</a></li><li><a href="../2026-12-15/">2026-12-15</a></li><li><a href="../2026-12-14/">2026-12-14</a></li><li><a href="../2026-12-13/">2026-12-13</a></li><li><a href="../2026-12-12/">2026-12-12</a></li><li><a href="../2026-12-11/">2026-12-11</a></li><li><a href="../2026-12-10/">2026-12-10</a></li><li><a href="../2026-12-09/">2026-12-09</a></li><li><a href="../2026-12-08/">2026-12-08</a></li><li><a href="../2026-12-07/">2026-12-07</a></li><li><a href="../2026-12-06/">2026-12-06</a></li><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>
