@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T23:52:38.973Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "source": "ITmedia NEWS",
+      "genre": "ai",
+      "publishedAt": "2026-12-29T22:29:31.000Z",
+      "summary": "Googleはサイバー攻撃を受け、主力AIモデル「Gemini 4」2種のコードが流出したと発表しました。攻撃者は従業員の認証情報の脆弱性を悪用してクラウドテスト環境へ侵入し、コードの複製を入手しました。流出コードに重みが含まれるかは未公表ですが、顧客データや学習データへの不正アクセスは確認されていません。",
+      "headline": "Googleへのサイバー攻撃でGemini 4のコードが流出",
+      "points": [
+        "Googleはサイバー攻撃を受け、主力AIモデル「Gemini 4」2種のコードが流出したと発表しました。",
+        "攻撃者は従業員の認証情報の脆弱性を悪用してクラウドテスト環境へ侵入し、コードの複製を入手しました。",
+        "流出コードに重みが含まれるかは未公表ですが、顧客データや学習データへの不正アクセスは確認されていません。"
+      ],
+      "impact": "一般ユーザーへの直接的な影響は確認されておらず、パスワード変更などの対応は求められていません。",
+      "glossary": [
+        {
+          "term": "重み",
+          "explanation": "AIモデルが学習を通じて獲得した、判断や推論の基準となる数値パラメータ。"
+        },
+        {
+          "term": "蒸留",
+          "explanation": "既存の大規模モデルの出力を教師データとして使い、同等性能の別モデルを育てる手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://github.com/Cloto-dev/CPersona",
+      "title": "GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T03:31:48.000Z",
+      "summary": "CPersonaはClaude Codeなどのクライアントでセッションをまたぐ記憶を保持できるMCPサーバーです。外部DBや生成AIを介さずローカルの単一SQLiteファイルに保存し、根拠を引用して回答します。ベクトル検索に加えて全文・キーワード検索を併用し、日本語やエラー文字列も正確に検索できます。",
+      "headline": "単一SQLiteファイルで長期記憶を管理するCPersonaが公開",
+      "points": [
+        "CPersonaはClaude Codeなどのクライアントでセッションをまたぐ記憶を保持できるMCPサーバーです。",
+        "外部DBや生成AIを介さずローカルの単一SQLiteファイルに保存し、根拠を引用して回答します。",
+        "ベクトル検索に加えて全文・キーワード検索を併用し、日本語やエラー文字列も正確に検索できます。"
+      ],
+      "impact": "コーディングエージェントにセッションをまたぐ記憶を持たせたい開発者が利用できます。",
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のツールやデータソースを安全に接続するための標準プロトコル。"
+        },
+        {
+          "term": "SQLite",
+          "explanation": "サーバーを介さず単一のファイルとして管理できる軽量な組み込み型リレーショナルデータベース。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://zenn.dev/lovebird/articles/52dc7876257710",
+      "title": "Claude Code の承認ボタンに張り付かないための設定3つ",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T09:09:46.000Z",
+      "summary": "拒否ルールによる保護、自動モードの活用、スマホ通知の連携という3つの手順が紹介されました。settings.jsonで.envなどを拒否設定した上で、AIが危険操作を止めるautoモードを活用します。2027年2月16日以降は古い版で確認画面が再発するため、2.1.345以降への更新が推奨されます。",
+      "headline": "Claude Codeの承認確認を減らす3つの設定方法が紹介",
+      "points": [
+        "拒否ルールによる保護、自動モードの活用、スマホ通知の連携という3つの手順が紹介されました。",
+        "settings.jsonで.envなどを拒否設定した上で、AIが危険操作を止めるautoモードを活用します。",
+        "2027年2月16日以降は古い版で確認画面が再発するため、2.1.345以降への更新が推奨されます。"
+      ],
+      "impact": "Claude Codeの承認回数を減らしたいPro以上の有料プラン利用者が設定できます。",
+      "glossary": [
+        {
+          "term": "自動モード",
+          "explanation": "AIが操作内容を自動的に監視し、危険と判断された処理だけを止める動作モード。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://qiita.com/joinclass/items/3dc1424dc799b72a3806",
+      "title": "mcp_tool フックの onFailure: block の使い方 — MCPサーバーが落ちたときに検査を抜けさせない設定とテスト",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T23:30:07.000Z",
+      "summary": "Claude CodeのフックでonFailure: blockを指定し、検査役が落ちた際に処理を止める方法が解説されました。社内の計画表更新などは通し、外部へのpushなど元に戻せない操作の前は検査失敗時に止める方針を示しています。設定の有効性を確かめるため、検査用サーバーを意図的に起動不可にして止まるかをテストする手順も紹介しています。",
+      "headline": "MCPツール検査失敗時に処理を止めるonFailure設定が紹介",
+      "points": [
+        "Claude CodeのフックでonFailure: blockを指定し、検査役が落ちた際に処理を止める方法が解説されました。",
+        "社内の計画表更新などは通し、外部へのpushなど元に戻せない操作の前は検査失敗時に止める方針を示しています。",
+        "設定の有効性を確かめるため、検査用サーバーを意図的に起動不可にして止まるかをテストする手順も紹介しています。"
+      ],
+      "impact": "Claude CodeとMCPサーバーで自動化を行う開発者が安全設計のために確認・設定できます。",
+      "glossary": [
+        {
+          "term": "fail-closed",
+          "explanation": "システム障害や検査エラーが発生した際に、安全を最優先して処理を遮断・停止する設計思想。"
+        },
+        {
+          "term": "フック",
+          "explanation": "プログラムの特定の処理が実行される前後に、独自のカスタム処理を割り込ませる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://qiita.com/NekoByte/items/8aa12be5a4ca4f977b20",
+      "title": "CLAUDE.md に書いておいて良かったこと 10 選",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T23:47:07.000Z",
+      "summary": "Claude Codeが参照する設定ファイルにプロジェクト固有の手順をまとめた体験が紹介されました。起動コマンドやテスト実行、コミット規則、エラー対処法など役立った10項目を記載しています。指示テンプレートやPR前チェックリストの明記により、やり直しやレビュー指摘を削減できました。",
+      "headline": "CLAUDE.mdに記載して開発効率を高めた10の項目を公開",
+      "points": [
+        "Claude Codeが参照する設定ファイルにプロジェクト固有の手順をまとめた体験が紹介されました。",
+        "起動コマンドやテスト実行、コミット規則、エラー対処法など役立った10項目を記載しています。",
+        "指示テンプレートやPR前チェックリストの明記により、やり直しやレビュー指摘を削減できました。"
+      ],
+      "impact": "Claude Codeを開発に導入する利用者は、設定ファイルに手順や規則を書くことで作業を効率化できます。",
+      "glossary": [
+        {
+          "term": "CLAUDE.md",
+          "explanation": "Claude Codeがプロジェクト固有の指示や文脈を参照するためのMarkdown設定ファイル。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/office_canard/articles/4f6429816b3988",
+      "title": "長いスクショをClaudeに渡すと、文字は何pxになるのか",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T09:27:40.000Z",
+      "summary": "Claudeの仕様により長辺上限を超える画像は縮小され、文字の判読が難しくなる現象を計算しました。長辺上限はClaude 4.7以降が2,576px、それ以前のモデルが1,568pxと規定されています。画像を行間で複数枚に分割して送ることで縮小を抑え、文字の解像度を維持できるとしています。",
+      "headline": "Claudeに渡す縦長スクショの縮小挙動と分割による対策を検証",
+      "points": [
+        "Claudeの仕様により長辺上限を超える画像は縮小され、文字の判読が難しくなる現象を計算しました。",
+        "長辺上限はClaude 4.7以降が2,576px、それ以前のモデルが1,568pxと規定されています。",
+        "画像を行間で複数枚に分割して送ることで縮小を抑え、文字の解像度を維持できるとしています。"
+      ],
+      "impact": "Claudeに長い画像を読み取らせたい開発者は、文字潰れを防ぐために画像の事前分割を検討できます。",
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "AIモデルがテキストや画像を処理する際に扱うデータの最小基本単位。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/ryoitabashi/articles/paid-api-block-at-request-builder",
+      "title": "有料APIを呼ばせないなら、要求を組み立てる場所で止める",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T13:55:05.000Z",
+      "summary": "定期実行内で有料の検索APIが意図せず呼ばれるのを防ぐため、要求を組み立てる共通関数で拒否しました。拒否時にTOOL_DENYを投げることで、代替AIへの自動フォールバックによる意図しない呼び出しも阻止します。調査結果は外部ファイル経由で受け取る方式に変更し、条件を満たさない場合は処理を保留にします。",
+      "headline": "OSSのShellyで有料APIの誤呼出を防ぐ要求遮断設計を実装",
+      "points": [
+        "定期実行内で有料の検索APIが意図せず呼ばれるのを防ぐため、要求を組み立てる共通関数で拒否しました。",
+        "拒否時にTOOL_DENYを投げることで、代替AIへの自動フォールバックによる意図しない呼び出しも阻止します。",
+        "調査結果は外部ファイル経由で受け取る方式に変更し、条件を満たさない場合は処理を保留にします。"
+      ],
+      "impact": "Shellyの開発や運用に関わる人は、有料APIの呼び出しを遮断しファイル入力方式に移行できます。",
+      "glossary": [
+        {
+          "term": "フォールバック",
+          "explanation": "システムでエラーが起きた際に、代替の機能に自動で切り替えて処理を継続する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/lumiogames/articles/2026-12-nano-banana-3",
+      "title": "Nano Banana 3のゲームUI実機検証：RGBA透過81.27%・2K分離SVGと月$100 API枠",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T13:47:53.000Z",
+      "summary": "2026年12月に公開された同モデルを用い、ゲームUI制作における4つの工程を実機で検証しました。周囲を維持した局所編集やHUD除去、透過率81.27%のPNG切り出し、レイヤー分離SVG出力を確認しました。Google AI Ultra契約に付帯する月100ドルのクレジットをAPI呼び出しに充当できることも示されました。",
+      "headline": "Googleの画像生成モデルNano Banana 3の実機UI検証が公開",
+      "points": [
+        "2026年12月に公開された同モデルを用い、ゲームUI制作における4つの工程を実機で検証しました。",
+        "周囲を維持した局所編集やHUD除去、透過率81.27%のPNG切り出し、レイヤー分離SVG出力を確認しました。",
+        "Google AI Ultra契約に付帯する月100ドルのクレジットをAPI呼び出しに充当できることも示されました。"
+      ],
+      "impact": "ゲームUI制作に画像生成AIを導入したい開発者は、実制作での透過素材やSVG出力の適用性を検討できます。",
+      "glossary": [
+        {
+          "term": "RGBA",
+          "explanation": "赤・緑・青の光の三原色に、透明度を表すアルファ値を加えた色の表現形式。"
+        },
+        {
+          "term": "SVG",
+          "explanation": "拡大や縮小をしても画質が劣化しない、XML形式で記述されるベクター画像規格。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://qiita.com/beatapi/items/9a74fd4cdd5f01d1577a",
+      "title": "2027年版マルチモーダルAPI完全設計図：1キーでテキスト・透過画像・4K動画・48kHz音楽を統合",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T23:32:44.000Z",
+      "summary": "1本のAPIキーでテキストから画像、動画、音楽までを非同期実行できます。4層構成で各モデルの利用や、要件に応じた損益分岐点の自動切替を実装しています。",
+      "headline": "BeatAPIによるマルチモーダル統合設計図が公開された",
+      "points": [
+        "1本のAPIキーでテキストから画像、動画、音楽までを非同期実行できます。",
+        "4層構成で各モデルの利用や、要件に応じた損益分岐点の自動切替を実装しています。"
+      ],
+      "impact": "個人開発者や制作チームは、単一のAPIキーで複数モデルを統合したパイプラインを構築できます。",
+      "glossary": [
+        {
+          "term": "マルチモーダル",
+          "explanation": "テキスト、画像、音声など異なる種類の情報を同時に扱う技術のこと。"
+        },
+        {
+          "term": "冪等性",
+          "explanation": "同じ操作を何度繰り返しても、得られる結果が同一である性質のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://qiita.com/keiji_ai_japan/items/4ae697350048f109c133",
+      "title": "臨床試験文書の作成AIをつくる：RAG、ファインチューニング、エージェント型ワークフロー",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T23:31:22.000Z",
+      "summary": "臨床文書の作成に向け、検索や領域特化モデル、エージェント型ワークフローの研究を振り返っています。100万件超の試験概要で学習したモデルや長い文書向けのエージェント構成が紹介されています。",
+      "headline": "臨床試験文書作成AIを支える研究の変遷が紹介された",
+      "points": [
+        "臨床文書の作成に向け、検索や領域特化モデル、エージェント型ワークフローの研究を振り返っています。",
+        "100万件超の試験概要で学習したモデルや長い文書向けのエージェント構成が紹介されています。"
+      ],
+      "glossary": [
+        {
+          "term": "RAG",
+          "explanation": "外部の文書や情報を検索し、その内容を踏まえて回答を生成する手法。"
+        },
+        {
+          "term": "ファインチューニング",
+          "explanation": "学習済みモデルに追加のデータを学習させ、特定用途向けに調整すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T19:26:23.000Z",
+      "summary": "配車担当者がSQL不要で、稼働データから平易な言葉を使い60秒未満で回答を得られるようになりました。FastMCPとClaudeを使い、運用の可視化やドライバーの評価管理を行っています。",
+      "headline": "SenpexがAWS上に物流向けMCPサーバーを構築した",
+      "points": [
+        "配車担当者がSQL不要で、稼働データから平易な言葉を使い60秒未満で回答を得られるようになりました。",
+        "FastMCPとClaudeを使い、運用の可視化やドライバーの評価管理を行っています。"
+      ],
+      "glossary": [
+        {
+          "term": "MCP",
+          "explanation": "AIモデルと外部のデータやツールを安全に接続するための標準仕様。"
+        },
+        {
+          "term": "SLA",
+          "explanation": "サービスの提供者が契約者に対して保証する品質や水準の基準のこと。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "source": "AWS 機械学習ブログ",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T23:30:18.000Z",
+      "summary": "HyperPodクラスター上で、モデルやトラフィックに応じた最適な設定を自動で検証できます。最適化設定をベンチマークし、KubernetesのマニフェストをS3に保存します。利用にはクラスターごとにCloudFormationスタックの初回設定が必要です。",
+      "headline": "SageMakerの推論推奨機能がHyperPodに対応した",
+      "points": [
+        "HyperPodクラスター上で、モデルやトラフィックに応じた最適な設定を自動で検証できます。",
+        "最適化設定をベンチマークし、KubernetesのマニフェストをS3に保存します。",
+        "利用にはクラスターごとにCloudFormationスタックの初回設定が必要です。"
+      ],
+      "impact": "HyperPod利用者は、推奨ジョブを実行して最適な推論設定やデプロイ用ファイルを生成できます。",
+      "glossary": [
+        {
+          "term": "テンソル並列",
+          "explanation": "1つの巨大なモデルの計算処理を複数のGPUに分割して実行する手法。"
+        },
+        {
+          "term": "投機的デコーディング",
+          "explanation": "小規模モデルで事前に生成した候補を検証し、推論処理を高速化する手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
+      "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T12:35:21.000Z",
+      "summary": "AIを用いたE2Eテストの操作や判定について20件の依頼で精度と速度を検証しました。バグを仕込んだ12件はすべて検出され、誤って成功したケースはゼロでした。20件同時依頼では毎回AIに頼むと結果まで平均90.35秒を要しました。",
+      "headline": "AIを活用したE2Eテストの不具合検出精度と処理効率の検証結果が公開された",
+      "points": [
+        "AIを用いたE2Eテストの操作や判定について20件の依頼で精度と速度を検証しました。",
+        "バグを仕込んだ12件はすべて検出され、誤って成功したケースはゼロでした。",
+        "20件同時依頼では毎回AIに頼むと結果まで平均90.35秒を要しました。"
+      ],
+      "impact": "Playwrightやe2eを使う開発者は、公開されたe2e-analyzer 0.2.0で診断機能を利用できます。",
+      "glossary": [
+        {
+          "term": "E2Eテスト",
+          "explanation": "システム全体がユーザーの操作通りに正しく動くか検証するテスト。"
+        },
+        {
+          "term": "Playwright",
+          "explanation": "ブラウザ操作を自動化し、Webアプリの検証を行うテストツール。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://zenn.dev/ut42tech/articles/ut42tech-vuefes-japan-2026",
+      "title": "Vue Fes Japan 2026に長崎から参加してきました！",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-30T14:35:56.000Z",
+      "summary": "長崎の大学院生が学生支援制度を活用してVue Fes Japan 2026に参加しました。最新のHTMLやCSS、UIアニメーション、WebXRなどのセッションを聴講しました。学生支援制度ではチケット提供に加え交通費や宿泊費が上限3万円まで補助されました。",
+      "headline": "大学院生が学生支援制度を利用してVue Fes Japan 2026に参加した",
+      "points": [
+        "長崎の大学院生が学生支援制度を活用してVue Fes Japan 2026に参加しました。",
+        "最新のHTMLやCSS、UIアニメーション、WebXRなどのセッションを聴講しました。",
+        "学生支援制度ではチケット提供に加え交通費や宿泊費が上限3万円まで補助されました。"
+      ],
+      "impact": "地方在住の学生は、東京でのカンファレンス参加にあたり学生支援制度の利用を検討できます。",
+      "glossary": [
+        {
+          "term": "WebXR",
+          "explanation": "Webブラウザ上でVRやARなどのXR体験を実現するための標準仕様。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://zenn.dev/shvalin/articles/80a6f3b7bfa9e1",
+      "title": "Vue Fes Japan 2026参加記",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-30T14:32:56.000Z",
+      "summary": "九州大学大学院生が学生支援制度を利用してVue Fes Japan 2026に参加しました。キーノートではAI時代におけるツールの設計思想の変化などが語られました。支援制度によりチケット提供や昼食に加え、交通費・宿泊費が最大3万円補助されました。",
+      "headline": "九州大学院生が学生支援制度を活用しVue Fes Japan 2026に参加した",
+      "points": [
+        "九州大学大学院生が学生支援制度を利用してVue Fes Japan 2026に参加しました。",
+        "キーノートではAI時代におけるツールの設計思想の変化などが語られました。",
+        "支援制度によりチケット提供や昼食に加え、交通費・宿泊費が最大3万円補助されました。"
+      ],
+      "glossary": [
+        {
+          "term": "キーノート",
+          "explanation": "カンファレンスなどの冒頭で行われる、全体の基調となる重要な講演。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/koseeee_27/articles/vuefes-2026-student-report",
+      "title": "Vue Fes Japan 2026 学生支援参加レポート",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2026-12-30T08:27:59.000Z",
+      "summary": "近畿大学の学生が学生支援制度を利用してVue Fes Japan 2026に参加しました。キーノートの同時翻訳やAstroをRustで書き直した経緯のセッションを聴講しました。ランチ会や懇親会を通じてOSS開発者らと直接意見を交わしました。",
+      "headline": "近畿大生が学生支援制度を利用してVue Fes Japan 2026に参加した",
+      "points": [
+        "近畿大学の学生が学生支援制度を利用してVue Fes Japan 2026に参加しました。",
+        "キーノートの同時翻訳やAstroをRustで書き直した経緯のセッションを聴講しました。",
+        "ランチ会や懇親会を通じてOSS開発者らと直接意見を交わしました。"
+      ],
+      "glossary": [
+        {
+          "term": "OSS",
+          "explanation": "ソースコードが一般に公開され、改変や再配布が可能なソフトウェア。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "source": "ITmedia NEWS",
+      "genre": "infra",
+      "publishedAt": "2026-12-30T03:00:00.000Z",
+      "summary": "ルール大学ボーフムなどの研究者がツールを用いて103サイトを検証したところ、WebAuthnの安全基準を満たすサイトは皆無でした。103サイト中18サイトで緊急、53サイトで重要な脆弱性があり、暗号署名未検証による不正ログインが可能なサイトもありました。パスキー登録時に本人確認を求めたのは208サイト中34％のみで、削除機能不備や鍵の重複を悪用される脆弱性も見つかりました。",
+      "headline": "独大学がパスキー対応103サイトを検証し全サイトで基準不適合が判明",
+      "points": [
+        "ルール大学ボーフムなどの研究者がツールを用いて103サイトを検証したところ、WebAuthnの安全基準を満たすサイトは皆無でした。",
+        "103サイト中18サイトで緊急、53サイトで重要な脆弱性があり、暗号署名未検証による不正ログインが可能なサイトもありました。",
+        "パスキー登録時に本人確認を求めたのは208サイト中34％のみで、削除機能不備や鍵の重複を悪用される脆弱性も見つかりました。"
+      ],
+      "impact": "パスキーを導入するサイト運営者は、WebAuthn基準の遵守や署名検証など実装体制を見直す必要があります。",
+      "glossary": [
+        {
+          "term": "WebAuthn",
+          "explanation": "ウェブブラウザでパスワードを使わずに公開鍵認証を行うための標準規格。"
+        },
+        {
+          "term": "パスキー",
+          "explanation": "パスワードの代わりに端末の生体認証などを利用して安全にログインする認証技術。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://japan.cnet.com/article/35257133/",
+      "title": "Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性 報告当日に修正",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-29T23:48:13.000Z",
+      "summary": "ウィーン工科大学の学生2人がStarlinkのアンテナ端末に触れずに制御を完全に奪える脆弱性を発見しました。端末が接続されたローカルネットワークへのアクセスで攻撃可能でしたが、報告当日の2026年3月に修正されました。学生2人はStarlinkから報奨金を受け取り、現在も端末のセキュリティ向上に協力しています。",
+      "headline": "Starlink端末を遠隔で乗っ取れる脆弱性が報告当日に修正",
+      "points": [
+        "ウィーン工科大学の学生2人がStarlinkのアンテナ端末に触れずに制御を完全に奪える脆弱性を発見しました。",
+        "端末が接続されたローカルネットワークへのアクセスで攻撃可能でしたが、報告当日の2026年3月に修正されました。",
+        "学生2人はStarlinkから報奨金を受け取り、現在も端末のセキュリティ向上に協力しています。"
+      ],
+      "glossary": [
+        {
+          "term": "ローカルネットワーク",
+          "explanation": "自宅や社内など、限られた同一エリア内の機器同士を接続する通信網。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/",
+      "title": "NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "tech",
+      "publishedAt": "2026-12-30T07:44:54.000Z",
+      "summary": "CUDAで記述された実験的Cコンパイラ「gpucc」が、コンパイル工程の大半をGPU上で並列処理することに成功しました。RTX 3090を使いLinux 6.12.6のソース約146万行を567ミリ秒でコンパイルしGCCの約49倍高速化しました。一方で生成コードの実行性能はGCCより劣り、リンク処理はCPUが担うなどの制約も存在します。",
+      "headline": "GPUを活用してLinuxカーネルを0.57秒でビルドする技術が登場",
+      "points": [
+        "CUDAで記述された実験的Cコンパイラ「gpucc」が、コンパイル工程の大半をGPU上で並列処理することに成功しました。",
+        "RTX 3090を使いLinux 6.12.6のソース約146万行を567ミリ秒でコンパイルしGCCの約49倍高速化しました。",
+        "一方で生成コードの実行性能はGCCより劣り、リンク処理はCPUが担うなどの制約も存在します。"
+      ],
+      "glossary": [
+        {
+          "term": "コンパイル",
+          "explanation": "人間が書いたプログラムのソースコードを、機械が実行可能な形式に変換する処理。"
+        },
+        {
+          "term": "CUDA",
+          "explanation": "NVIDIAが提供する、GPUを汎用的な計算処理に活用するための並列計算プラットフォーム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 20,
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "source": "TechCrunch",
+      "genre": "tech",
+      "publishedAt": "2026-12-30T16:45:00.000Z",
+      "summary": "深部掘削などの技術革新により、AIデータセンターの電力需要を背景として地熱発電が注目を集めています。Fervo EnergyはIPOで約20億ドルを調達し、Googleなどから120億ドルの受注残を抱えています。Mazama Energyなどは400度超の高温岩体に対応するため、二酸化炭素を用いたドリル冷却技術を開発しています。",
+      "headline": "地熱発電技術の進化により米スタートアップの事業拡大が進展",
+      "points": [
+        "深部掘削などの技術革新により、AIデータセンターの電力需要を背景として地熱発電が注目を集めています。",
+        "Fervo EnergyはIPOで約20億ドルを調達し、Googleなどから120億ドルの受注残を抱えています。",
+        "Mazama Energyなどは400度超の高温岩体に対応するため、二酸化炭素を用いたドリル冷却技術を開発しています。"
+      ],
+      "glossary": [
+        {
+          "term": "超臨界水",
+          "explanation": "高温高圧下で気体と液体の両方の特徴を併せ持ち、高い熱エネルギーを保持できる状態の水。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 106,
+    "shortlisted": 78,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 36123,
+    "outputTokens": 14214
+  },
+  "offline": false
+}
