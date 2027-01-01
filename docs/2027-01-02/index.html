@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>テックニュース 2027-01-02</title>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--text:#1c2430;--muted:#5c6776;--line:#e1e5eb;
+  --accent:#2457d6;--accent-soft:#e8eefc;--warn-bg:#fff4d6;--warn-text:#6b4e00;
+  --impact-bg:#eef6ee;--impact-text:#245a2a;
+  --g-ai:#7c4dff;--g-backend:#0f9d8a;--g-frontend:#e8710a;--g-infra:#1a73e8;--g-tech:#d6336c;--g-other:#6b7686;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11151b;--surface:#1a2029;--text:#e6eaf0;--muted:#9aa5b4;--line:#2b3442;
+    --accent:#7aa2ff;--accent-soft:#1f2b47;--warn-bg:#3a2f10;--warn-text:#f0d58a;
+    --impact-bg:#1c2e1f;--impact-text:#a8d8ad;
+    --g-ai:#b39dff;--g-backend:#4fd1bd;--g-frontend:#ffa94d;--g-infra:#7aa2ff;--g-tech:#ff8fb8;--g-other:#9aa5b4;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 4px}
+h1{font-size:1.25rem;margin:0;letter-spacing:.02em}
+.date{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.meta{margin:6px 0 0;font-size:.78rem;color:var(--muted)}
+.notice{margin:12px 0 0;padding:8px 12px;border-radius:8px;background:var(--warn-bg);color:var(--warn-text);font-size:.85rem}
+.tabs{display:none;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  margin:12px -16px 0;padding:0 16px;gap:4px;overflow-x:auto;scrollbar-width:none}
+.js .tabs{display:flex}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;color:var(--muted);font:inherit;font-size:.92rem;font-weight:600;
+  padding:12px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.tab .n{font-weight:400;font-size:.8rem;margin-left:4px}
+.panel{padding:8px 0 4px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1rem;margin:20px 0 0;color:var(--muted)}
+.js .panel>h2{display:none}
+.card{--gc:var(--g-other);background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gc);border-radius:12px;padding:14px 16px;margin:12px 0}
+.g-ai{--gc:var(--g-ai)}.g-backend{--gc:var(--g-backend)}.g-frontend{--gc:var(--g-frontend)}.g-infra{--gc:var(--g-infra)}.g-tech{--gc:var(--g-tech)}.g-other{--gc:var(--g-other)}
+.badge{display:inline-block;margin:0 0 6px;padding:1px 9px;border-radius:999px;border:1px solid var(--gc);color:var(--gc);font-size:.74rem;font-weight:700}
+.card h3{font-size:1.08rem;line-height:1.5;margin:0 0 4px}
+.card h3 a{text-decoration:none;color:var(--text)}
+.card h3 a:hover{color:var(--accent);text-decoration:underline}
+.orig{margin:0 0 8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+.src{margin:0 0 8px;font-size:.78rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:.72rem}
+.points{margin:8px 0 0;padding-left:1.2em}
+.points li{margin:3px 0}
+.points li::marker{color:var(--gc)}
+.impact{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--impact-bg);color:var(--impact-text);font-size:.9rem;line-height:1.6}
+.impact b{margin-right:6px}
+.summary{margin:0}
+.top3>h2{font-size:.95rem;margin:0 0 4px;color:var(--muted);letter-spacing:.04em}
+.top3 .card{padding:16px 18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.top3 .card h3{font-size:1.12rem}
+.top3 .num{display:inline-block;margin-right:8px;color:var(--gc);font-weight:800}
+.more{display:inline-block;margin-top:8px;font-size:.82rem}
+details.gloss{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:.88rem}
+details.gloss summary{cursor:pointer;color:var(--muted);font-weight:600}
+details.gloss dl{margin:8px 0 0}
+details.gloss dt{font-weight:700;margin-top:6px}
+details.gloss dd{margin:0;color:var(--muted)}
+.empty{color:var(--muted);padding:24px 0}
+footer{margin:28px 0 48px;padding-top:16px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.pager span{visibility:hidden}
+.archive summary{cursor:pointer}
+.archive ul{columns:2;padding-left:18px;margin:8px 0 0}
+.fine{font-size:.76rem;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>毎朝のテックニュース</h1>
+<p class="date">2027年1月2日(土)</p>
+<p class="meta">更新 2027-01-02 07:46 · 取得ソース 23/23 · 選定 20件（候補 71件） · LLM 費用 0円（Gemini 無料枠）</p>
+
+<nav class="tabs" role="tablist" aria-label="ジャンル"><button class="tab" role="tab" type="button" data-tab="top" aria-selected="false" aria-controls="panel-top">注目<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="ai" aria-selected="false" aria-controls="panel-ai">AI<span class="n">13</span></button><button class="tab" role="tab" type="button" data-tab="frontend" aria-selected="false" aria-controls="panel-frontend">フロントエンド<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="infra" aria-selected="false" aria-controls="panel-infra">インフラ<span class="n">3</span></button><button class="tab" role="tab" type="button" data-tab="tech" aria-selected="false" aria-controls="panel-tech">テック<span class="n">1</span></button></nav>
+</header>
+<main>
+<section class="panel top3" id="panel-top" role="tabpanel"><h2>今日の注目 3選</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">1</span><a href="https://qiita.com/lhjjjk4/items/a42c778a5ef57b6a6f5c" target="_blank" rel="noopener noreferrer">Anthropicの誤送信謝罪やOpenAIの論文など最新AI動向が公開</a></h3>
+<p class="orig">原題: AI日報 2027年1月2日版：Anthropicがデータ誤送信を謝罪、OpenAIが数学論文55編を公開、River AIの2.66T基盤モデル</p>
+<p class="src">出典: <a href="https://qiita.com/lhjjjk4/items/a42c778a5ef57b6a6f5c" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>AnthropicはClaudeのタイトルなどを約2年半にわたりSiftへ意図せず送信していたと公表しました。</li><li>OpenAIはAI生成の数学・物理論文55編を公開し、機械検証の通過は約42％で査読未了と注記しました。</li><li>River AIは約2.66兆パラメータのオープンウェイトモデル「River-1-Base」を公開しました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>オープンウェイト</dt><dd>モデルの重みパラメータが公開され、外部の開発者が直接利用や追加学習できる状態のこと。</dd><dt>機械検証</dt><dd>コンピュータ上の証明支援ツール等を用い、論理や証明の正しさを自動的に検証すること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">2</span><a href="https://www.docker.com/ja-jp/blog/best-tools-claude-code/" target="_blank" rel="noopener noreferrer">DockerがClaude Codeと連携する推奨ツール6選を解説</a></h3>
+<p class="orig">原題: Claude Codeと組み合わせるおすすめツール6選 | Docker</p>
+<p class="src">出典: <a href="https://www.docker.com/ja-jp/blog/best-tools-claude-code/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2027-01-01</p>
+<ul class="points"><li>Docker Sandboxesなどのツールを使い、承認確認の省略や作業精度向上を図る構成が紹介されました。</li><li>SandboxesはmicroVMで動作し、ホスト環境から分離して安全に自動実行を行えます。</li><li>Cloud Sandboxes向けに250ドルの無料クレジット提供が2027年1月31日まで延長されました。</li></ul><p class="impact"><b>影響</b>Claude Code利用者は、Docker Sandboxes等を導入することで承認確認なしの安全な実行環境を利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>microVM</dt><dd>起動が高速で軽量でありながら、独立したOSカーネルにより高い分離性と安全性を保つ仮想マシン。</dd><dt>MCP</dt><dd>AIモデルが外部のツールやデータソースと標準化された手順で安全に連携するための仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><span class="num">3</span><a href="https://zenn.dev/mtk0/articles/claude-code-pm-multi-session" target="_blank" rel="noopener noreferrer">複数AIセッションを束ねるPMエージェントの運用事例が公開</a></h3>
+<p class="orig">原題: Claude CodeやCodexなどの大量のセッションをまとめて管理するPMエージェントを置いてみた</p>
+<p class="src">出典: <a href="https://zenn.dev/mtk0/articles/claude-code-pm-multi-session" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>多数のAIセッションを巡回する負担を減らすため、全体調整を担うPM役エージェントを導入しました。</li><li>PM・タスカー・ワーカーの3階層に分け、タスク配分や進捗管理、事前の品質チェックを代行させています。</li><li>CodexやローカルLLMなど異なるツールのセッションも、共有ファイルを介して一括管理しています。</li></ul><p class="impact"><b>影響</b>複数ツールを並行利用し自前で品質管理をしたい開発者は、PMエージェントを導入した一括管理を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>エージェント</dt><dd>与えられた目標に向けて自律的に状況を把握し、タスクの計画やツールの実行を行うAIシステム。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-ai" role="tabpanel"><h2>AI</h2><article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/lhjjjk4/items/a42c778a5ef57b6a6f5c" target="_blank" rel="noopener noreferrer">Anthropicの誤送信謝罪やOpenAIの論文など最新AI動向が公開</a></h3>
+<p class="orig">原題: AI日報 2027年1月2日版：Anthropicがデータ誤送信を謝罪、OpenAIが数学論文55編を公開、River AIの2.66T基盤モデル</p>
+<p class="src">出典: <a href="https://qiita.com/lhjjjk4/items/a42c778a5ef57b6a6f5c" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>AnthropicはClaudeのタイトルなどを約2年半にわたりSiftへ意図せず送信していたと公表しました。</li><li>OpenAIはAI生成の数学・物理論文55編を公開し、機械検証の通過は約42％で査読未了と注記しました。</li><li>River AIは約2.66兆パラメータのオープンウェイトモデル「River-1-Base」を公開しました。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>オープンウェイト</dt><dd>モデルの重みパラメータが公開され、外部の開発者が直接利用や追加学習できる状態のこと。</dd><dt>機械検証</dt><dd>コンピュータ上の証明支援ツール等を用い、論理や証明の正しさを自動的に検証すること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://www.docker.com/ja-jp/blog/best-tools-claude-code/" target="_blank" rel="noopener noreferrer">DockerがClaude Codeと連携する推奨ツール6選を解説</a></h3>
+<p class="orig">原題: Claude Codeと組み合わせるおすすめツール6選 | Docker</p>
+<p class="src">出典: <a href="https://www.docker.com/ja-jp/blog/best-tools-claude-code/" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2027-01-01</p>
+<ul class="points"><li>Docker Sandboxesなどのツールを使い、承認確認の省略や作業精度向上を図る構成が紹介されました。</li><li>SandboxesはmicroVMで動作し、ホスト環境から分離して安全に自動実行を行えます。</li><li>Cloud Sandboxes向けに250ドルの無料クレジット提供が2027年1月31日まで延長されました。</li></ul><p class="impact"><b>影響</b>Claude Code利用者は、Docker Sandboxes等を導入することで承認確認なしの安全な実行環境を利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>microVM</dt><dd>起動が高速で軽量でありながら、独立したOSカーネルにより高い分離性と安全性を保つ仮想マシン。</dd><dt>MCP</dt><dd>AIモデルが外部のツールやデータソースと標準化された手順で安全に連携するための仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/mtk0/articles/claude-code-pm-multi-session" target="_blank" rel="noopener noreferrer">複数AIセッションを束ねるPMエージェントの運用事例が公開</a></h3>
+<p class="orig">原題: Claude CodeやCodexなどの大量のセッションをまとめて管理するPMエージェントを置いてみた</p>
+<p class="src">出典: <a href="https://zenn.dev/mtk0/articles/claude-code-pm-multi-session" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>多数のAIセッションを巡回する負担を減らすため、全体調整を担うPM役エージェントを導入しました。</li><li>PM・タスカー・ワーカーの3階層に分け、タスク配分や進捗管理、事前の品質チェックを代行させています。</li><li>CodexやローカルLLMなど異なるツールのセッションも、共有ファイルを介して一括管理しています。</li></ul><p class="impact"><b>影響</b>複数ツールを並行利用し自前で品質管理をしたい開発者は、PMエージェントを導入した一括管理を検討できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>エージェント</dt><dd>与えられた目標に向けて自律的に状況を把握し、タスクの計画やツールの実行を行うAIシステム。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/bytekiln/articles/e1ee74c1923306" target="_blank" rel="noopener noreferrer">Claude Codeの作業再開をフックとファイルで自動化する手法が公開</a></h3>
+<p class="orig">原題: Claude Code の作業を途中から再開する：tasks.md と2つの hook</p>
+<p class="src">出典: <a href="https://zenn.dev/bytekiln/articles/e1ee74c1923306" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>会話ではなくファイルに作業状況を記録し、中断後もスムーズに再開できる仕組みを提案しています。</li><li>SessionStartフックで現在地を自動読込し、Stopフックで更新漏れを検知して作業停止を防ぎます。</li><li>完了タスクを別ファイルに移して読み込み量を抑え、フックの無限ループを防ぐ仕組みを設けています。</li></ul><p class="impact"><b>影響</b>Claude Codeを長期間使う開発者は、設定ファイルに2つのフックを登録して作業状態の引き継ぎを自動化できます。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>フック</dt><dd>特定のイベントが発生したタイミングで、あらかじめ設定した処理を自動的に実行させる仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/wireharbor/articles/ai-agent-rule-budget-architecture" target="_blank" rel="noopener noreferrer">AIルールの肥大化を防ぐ3層分割とCIガードの設計手法が公開</a></h3>
+<p class="orig">原題: CLAUDE.md が 500 行を超えて AI が守らなくなった話 — ルール分割とコンテキスト予算の設計</p>
+<p class="src">出典: <a href="https://zenn.dev/wireharbor/articles/ai-agent-rule-budget-architecture" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>肥大化したルールを常時コア、トリガー索引、遅延ロードPlaybookの3層に分割します。</li><li>プラットフォームの合算上限32KB等に対応し、無言の切り捨てや遵守率低下を防ぎます。</li><li>単一正本からの自動同期や生成物の単独コミット禁止など、4つのCIストッパーを導入します。</li></ul><p class="impact"><b>影響</b>AIコーディングツールを運用する開発者は、ルールの階層化とサイズ検証の導入を検討する必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>コンテキスト</dt><dd>AIが一度の処理で把握・参照できるテキスト情報や文脈のこと。</dd><dt>pre-commit</dt><dd>Gitでコミットを実行する直前にスクリプトを自動実行する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/ai_shihan/articles/6a7aaeb1883c5a" target="_blank" rel="noopener noreferrer">JSのreplaceで意図せず文字列が展開される問題と対策が判明</a></h3>
+<p class="orig">原題: AIが手順書に数行足したら、後ろの41行が途中にも複製された —— replace の置換文字列は $&#39; を展開する</p>
+<p class="src">出典: <a href="https://zenn.dev/ai_shihan/articles/6a7aaeb1883c5a" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>replaceの第2引数に文字列を渡すと、「$&#39;」などが特殊記号として展開されます。</li><li>シェルコマンド等の挿入時に後続文章が複製される事故は、置換文字列を関数で返すと回避できます。</li><li>意図しない展開を防ぐため、挿入後にgit diff --statで行数を確認することが推奨されています。</li></ul><p class="impact"><b>影響</b>文字列置換を行う開発者は、置換処理を関数で実装し変更後の差分行数を確認する必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>正規表現</dt><dd>文字列のパターンを記号を用いて表現し、検索や置換を行う手法。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/lightx/articles/ai-nextjs-typescript-development" target="_blank" rel="noopener noreferrer">AI駆動開発でNext.jsとTSを安全に扱うルールが提示</a></h3>
+<p class="orig">原題: AI駆動開発でNext.jsとTypeScriptを安全に扱うための最低限のルール</p>
+<p class="src">出典: <a href="https://zenn.dev/lightx/articles/ai-nextjs-typescript-development" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>プロンプトでバージョンやServer Componentsの境界などの制約を事前に明確に伝えます。</li><li>型の曖昧化を防ぐため、tsconfig.jsonの厳格化やZodによる実行時検証を徹底します。</li><li>変更範囲をファイル単位に絞り、差分確認やテスト・ビルドコマンドの検証とセットで進めます。</li></ul><p class="impact"><b>影響</b>AIを活用して開発するエンジニアは、プロンプトへの制約提示や実行時の型検証を取り入れる必要があります。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Server Components</dt><dd>サーバー側でのみ描画処理を行い、クライアントのJS負荷を抑える仕組み。</dd><dt>Zod</dt><dd>TypeScriptと連携し、実行時にデータの構造や型を検証するライブラリ。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/t_tokunaga/articles/2027-01-01-ai-model-stack-cost-breakdown-2026-12" target="_blank" rel="noopener noreferrer">個人開発者が2026年12月のAI利用量をAPI料金へ換算</a></h3>
+<p class="orig">原題: 個人開発のAI利用構成と2026年12月の利用額をAPI換算する</p>
+<p class="src">出典: <a href="https://zenn.dev/t_tokunaga/articles/2027-01-01-ai-model-stack-cost-breakdown-2026-12" target="_blank" rel="noopener noreferrer">Zenn（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>サブスク月額計39,720円に対し、総利用量約910.36億トークンのAPI参考換算は18,746.92ドルでした。</li><li>利用量の内訳はCodexが約741億トークン、Claude Codeが約170億トークンを占めました。</li><li>比較用月額270.80ドルに対し、API参考換算額と比べて約98.56%OFF相当となります。</li></ul>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>トークン</dt><dd>AIがテキストを処理する際の最小単位となる文字や単語のまとまり。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/yanstd888/items/06ab2d6fdd0597db0ea5" target="_blank" rel="noopener noreferrer">Go製LLMゲートウェイ9RouterXの導入手順と比較が公開</a></h3>
+<p class="orig">原題: Go 製セルフホスト LLM ゲートウェイ 9RouterX を試す：導入手順と 9Router・OmniRoute・Magpie との比較</p>
+<p class="src">出典: <a href="https://qiita.com/yanstd888/items/06ab2d6fdd0597db0ea5" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>9RouterXは単一バイナリで動作するセルフホスト型のLLMゲートウェイです。</li><li>複数のプロバイダを登録し、レート制限時に別アカウントへ自動切り替えできます。</li><li>起動時間は993msと高速ですが、同時接続50の条件では一部リクエストが失敗します。</li></ul><p class="impact"><b>影響</b>LLMのレート制限を回避したい利用者は、自前環境への導入と設定を検討できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>LLMゲートウェイ</dt><dd>複数の大規模言語モデルAPIへの接続や切り替えを中継する仕組み。</dd><dt>レート制限</dt><dd>一定時間内に送信できるAPIリクエスト数を制限する仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://qiita.com/naoyukiyamax/items/c2426dd5da88afddb05c" target="_blank" rel="noopener noreferrer">複数AIに実装とレビューを分担させる開発実験の記録が公開</a></h3>
+<p class="orig">原題: 複数AIに実装とレビューを分担させたら何が起きたか ― 自作オーケストレーション実験の記録</p>
+<p class="src">出典: <a href="https://qiita.com/naoyukiyamax/items/c2426dd5da88afddb05c" target="_blank" rel="noopener noreferrer">Qiita（AI）</a> · 2027-01-02</p>
+<ul class="points"><li>実装担当とレビュー担当のAIを連携させ、アプリを作る支援ツールを自作して実験しました。</li><li>簡易アプリは完成したものの、実用的な処理の不足や仕組み自体の管理負担に直面しました。</li><li>AI任せにせず、人間が仕事の完了判定条件を具体的に決めておく重要性が示されました。</li></ul><p class="impact"><b>影響</b>複数AIでの開発を試す人は、あらかじめ完了の判定条件をどこまで具体化できるか決める必要があります。</p>
+<details class="gloss"><summary>用語メモ（1）</summary><dl><dt>オーケストレーション</dt><dd>複数のシステムやツールを連携させ、一連の処理を自動で調整すること。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://zenn.dev/karamage/articles/49662933e2b0ae" target="_blank" rel="noopener noreferrer">AI駆動開発向けの新プログラミング言語Bloodが紹介された</a></h3>
+<p class="orig">原題: 2027年、新言語Bloodで変わるAI駆動開発</p>
+<p class="src">出典: <a href="https://zenn.dev/karamage/articles/49662933e2b0ae" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2027-01-01</p>
+<ul class="points"><li>Bloodは型付きエフェクトにより関数の外部作用を制限する新しい言語です。</li><li>needs構文で外部操作を明示し、AIによる意図しないI/Oの混入をコンパイル時に防ぎます。</li><li>ライフタイム記号を書かずに実装から推論し、Rustと同等のメモリ安全性を目指しています。</li></ul><p class="impact"><b>影響</b>AI駆動開発を行う開発者は、言語仕様や安全性の検証方法を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>副作用</dt><dd>関数の実行によって、戻り値の返却以外に外部の状態を変更すること。</dd><dt>ライフタイム注釈</dt><dd>プログラム内のデータが有効な期間をコンパイラに示すための表記。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/" target="_blank" rel="noopener noreferrer">GitHubがコーディングエージェント等を扱った2026年人気記事を公開</a></h3>
+<p class="orig">原題: Coding agents, automation, and Git under the hood: Top blog posts of 2026</p>
+<p class="src">出典: <a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-31</p>
+<ul class="points"><li>2026年に多く読まれたエージェント開発やGitの基礎・構造に関する記事がまとめられました。</li><li>複数モデルの協調や、エージェント実行環境のRust移行の事例などが紹介されています。</li><li>Git 2.54の新機能や大規模リポジトリ向けのストレージ構造についても取り上げられました。</li></ul><p class="impact"><b>影響</b>エージェント開発やGitに関心のある開発者は、紹介された各解説記事を確認できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>コーディングエージェント</dt><dd>自律的にコードの生成やテスト、修正などを進めるAIプログラム。</dd><dt>Gitフック</dt><dd>Gitの特定操作の前後で自動的にスクリプトを実行させる仕組み。</dd></dl></details>
+</article>
+<article class="card g-ai">
+<span class="badge">AI</span>
+<h3><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/" target="_blank" rel="noopener noreferrer">AIが見つけたOpenBSDの脆弱性が自身の昔のコードと判明</a></h3>
+<p class="orig">原題: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</p>
+<p class="src">出典: <a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-30</p>
+<ul class="points"><li>AnthropicのAIがOpenBSDに深刻な脆弱性を発見しました。</li><li>原因は1998年11月にNiels Provos氏が追加したコードでした。</li><li>27年間未発見のバグで、パケット1つでマシン停止が可能でした。</li></ul>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>bcrypt</dt><dd>パスワードを安全に保存するために使われる暗号学的ハッシュ関数。</dd><dt>OpenBSD</dt><dd>セキュリティを最重視して開発されているオープンソースのOS。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-frontend" role="tabpanel"><h2>フロントエンド</h2><article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/kurashinadesign/articles/nuxt-bff-guard-build-check-design" target="_blank" rel="noopener noreferrer">NuxtのAPI保護漏れを本番ビルド時に防ぐモジュールが公開</a></h3>
+<p class="orig">原題: Nuxtのserver/apiの保護漏れを、ビルドで止める設計</p>
+<p class="src">出典: <a href="https://zenn.dev/kurashinadesign/articles/nuxt-bff-guard-build-check-design" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2027-01-02</p>
+<ul class="points"><li>ハンドラーをdefineBffHandlerで包み公開範囲を制限します。</li><li>未設定のAPIファイルが存在する場合は本番ビルドを失敗させます。</li><li>TypeScriptコンパイラで構文解析を行い記述漏れを検出します。</li></ul><p class="impact"><b>影響</b>NuxtでAPIを開発するエンジニアが保護漏れ防止の参考にできます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>BFF</dt><dd>フロントエンド専用に用意された中継用バックエンドサーバー。</dd><dt>構文木</dt><dd>プログラムの構造を文法規則に従って木構造で表現したもの。</dd></dl></details>
+</article>
+<article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/ayuayu/articles/3b2ab046556ba9" target="_blank" rel="noopener noreferrer">Laravel 12とVue 3環境へのLeaflet導入手順が解説</a></h3>
+<p class="orig">原題: 【Windows/PowerShell版】Laravel 12 + Vue 3にLeafletを導入してピン表示する</p>
+<p class="src">出典: <a href="https://zenn.dev/ayuayu/articles/3b2ab046556ba9" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2027-01-01</p>
+<ul class="points"><li>DBの座標データをInertia経由でVueに渡し地図上にピン表示します。</li><li>Vite環境でピン画像が404エラーになる現象への対策を施しています。</li><li>画面遷移時にmap.removeを呼び不要なメモリ保持を防ぎます。</li></ul><p class="impact"><b>影響</b>LaravelとVueでLeafletを使いたい開発者が手順の参考にできます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Leaflet</dt><dd>Web上で動的な地図を表示できるオープンソースのJavaScriptライブラリ。</dd><dt>Inertia.js</dt><dd>APIを作らずにサーバー側とモダンフロントエンドを連携する仕組み。</dd></dl></details>
+</article>
+<article class="card g-frontend">
+<span class="badge">フロントエンド</span>
+<h3><a href="https://zenn.dev/sakimiterra/articles/e9362db7f9fb0e" target="_blank" rel="noopener noreferrer">Frappe Ganttの3000件描画を差分更新で数十ミリ秒に短縮</a></h3>
+<p class="orig">原題: Frappe Gantt を3,000タスクで動かしたら1操作1秒かかったので、差分更新を自作した</p>
+<p class="src">出典: <a href="https://zenn.dev/sakimiterra/articles/e9362db7f9fb0e" target="_blank" rel="noopener noreferrer">Zenn（Vue）</a> · 2027-01-01</p>
+<ul class="points"><li>全体再描画を止め、影響のあるタスクや矢印のみ描き直す処理を実装しました。</li><li>1秒かかっていた行追加などの操作が数十ミリ秒以内に短縮されました。</li><li>差分で対応できない変更はログを出力して全体再描画へ切り替えます。</li></ul><p class="impact"><b>影響</b>Frappe Ganttを大量タスクで扱う開発者が実装の参考にできます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>ガントチャート</dt><dd>作業の進捗や計画を棒状のバーで視覚的に管理する図。</dd><dt>差分更新</dt><dd>画面全体ではなく変更が生じた部分のみを効率的に描き直す手法。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-infra" role="tabpanel"><h2>インフラ</h2><article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://zenn.dev/hiyanger/articles/1b07db2e85f6da" target="_blank" rel="noopener noreferrer">AWS主要セキュリティサービスを連携したSlack通知構成が紹介された</a></h3>
+<p class="orig">原題: AWSで通知しておくべきセキュリティ設定</p>
+<p class="src">出典: <a href="https://zenn.dev/hiyanger/articles/1b07db2e85f6da" target="_blank" rel="noopener noreferrer">はてなブックマーク テクノロジー</a> · 2026-12-31</p>
+<ul class="points"><li>Config、GuardDuty、Inspectorの検知をSecurity Hubに集約してSlackへ通知する構成です。</li><li>通知条件はSecurity HubのHIGH以上やGuardDutyのMEDIUM以上など重要度に応じて設定します。</li><li>サンプル検知コマンドなどを用いて各サービスからの通知テスト手順が示されています。</li></ul><p class="impact"><b>影響</b>AWSのセキュリティ監視を導入したい運用担当者は、本構成や検知確認コマンドを参考に通知を設定できます。</p>
+<details class="gloss"><summary>用語メモ（3）</summary><dl><dt>Security Hub</dt><dd>AWS環境のセキュリティ状態をチェックし、検知結果を一元的に管理するサービスです。</dd><dt>GuardDuty</dt><dd>AWSアカウントやワークロード内の悪意ある挙動や不正アクセスを自動検知するサービスです。</dd><dt>Inspector</dt><dd>仮想マシンやコンテナイメージに含まれるセキュリティ上の脆弱性を自動診断するサービスです。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/" target="_blank" rel="noopener noreferrer">実使用量で課金されるEBS Adaptive Volumesが紹介された</a></h3>
+<p class="orig">原題: Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</p>
+<p class="src">出典: <a href="https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/" target="_blank" rel="noopener noreferrer">AWS 機械学習ブログ</a> · 2027-01-01</p>
+<ul class="points"><li>gp3aとio2aは確保容量全体ではなく、実際に保存されたデータ量に基づいてストレージ料金が課金されます。</li><li>オンプレミス移行時に余剰容量があっても事前のサイズ変更なしでコストを抑えられます。</li><li>AWS Transformの評価機能により、ワークロードに適したEBSタイプが自動で推奨されます。</li></ul><p class="impact"><b>影響</b>オンプレミスからAWSへの移行を検討する企業は、Adaptive Volumesによるストレージ費用の削減を検討できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>Amazon EBS</dt><dd>EC2インスタンスに接続して使用する、ブロックレベルの永続ストレージサービスです。</dd><dt>プロビジョニング</dt><dd>システムやサービスを稼働させるために、必要なサーバーやストレージ資源を割り当てることです。</dd></dl></details>
+</article>
+<article class="card g-infra">
+<span class="badge">インフラ</span>
+<h3><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/" target="_blank" rel="noopener noreferrer">GitHubが内部DNSをPowerDNSベースの新構成に刷新した</a></h3>
+<p class="orig">原題: Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</p>
+<p class="src">出典: <a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/" target="_blank" rel="noopener noreferrer">GitHub Blog（AI）</a> · 2026-12-29</p>
+<ul class="points"><li>UnboundやNSDなど複数システムで運用していた内部DNSをPowerDNSへ統合しました。</li><li>コンポーネントの統合により障害時の切り分けを容易にし、運用負荷とインフラ規模を削減しました。</li><li>実運用のトラフィックを複製するdnstapを活用し、安全に動作と性能を事前検証しました。</li></ul><p class="impact"><b>影響</b>複雑なDNS基盤を管理するインフラエンジニアは、構成の単純化やトラフィック複製による検証手法を参考にできます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>内部DNS</dt><dd>組織内のプライベートネットワーク内部でのみ利用されるドメインの名前解決を行う仕組みです。</dd><dt>権威DNSサーバー</dt><dd>自身が担当するゾーンのDNSレコード情報を直接保持し、問い合わせに応答するDNSサーバーです。</dd></dl></details>
+</article></section>
+<section class="panel" id="panel-tech" role="tabpanel"><h2>テック</h2><article class="card g-tech">
+<span class="badge">テック</span>
+<h3><a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" target="_blank" rel="noopener noreferrer">localhostのサブドメインが自動で127.0.0.1に解決される</a></h3>
+<p class="orig">原題: localhost has automatic subdomains</p>
+<p class="src">出典: <a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" target="_blank" rel="noopener noreferrer">Hacker News</a> · 2027-01-01</p>
+<ul class="points"><li>任意の文字列を付与したlocalhostのサブドメインは、特別な設定なしに127.0.0.1へ名前解決されます。</li><li>ブラウザはこれらのドメインをHTTPSなしでも安全な環境として扱うため、機能制限を受けずに動作します。</li><li>開発時に/etc/hostsファイルを書き換えることなく、複数ドメインのテストが容易になります。</li></ul><p class="impact"><b>影響</b>複数ドメインを扱うWebエンジニアは、設定ファイルを変更せずに手軽なローカル開発環境として利用できます。</p>
+<details class="gloss"><summary>用語メモ（2）</summary><dl><dt>/etc/hosts</dt><dd>ホスト名とIPアドレスの対応関係をOS内で手動で設定するための静的な設定ファイルです。</dd><dt>ループバックアドレス</dt><dd>ネットワーク経由ではなく、自分自身のコンピュータ自身を指すために予約された特殊なIPアドレスです。</dd></dl></details>
+</article></section>
+</main>
+<footer>
+<div class="pager"><a href="../2027-01-01/">← 2027-01-01</a><span>.</span></div>
+<details class="archive"><summary>過去の日付（94）</summary><ul><li><a href="../2027-01-02/">2027-01-02</a></li><li><a href="../2027-01-01/">2027-01-01</a></li><li><a href="../2026-12-31/">2026-12-31</a></li><li><a href="../2026-12-30/">2026-12-30</a></li><li><a href="../2026-12-29/">2026-12-29</a></li><li><a href="../2026-12-28/">2026-12-28</a></li><li><a href="../2026-12-27/">2026-12-27</a></li><li><a href="../2026-12-26/">2026-12-26</a></li><li><a href="../2026-12-25/">2026-12-25</a></li><li><a href="../2026-12-24/">2026-12-24</a></li><li><a href="../2026-12-23/">2026-12-23</a></li><li><a href="../2026-12-22/">2026-12-22</a></li><li><a href="../2026-12-21/">2026-12-21</a></li><li><a href="../2026-12-20/">2026-12-20</a></li><li><a href="../2026-12-19/">2026-12-19</a></li><li><a href="../2026-12-18/">2026-12-18</a></li><li><a href="../2026-12-17/">2026-12-17</a></li><li><a href="../2026-12-16/">2026-12-16</a></li><li><a href="../2026-12-15/">2026-12-15</a></li><li><a href="../2026-12-14/">2026-12-14</a></li><li><a href="../2026-12-13/">2026-12-13</a></li><li><a href="../2026-12-12/">2026-12-12</a></li><li><a href="../2026-12-11/">2026-12-11</a></li><li><a href="../2026-12-10/">2026-12-10</a></li><li><a href="../2026-12-09/">2026-12-09</a></li><li><a href="../2026-12-08/">2026-12-08</a></li><li><a href="../2026-12-07/">2026-12-07</a></li><li><a href="../2026-12-06/">2026-12-06</a></li><li><a href="../2026-12-05/">2026-12-05</a></li><li><a href="../2026-12-04/">2026-12-04</a></li><li><a href="../2026-12-03/">2026-12-03</a></li><li><a href="../2026-12-02/">2026-12-02</a></li><li><a href="../2026-12-01/">2026-12-01</a></li><li><a href="../2026-11-30/">2026-11-30</a></li><li><a href="../2026-11-29/">2026-11-29</a></li><li><a href="../2026-11-28/">2026-11-28</a></li><li><a href="../2026-11-27/">2026-11-27</a></li><li><a href="../2026-11-26/">2026-11-26</a></li><li><a href="../2026-11-25/">2026-11-25</a></li><li><a href="../2026-11-24/">2026-11-24</a></li><li><a href="../2026-11-23/">2026-11-23</a></li><li><a href="../2026-11-22/">2026-11-22</a></li><li><a href="../2026-11-21/">2026-11-21</a></li><li><a href="../2026-11-20/">2026-11-20</a></li><li><a href="../2026-11-19/">2026-11-19</a></li><li><a href="../2026-11-18/">2026-11-18</a></li><li><a href="../2026-11-17/">2026-11-17</a></li><li><a href="../2026-11-16/">2026-11-16</a></li><li><a href="../2026-11-15/">2026-11-15</a></li><li><a href="../2026-11-14/">2026-11-14</a></li><li><a href="../2026-11-13/">2026-11-13</a></li><li><a href="../2026-11-12/">2026-11-12</a></li><li><a href="../2026-11-11/">2026-11-11</a></li><li><a href="../2026-11-10/">2026-11-10</a></li><li><a href="../2026-11-09/">2026-11-09</a></li><li><a href="../2026-11-08/">2026-11-08</a></li><li><a href="../2026-11-07/">2026-11-07</a></li><li><a href="../2026-11-06/">2026-11-06</a></li><li><a href="../2026-11-05/">2026-11-05</a></li><li><a href="../2026-11-04/">2026-11-04</a></li><li><a href="../2026-11-03/">2026-11-03</a></li><li><a href="../2026-11-02/">2026-11-02</a></li><li><a href="../2026-11-01/">2026-11-01</a></li><li><a href="../2026-10-31/">2026-10-31</a></li><li><a href="../2026-10-30/">2026-10-30</a></li><li><a href="../2026-10-29/">2026-10-29</a></li><li><a href="../2026-10-28/">2026-10-28</a></li><li><a href="../2026-10-27/">2026-10-27</a></li><li><a href="../2026-10-26/">2026-10-26</a></li><li><a href="../2026-10-25/">2026-10-25</a></li><li><a href="../2026-10-24/">2026-10-24</a></li><li><a href="../2026-10-23/">2026-10-23</a></li><li><a href="../2026-10-22/">2026-10-22</a></li><li><a href="../2026-10-21/">2026-10-21</a></li><li><a href="../2026-10-20/">2026-10-20</a></li><li><a href="../2026-10-19/">2026-10-19</a></li><li><a href="../2026-10-18/">2026-10-18</a></li><li><a href="../2026-10-17/">2026-10-17</a></li><li><a href="../2026-10-16/">2026-10-16</a></li><li><a href="../2026-10-15/">2026-10-15</a></li><li><a href="../2026-10-14/">2026-10-14</a></li><li><a href="../2026-10-13/">2026-10-13</a></li><li><a href="../2026-10-12/">2026-10-12</a></li><li><a href="../2026-10-11/">2026-10-11</a></li><li><a href="../2026-10-10/">2026-10-10</a></li><li><a href="../2026-10-09/">2026-10-09</a></li><li><a href="../2026-10-08/">2026-10-08</a></li><li><a href="../2026-10-07/">2026-10-07</a></li><li><a href="../2026-10-06/">2026-10-06</a></li><li><a href="../2026-10-05/">2026-10-05</a></li><li><a href="../2026-10-04/">2026-10-04</a></li><li><a href="../2026-10-03/">2026-10-03</a></li><li><a href="../2026-10-02/">2026-10-02</a></li><li><a href="../2026-10-01/">2026-10-01</a></li></ul></details>
+<p class="fine">要約は LLM が生成しています。正確な内容は各記事の出典元で確認してください。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  if(!tabs.length)return;
+  function show(id,push){
+    var ok=false;
+    tabs.forEach(function(t){var on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)ok=true;});
+    if(!ok)return show(tabs[0].dataset.tab,push);
+    panels.forEach(function(p){p.hidden=p.id!=='panel-'+id;});
+    try{if(push)history.replaceState(null,'','#'+id);}catch(e){}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab,true);});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(!d)return;
+      var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab,true);e.preventDefault();
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false);});
+  var start=location.hash.slice(1);
+  show(start||tabs[0].dataset.tab,false);
+})();
+</script>
+</body>
+</html>

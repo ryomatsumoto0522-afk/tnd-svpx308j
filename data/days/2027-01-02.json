@@ -1,0 +1,543 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T22:46:15.915Z",
+  "items": [
+    {
+      "rank": 1,
+      "url": "https://qiita.com/lhjjjk4/items/a42c778a5ef57b6a6f5c",
+      "title": "AI日報 2027年1月2日版：Anthropicがデータ誤送信を謝罪、OpenAIが数学論文55編を公開、River AIの2.66T基盤モデル",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T22:11:37.000Z",
+      "summary": "AnthropicはClaudeのタイトルなどを約2年半にわたりSiftへ意図せず送信していたと公表しました。OpenAIはAI生成の数学・物理論文55編を公開し、機械検証の通過は約42％で査読未了と注記しました。River AIは約2.66兆パラメータのオープンウェイトモデル「River-1-Base」を公開しました。",
+      "headline": "Anthropicの誤送信謝罪やOpenAIの論文など最新AI動向が公開",
+      "points": [
+        "AnthropicはClaudeのタイトルなどを約2年半にわたりSiftへ意図せず送信していたと公表しました。",
+        "OpenAIはAI生成の数学・物理論文55編を公開し、機械検証の通過は約42％で査読未了と注記しました。",
+        "River AIは約2.66兆パラメータのオープンウェイトモデル「River-1-Base」を公開しました。"
+      ],
+      "glossary": [
+        {
+          "term": "オープンウェイト",
+          "explanation": "モデルの重みパラメータが公開され、外部の開発者が直接利用や追加学習できる状態のこと。"
+        },
+        {
+          "term": "機械検証",
+          "explanation": "コンピュータ上の証明支援ツール等を用い、論理や証明の正しさを自動的に検証すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 2,
+      "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+      "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T01:10:06.000Z",
+      "summary": "Docker Sandboxesなどのツールを使い、承認確認の省略や作業精度向上を図る構成が紹介されました。SandboxesはmicroVMで動作し、ホスト環境から分離して安全に自動実行を行えます。Cloud Sandboxes向けに250ドルの無料クレジット提供が2027年1月31日まで延長されました。",
+      "headline": "DockerがClaude Codeと連携する推奨ツール6選を解説",
+      "points": [
+        "Docker Sandboxesなどのツールを使い、承認確認の省略や作業精度向上を図る構成が紹介されました。",
+        "SandboxesはmicroVMで動作し、ホスト環境から分離して安全に自動実行を行えます。",
+        "Cloud Sandboxes向けに250ドルの無料クレジット提供が2027年1月31日まで延長されました。"
+      ],
+      "impact": "Claude Code利用者は、Docker Sandboxes等を導入することで承認確認なしの安全な実行環境を利用できます。",
+      "glossary": [
+        {
+          "term": "microVM",
+          "explanation": "起動が高速で軽量でありながら、独立したOSカーネルにより高い分離性と安全性を保つ仮想マシン。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "AIモデルが外部のツールやデータソースと標準化された手順で安全に連携するための仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 3,
+      "url": "https://zenn.dev/mtk0/articles/claude-code-pm-multi-session",
+      "title": "Claude CodeやCodexなどの大量のセッションをまとめて管理するPMエージェントを置いてみた",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T17:13:53.000Z",
+      "summary": "多数のAIセッションを巡回する負担を減らすため、全体調整を担うPM役エージェントを導入しました。PM・タスカー・ワーカーの3階層に分け、タスク配分や進捗管理、事前の品質チェックを代行させています。CodexやローカルLLMなど異なるツールのセッションも、共有ファイルを介して一括管理しています。",
+      "headline": "複数AIセッションを束ねるPMエージェントの運用事例が公開",
+      "points": [
+        "多数のAIセッションを巡回する負担を減らすため、全体調整を担うPM役エージェントを導入しました。",
+        "PM・タスカー・ワーカーの3階層に分け、タスク配分や進捗管理、事前の品質チェックを代行させています。",
+        "CodexやローカルLLMなど異なるツールのセッションも、共有ファイルを介して一括管理しています。"
+      ],
+      "impact": "複数ツールを並行利用し自前で品質管理をしたい開発者は、PMエージェントを導入した一括管理を検討できます。",
+      "glossary": [
+        {
+          "term": "エージェント",
+          "explanation": "与えられた目標に向けて自律的に状況を把握し、タスクの計画やツールの実行を行うAIシステム。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 4,
+      "url": "https://zenn.dev/bytekiln/articles/e1ee74c1923306",
+      "title": "Claude Code の作業を途中から再開する：tasks.md と2つの hook",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T20:23:48.000Z",
+      "summary": "会話ではなくファイルに作業状況を記録し、中断後もスムーズに再開できる仕組みを提案しています。SessionStartフックで現在地を自動読込し、Stopフックで更新漏れを検知して作業停止を防ぎます。完了タスクを別ファイルに移して読み込み量を抑え、フックの無限ループを防ぐ仕組みを設けています。",
+      "headline": "Claude Codeの作業再開をフックとファイルで自動化する手法が公開",
+      "points": [
+        "会話ではなくファイルに作業状況を記録し、中断後もスムーズに再開できる仕組みを提案しています。",
+        "SessionStartフックで現在地を自動読込し、Stopフックで更新漏れを検知して作業停止を防ぎます。",
+        "完了タスクを別ファイルに移して読み込み量を抑え、フックの無限ループを防ぐ仕組みを設けています。"
+      ],
+      "impact": "Claude Codeを長期間使う開発者は、設定ファイルに2つのフックを登録して作業状態の引き継ぎを自動化できます。",
+      "glossary": [
+        {
+          "term": "フック",
+          "explanation": "特定のイベントが発生したタイミングで、あらかじめ設定した処理を自動的に実行させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 5,
+      "url": "https://zenn.dev/wireharbor/articles/ai-agent-rule-budget-architecture",
+      "title": "CLAUDE.md が 500 行を超えて AI が守らなくなった話 — ルール分割とコンテキスト予算の設計",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T20:23:13.000Z",
+      "summary": "肥大化したルールを常時コア、トリガー索引、遅延ロードPlaybookの3層に分割します。プラットフォームの合算上限32KB等に対応し、無言の切り捨てや遵守率低下を防ぎます。単一正本からの自動同期や生成物の単独コミット禁止など、4つのCIストッパーを導入します。",
+      "headline": "AIルールの肥大化を防ぐ3層分割とCIガードの設計手法が公開",
+      "points": [
+        "肥大化したルールを常時コア、トリガー索引、遅延ロードPlaybookの3層に分割します。",
+        "プラットフォームの合算上限32KB等に対応し、無言の切り捨てや遵守率低下を防ぎます。",
+        "単一正本からの自動同期や生成物の単独コミット禁止など、4つのCIストッパーを導入します。"
+      ],
+      "impact": "AIコーディングツールを運用する開発者は、ルールの階層化とサイズ検証の導入を検討する必要があります。",
+      "glossary": [
+        {
+          "term": "コンテキスト",
+          "explanation": "AIが一度の処理で把握・参照できるテキスト情報や文脈のこと。"
+        },
+        {
+          "term": "pre-commit",
+          "explanation": "Gitでコミットを実行する直前にスクリプトを自動実行する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 6,
+      "url": "https://zenn.dev/ai_shihan/articles/6a7aaeb1883c5a",
+      "title": "AIが手順書に数行足したら、後ろの41行が途中にも複製された —— replace の置換文字列は $' を展開する",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T19:44:38.000Z",
+      "summary": "replaceの第2引数に文字列を渡すと、「$'」などが特殊記号として展開されます。シェルコマンド等の挿入時に後続文章が複製される事故は、置換文字列を関数で返すと回避できます。意図しない展開を防ぐため、挿入後にgit diff --statで行数を確認することが推奨されています。",
+      "headline": "JSのreplaceで意図せず文字列が展開される問題と対策が判明",
+      "points": [
+        "replaceの第2引数に文字列を渡すと、「$'」などが特殊記号として展開されます。",
+        "シェルコマンド等の挿入時に後続文章が複製される事故は、置換文字列を関数で返すと回避できます。",
+        "意図しない展開を防ぐため、挿入後にgit diff --statで行数を確認することが推奨されています。"
+      ],
+      "impact": "文字列置換を行う開発者は、置換処理を関数で実装し変更後の差分行数を確認する必要があります。",
+      "glossary": [
+        {
+          "term": "正規表現",
+          "explanation": "文字列のパターンを記号を用いて表現し、検索や置換を行う手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 7,
+      "url": "https://zenn.dev/lightx/articles/ai-nextjs-typescript-development",
+      "title": "AI駆動開発でNext.jsとTypeScriptを安全に扱うための最低限のルール",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T16:20:35.000Z",
+      "summary": "プロンプトでバージョンやServer Componentsの境界などの制約を事前に明確に伝えます。型の曖昧化を防ぐため、tsconfig.jsonの厳格化やZodによる実行時検証を徹底します。変更範囲をファイル単位に絞り、差分確認やテスト・ビルドコマンドの検証とセットで進めます。",
+      "headline": "AI駆動開発でNext.jsとTSを安全に扱うルールが提示",
+      "points": [
+        "プロンプトでバージョンやServer Componentsの境界などの制約を事前に明確に伝えます。",
+        "型の曖昧化を防ぐため、tsconfig.jsonの厳格化やZodによる実行時検証を徹底します。",
+        "変更範囲をファイル単位に絞り、差分確認やテスト・ビルドコマンドの検証とセットで進めます。"
+      ],
+      "impact": "AIを活用して開発するエンジニアは、プロンプトへの制約提示や実行時の型検証を取り入れる必要があります。",
+      "glossary": [
+        {
+          "term": "Server Components",
+          "explanation": "サーバー側でのみ描画処理を行い、クライアントのJS負荷を抑える仕組み。"
+        },
+        {
+          "term": "Zod",
+          "explanation": "TypeScriptと連携し、実行時にデータの構造や型を検証するライブラリ。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 8,
+      "url": "https://zenn.dev/t_tokunaga/articles/2027-01-01-ai-model-stack-cost-breakdown-2026-12",
+      "title": "個人開発のAI利用構成と2026年12月の利用額をAPI換算する",
+      "source": "Zenn（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T20:14:01.000Z",
+      "summary": "サブスク月額計39,720円に対し、総利用量約910.36億トークンのAPI参考換算は18,746.92ドルでした。利用量の内訳はCodexが約741億トークン、Claude Codeが約170億トークンを占めました。比較用月額270.80ドルに対し、API参考換算額と比べて約98.56%OFF相当となります。",
+      "headline": "個人開発者が2026年12月のAI利用量をAPI料金へ換算",
+      "points": [
+        "サブスク月額計39,720円に対し、総利用量約910.36億トークンのAPI参考換算は18,746.92ドルでした。",
+        "利用量の内訳はCodexが約741億トークン、Claude Codeが約170億トークンを占めました。",
+        "比較用月額270.80ドルに対し、API参考換算額と比べて約98.56%OFF相当となります。"
+      ],
+      "glossary": [
+        {
+          "term": "トークン",
+          "explanation": "AIがテキストを処理する際の最小単位となる文字や単語のまとまり。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 9,
+      "url": "https://qiita.com/yanstd888/items/06ab2d6fdd0597db0ea5",
+      "title": "Go 製セルフホスト LLM ゲートウェイ 9RouterX を試す：導入手順と 9Router・OmniRoute・Magpie との比較",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T21:38:36.000Z",
+      "summary": "9RouterXは単一バイナリで動作するセルフホスト型のLLMゲートウェイです。複数のプロバイダを登録し、レート制限時に別アカウントへ自動切り替えできます。起動時間は993msと高速ですが、同時接続50の条件では一部リクエストが失敗します。",
+      "headline": "Go製LLMゲートウェイ9RouterXの導入手順と比較が公開",
+      "points": [
+        "9RouterXは単一バイナリで動作するセルフホスト型のLLMゲートウェイです。",
+        "複数のプロバイダを登録し、レート制限時に別アカウントへ自動切り替えできます。",
+        "起動時間は993msと高速ですが、同時接続50の条件では一部リクエストが失敗します。"
+      ],
+      "impact": "LLMのレート制限を回避したい利用者は、自前環境への導入と設定を検討できます。",
+      "glossary": [
+        {
+          "term": "LLMゲートウェイ",
+          "explanation": "複数の大規模言語モデルAPIへの接続や切り替えを中継する仕組み。"
+        },
+        {
+          "term": "レート制限",
+          "explanation": "一定時間内に送信できるAPIリクエスト数を制限する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 10,
+      "url": "https://qiita.com/naoyukiyamax/items/c2426dd5da88afddb05c",
+      "title": "複数AIに実装とレビューを分担させたら何が起きたか ― 自作オーケストレーション実験の記録",
+      "source": "Qiita（AI）",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T22:09:39.000Z",
+      "summary": "実装担当とレビュー担当のAIを連携させ、アプリを作る支援ツールを自作して実験しました。簡易アプリは完成したものの、実用的な処理の不足や仕組み自体の管理負担に直面しました。AI任せにせず、人間が仕事の完了判定条件を具体的に決めておく重要性が示されました。",
+      "headline": "複数AIに実装とレビューを分担させる開発実験の記録が公開",
+      "points": [
+        "実装担当とレビュー担当のAIを連携させ、アプリを作る支援ツールを自作して実験しました。",
+        "簡易アプリは完成したものの、実用的な処理の不足や仕組み自体の管理負担に直面しました。",
+        "AI任せにせず、人間が仕事の完了判定条件を具体的に決めておく重要性が示されました。"
+      ],
+      "impact": "複数AIでの開発を試す人は、あらかじめ完了の判定条件をどこまで具体化できるか決める必要があります。",
+      "glossary": [
+        {
+          "term": "オーケストレーション",
+          "explanation": "複数のシステムやツールを連携させ、一連の処理を自動で調整すること。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 11,
+      "url": "https://zenn.dev/karamage/articles/49662933e2b0ae",
+      "title": "2027年、新言語Bloodで変わるAI駆動開発",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "ai",
+      "publishedAt": "2027-01-01T10:16:24.000Z",
+      "summary": "Bloodは型付きエフェクトにより関数の外部作用を制限する新しい言語です。needs構文で外部操作を明示し、AIによる意図しないI/Oの混入をコンパイル時に防ぎます。ライフタイム記号を書かずに実装から推論し、Rustと同等のメモリ安全性を目指しています。",
+      "headline": "AI駆動開発向けの新プログラミング言語Bloodが紹介された",
+      "points": [
+        "Bloodは型付きエフェクトにより関数の外部作用を制限する新しい言語です。",
+        "needs構文で外部操作を明示し、AIによる意図しないI/Oの混入をコンパイル時に防ぎます。",
+        "ライフタイム記号を書かずに実装から推論し、Rustと同等のメモリ安全性を目指しています。"
+      ],
+      "impact": "AI駆動開発を行う開発者は、言語仕様や安全性の検証方法を確認できます。",
+      "glossary": [
+        {
+          "term": "副作用",
+          "explanation": "関数の実行によって、戻り値の返却以外に外部の状態を変更すること。"
+        },
+        {
+          "term": "ライフタイム注釈",
+          "explanation": "プログラム内のデータが有効な期間をコンパイラに示すための表記。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 12,
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "source": "GitHub Blog（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "summary": "2026年に多く読まれたエージェント開発やGitの基礎・構造に関する記事がまとめられました。複数モデルの協調や、エージェント実行環境のRust移行の事例などが紹介されています。Git 2.54の新機能や大規模リポジトリ向けのストレージ構造についても取り上げられました。",
+      "headline": "GitHubがコーディングエージェント等を扱った2026年人気記事を公開",
+      "points": [
+        "2026年に多く読まれたエージェント開発やGitの基礎・構造に関する記事がまとめられました。",
+        "複数モデルの協調や、エージェント実行環境のRust移行の事例などが紹介されています。",
+        "Git 2.54の新機能や大規模リポジトリ向けのストレージ構造についても取り上げられました。"
+      ],
+      "impact": "エージェント開発やGitに関心のある開発者は、紹介された各解説記事を確認できます。",
+      "glossary": [
+        {
+          "term": "コーディングエージェント",
+          "explanation": "自律的にコードの生成やテスト、修正などを進めるAIプログラム。"
+        },
+        {
+          "term": "Gitフック",
+          "explanation": "Gitの特定操作の前後で自動的にスクリプトを実行させる仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 13,
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "GitHub Blog（AI）",
+      "genre": "ai",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "summary": "AnthropicのAIがOpenBSDに深刻な脆弱性を発見しました。原因は1998年11月にNiels Provos氏が追加したコードでした。27年間未発見のバグで、パケット1つでマシン停止が可能でした。",
+      "headline": "AIが見つけたOpenBSDの脆弱性が自身の昔のコードと判明",
+      "points": [
+        "AnthropicのAIがOpenBSDに深刻な脆弱性を発見しました。",
+        "原因は1998年11月にNiels Provos氏が追加したコードでした。",
+        "27年間未発見のバグで、パケット1つでマシン停止が可能でした。"
+      ],
+      "glossary": [
+        {
+          "term": "bcrypt",
+          "explanation": "パスワードを安全に保存するために使われる暗号学的ハッシュ関数。"
+        },
+        {
+          "term": "OpenBSD",
+          "explanation": "セキュリティを最重視して開発されているオープンソースのOS。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 14,
+      "url": "https://zenn.dev/kurashinadesign/articles/nuxt-bff-guard-build-check-design",
+      "title": "Nuxtのserver/apiの保護漏れを、ビルドで止める設計",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2027-01-01T16:03:42.000Z",
+      "summary": "ハンドラーをdefineBffHandlerで包み公開範囲を制限します。未設定のAPIファイルが存在する場合は本番ビルドを失敗させます。TypeScriptコンパイラで構文解析を行い記述漏れを検出します。",
+      "headline": "NuxtのAPI保護漏れを本番ビルド時に防ぐモジュールが公開",
+      "points": [
+        "ハンドラーをdefineBffHandlerで包み公開範囲を制限します。",
+        "未設定のAPIファイルが存在する場合は本番ビルドを失敗させます。",
+        "TypeScriptコンパイラで構文解析を行い記述漏れを検出します。"
+      ],
+      "impact": "NuxtでAPIを開発するエンジニアが保護漏れ防止の参考にできます。",
+      "glossary": [
+        {
+          "term": "BFF",
+          "explanation": "フロントエンド専用に用意された中継用バックエンドサーバー。"
+        },
+        {
+          "term": "構文木",
+          "explanation": "プログラムの構造を文法規則に従って木構造で表現したもの。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 15,
+      "url": "https://zenn.dev/ayuayu/articles/3b2ab046556ba9",
+      "title": "【Windows/PowerShell版】Laravel 12 + Vue 3にLeafletを導入してピン表示する",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2027-01-01T02:36:33.000Z",
+      "summary": "DBの座標データをInertia経由でVueに渡し地図上にピン表示します。Vite環境でピン画像が404エラーになる現象への対策を施しています。画面遷移時にmap.removeを呼び不要なメモリ保持を防ぎます。",
+      "headline": "Laravel 12とVue 3環境へのLeaflet導入手順が解説",
+      "points": [
+        "DBの座標データをInertia経由でVueに渡し地図上にピン表示します。",
+        "Vite環境でピン画像が404エラーになる現象への対策を施しています。",
+        "画面遷移時にmap.removeを呼び不要なメモリ保持を防ぎます。"
+      ],
+      "impact": "LaravelとVueでLeafletを使いたい開発者が手順の参考にできます。",
+      "glossary": [
+        {
+          "term": "Leaflet",
+          "explanation": "Web上で動的な地図を表示できるオープンソースのJavaScriptライブラリ。"
+        },
+        {
+          "term": "Inertia.js",
+          "explanation": "APIを作らずにサーバー側とモダンフロントエンドを連携する仕組み。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 16,
+      "url": "https://zenn.dev/sakimiterra/articles/e9362db7f9fb0e",
+      "title": "Frappe Gantt を3,000タスクで動かしたら1操作1秒かかったので、差分更新を自作した",
+      "source": "Zenn（Vue）",
+      "genre": "frontend",
+      "publishedAt": "2027-01-01T14:55:30.000Z",
+      "summary": "全体再描画を止め、影響のあるタスクや矢印のみ描き直す処理を実装しました。1秒かかっていた行追加などの操作が数十ミリ秒以内に短縮されました。差分で対応できない変更はログを出力して全体再描画へ切り替えます。",
+      "headline": "Frappe Ganttの3000件描画を差分更新で数十ミリ秒に短縮",
+      "points": [
+        "全体再描画を止め、影響のあるタスクや矢印のみ描き直す処理を実装しました。",
+        "1秒かかっていた行追加などの操作が数十ミリ秒以内に短縮されました。",
+        "差分で対応できない変更はログを出力して全体再描画へ切り替えます。"
+      ],
+      "impact": "Frappe Ganttを大量タスクで扱う開発者が実装の参考にできます。",
+      "glossary": [
+        {
+          "term": "ガントチャート",
+          "explanation": "作業の進捗や計画を棒状のバーで視覚的に管理する図。"
+        },
+        {
+          "term": "差分更新",
+          "explanation": "画面全体ではなく変更が生じた部分のみを効率的に描き直す手法。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 17,
+      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
+      "title": "AWSで通知しておくべきセキュリティ設定",
+      "source": "はてなブックマーク テクノロジー",
+      "genre": "infra",
+      "publishedAt": "2026-12-31T07:30:03.000Z",
+      "summary": "Config、GuardDuty、Inspectorの検知をSecurity Hubに集約してSlackへ通知する構成です。通知条件はSecurity HubのHIGH以上やGuardDutyのMEDIUM以上など重要度に応じて設定します。サンプル検知コマンドなどを用いて各サービスからの通知テスト手順が示されています。",
+      "headline": "AWS主要セキュリティサービスを連携したSlack通知構成が紹介された",
+      "points": [
+        "Config、GuardDuty、Inspectorの検知をSecurity Hubに集約してSlackへ通知する構成です。",
+        "通知条件はSecurity HubのHIGH以上やGuardDutyのMEDIUM以上など重要度に応じて設定します。",
+        "サンプル検知コマンドなどを用いて各サービスからの通知テスト手順が示されています。"
+      ],
+      "impact": "AWSのセキュリティ監視を導入したい運用担当者は、本構成や検知確認コマンドを参考に通知を設定できます。",
+      "glossary": [
+        {
+          "term": "Security Hub",
+          "explanation": "AWS環境のセキュリティ状態をチェックし、検知結果を一元的に管理するサービスです。"
+        },
+        {
+          "term": "GuardDuty",
+          "explanation": "AWSアカウントやワークロード内の悪意ある挙動や不正アクセスを自動検知するサービスです。"
+        },
+        {
+          "term": "Inspector",
+          "explanation": "仮想マシンやコンテナイメージに含まれるセキュリティ上の脆弱性を自動診断するサービスです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 18,
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "source": "AWS 機械学習ブログ",
+      "genre": "infra",
+      "publishedAt": "2026-12-31T17:56:15.000Z",
+      "summary": "gp3aとio2aは確保容量全体ではなく、実際に保存されたデータ量に基づいてストレージ料金が課金されます。オンプレミス移行時に余剰容量があっても事前のサイズ変更なしでコストを抑えられます。AWS Transformの評価機能により、ワークロードに適したEBSタイプが自動で推奨されます。",
+      "headline": "実使用量で課金されるEBS Adaptive Volumesが紹介された",
+      "points": [
+        "gp3aとio2aは確保容量全体ではなく、実際に保存されたデータ量に基づいてストレージ料金が課金されます。",
+        "オンプレミス移行時に余剰容量があっても事前のサイズ変更なしでコストを抑えられます。",
+        "AWS Transformの評価機能により、ワークロードに適したEBSタイプが自動で推奨されます。"
+      ],
+      "impact": "オンプレミスからAWSへの移行を検討する企業は、Adaptive Volumesによるストレージ費用の削減を検討できます。",
+      "glossary": [
+        {
+          "term": "Amazon EBS",
+          "explanation": "EC2インスタンスに接続して使用する、ブロックレベルの永続ストレージサービスです。"
+        },
+        {
+          "term": "プロビジョニング",
+          "explanation": "システムやサービスを稼働させるために、必要なサーバーやストレージ資源を割り当てることです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 19,
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "source": "GitHub Blog（AI）",
+      "genre": "infra",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "UnboundやNSDなど複数システムで運用していた内部DNSをPowerDNSへ統合しました。コンポーネントの統合により障害時の切り分けを容易にし、運用負荷とインフラ規模を削減しました。実運用のトラフィックを複製するdnstapを活用し、安全に動作と性能を事前検証しました。",
+      "headline": "GitHubが内部DNSをPowerDNSベースの新構成に刷新した",
+      "points": [
+        "UnboundやNSDなど複数システムで運用していた内部DNSをPowerDNSへ統合しました。",
+        "コンポーネントの統合により障害時の切り分けを容易にし、運用負荷とインフラ規模を削減しました。",
+        "実運用のトラフィックを複製するdnstapを活用し、安全に動作と性能を事前検証しました。"
+      ],
+      "impact": "複雑なDNS基盤を管理するインフラエンジニアは、構成の単純化やトラフィック複製による検証手法を参考にできます。",
+      "glossary": [
+        {
+          "term": "内部DNS",
+          "explanation": "組織内のプライベートネットワーク内部でのみ利用されるドメインの名前解決を行う仕組みです。"
+        },
+        {
+          "term": "権威DNSサーバー",
+          "explanation": "自身が担当するゾーンのDNSレコード情報を直接保持し、問い合わせに応答するDNSサーバーです。"
+        }
+      ],
+      "bodyMode": "full"
+    },
+    {
+      "rank": 23,
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "title": "localhost has automatic subdomains",
+      "source": "Hacker News",
+      "genre": "tech",
+      "publishedAt": "2027-01-01T12:46:10Z",
+      "summary": "任意の文字列を付与したlocalhostのサブドメインは、特別な設定なしに127.0.0.1へ名前解決されます。ブラウザはこれらのドメインをHTTPSなしでも安全な環境として扱うため、機能制限を受けずに動作します。開発時に/etc/hostsファイルを書き換えることなく、複数ドメインのテストが容易になります。",
+      "headline": "localhostのサブドメインが自動で127.0.0.1に解決される",
+      "points": [
+        "任意の文字列を付与したlocalhostのサブドメインは、特別な設定なしに127.0.0.1へ名前解決されます。",
+        "ブラウザはこれらのドメインをHTTPSなしでも安全な環境として扱うため、機能制限を受けずに動作します。",
+        "開発時に/etc/hostsファイルを書き換えることなく、複数ドメインのテストが容易になります。"
+      ],
+      "impact": "複数ドメインを扱うWebエンジニアは、設定ファイルを変更せずに手軽なローカル開発環境として利用できます。",
+      "glossary": [
+        {
+          "term": "/etc/hosts",
+          "explanation": "ホスト名とIPアドレスの対応関係をOS内で手動で設定するための静的な設定ファイルです。"
+        },
+        {
+          "term": "ループバックアドレス",
+          "explanation": "ネットワーク経由ではなく、自分自身のコンピュータ自身を指すために予約された特殊なIPアドレスです。"
+        }
+      ],
+      "bodyMode": "full"
+    }
+  ],
+  "stats": {
+    "sourcesOk": 23,
+    "sourcesTotal": 23,
+    "candidates": 95,
+    "shortlisted": 71,
+    "bodyFailures": 0,
+    "summaryFailures": 0
+  },
+  "cost": {
+    "provider": "gemini",
+    "usd": 0,
+    "jpy": 0,
+    "inputTokens": 36537,
+    "outputTokens": 13866
+  },
+  "offline": false
+}
